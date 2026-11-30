@@ -1,5 +1,1399 @@
 [
   {
+    "title": "Casablanca: une crise silencieuse de l’immobilier - Challenge.ma",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGdaMy1QQm5zMkZfTlV3OUhFa3pna2FDN3lpVFNIZXVJWUN0amRYeFh3WDNFUWh0eEVOLUE5d3JZTEtuTW9vRE5ZcGV3a1RTSU8yT1FfLXVIa0l0UENpSFVNRi1Ka0sxbm5CUmhwTDhpZ3RuWFY2NnpzdVNodkdnWm43cDRfUlk?oc=5",
+    "description": "Casablanca: une crise silencieuse de l’immobilier Challenge.ma",
+    "published": "2026-11-30T18:00:00+00:00",
+    "media": "Challenge.ma",
+    "media_domain": "challenge.ma",
+    "country": "Maroc",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "casablanca une crise silencieuse de limmobilier",
+    "collected_at": "2026-11-30T20:26:32.066911+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Une étude chiffre l'effet de l'immigration sur la hausse des loyers en Suisse - Watson",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmQ2YnR2S0VQNHFiX0dPY2V3QTVaQUhMdngxMGd6d2UzOVRUN0JIQVlzcnB1UXIzUTNhMFN1V2d0TjgzbUhuNVhxV2NGcHVySmF2bXppMmw2ZlNmdlJYMW1ZTWdJRVE2Y3lxOTA3b0x5RVhGT2hrbm1DS19ybHJNYkRMamN5UldEUUxhLVZxc0F0M1E2RTNzZnNDN1ItazBPbW5hQ3d5VXc1VVlOaVU1ZjZ2Zw?oc=5",
+    "description": "Une étude chiffre l'effet de l'immigration sur la hausse des loyers en Suisse Watson",
+    "published": "2026-11-30T17:55:54+00:00",
+    "media": "Watson",
+    "media_domain": "watson.ch",
+    "country": "Suisse",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "une étude chiffre leffet de limmigration sur la hausse des loyers en suisse",
+    "collected_at": "2026-11-30T20:26:31.481030+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Immobilier. Les Chambres fédérales approuvent le centre de visite du Parlement - La Liberté",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZk1jenNmek4zbkloQmdDY2FoVnVQNFg2Q3FsbUIwQmo4RVFxQ2FTQnVrZl96bnRNcC1EcHItTm1kQThjWkdlOFc5QTFsZ29LbXdCWFNOTHhjNVl5Q1FXOWtFLTNiSFd2Qm8wcG9Ob2RqZ19Cc1EzaEV3V0dRcmRlZlV1bWhXdzNYWUJwcTlhOEhtejFTbnNlUmtKMjVlNUduUlVVV3BVXzREQ2E1V29QQmloSFNJZGtWdE9EbTBjek1pd1E?oc=5",
+    "description": "Immobilier. Les Chambres fédérales approuvent le centre de visite du Parlement La Liberté",
+    "published": "2026-11-30T17:51:10+00:00",
+    "media": "La Liberté",
+    "media_domain": "laliberte.ch",
+    "country": "Suisse",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "immobilier les chambres fédérales approuvent le centre de visite du parlement",
+    "collected_at": "2026-11-30T20:26:31.481192+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Inside the UAE’s Property Portals: Bayut vs Property Finder - Deeside.com",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTgwLUpyRHhDR2F2dkRDTGFUM3E2S3J1WW9KNVk3dzVyUXRCQlFhcU9nRjY5TWctOFJOdnZmVFZyNWxMMVVFN3psX09PSGUzUmFXYkloZ2p2V1VDaUUxSmtTV0JmdW5ERWdNSHoyRnZUZ3JKZGdLSTZ1Z0oxUlVWLURtUXNxMXpHVXc?oc=5",
+    "description": "Inside the UAE’s Property Portals: Bayut vs Property Finder Deeside.com",
+    "published": "2026-11-30T17:34:22+00:00",
+    "media": "Deeside.com",
+    "media_domain": "deeside.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "inside the uaes property portals bayut vs property finder",
+    "collected_at": "2026-11-30T20:26:33.485029+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UAE and Egypt to expand bilateral economic, real estate cooperation - Gulf Today",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUpyNWlFYjM1VklUeTltRm5MczBuak9NMlJseFhpM1pQNmRTYmp4WV9fOWMzbTN4ZFA1YU1pX24wZUoxSDNtemZsZHRxVWJmTEthbWY4V1RjdVFwU2lJa1pGU1VHUW5HTWxGWHB2Q3JSVDN5cTRnXzVLa2l2RDB6TlJiNHZWWmZHa0VySXlFRnRvbEpKMjRrWm9pTWxEQjhSdExpLUVVSnJQYTA3TUhOMw?oc=5",
+    "description": "UAE and Egypt to expand bilateral economic, real estate cooperation Gulf Today",
+    "published": "2026-11-30T17:31:08+00:00",
+    "media": "Gulf Today",
+    "media_domain": "gulftoday.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "uae and egypt to expand bilateral economic real estate cooperation",
+    "collected_at": "2026-11-30T20:26:33.481354+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Sobha Realty Partners With NEOPAY To Enhance Digital Payment Experience Across Its Growing UAE Operations - MENAFN.com",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVUJXX3pkVVlzTkZHaW9TTHQzQTB2M2hCNnNZMnIyRUQxdmdjdHlSelRKbkY3OVNibU1ZOElLWWtfQ3FMX1B5aUxTYUFnS2MxUk9FNXRBVDZaQXA0NGw5OXlybExYa1RMZ3hQMUxhRlRXQkNLRk1OMW9TcVlUUHRRdXhaN1NIVTdkaHBmWGJnS0E5S19mc25uQjlxeWZPZHMwZmt3clphajZYVlE1aWN5X0pRVmhfSV9MYkc0MVlMSW1LZjV4cEw2SmFLRGpMSjdT?oc=5",
+    "description": "Sobha Realty Partners With NEOPAY To Enhance Digital Payment Experience Across Its Growing UAE Operations MENAFN.com",
+    "published": "2026-11-30T17:30:14+00:00",
+    "media": "MENAFN.com",
+    "media_domain": "menafn.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "PropTech & innovation"
+    ],
+    "primary_theme": "PropTech & innovation",
+    "dedup_key": "sobha realty partners with neopay to enhance digital payment experience across its growing uae operations",
+    "collected_at": "2026-11-30T20:26:33.485218+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Immobilier. La Mayenne parmi les départements où les prix sont les plus faibles en France : où trouver les logements les moins chers ? - lecourrierdelamayenne.fr",
+    "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTzk3VFhTWTVCWDRoOHN2X1NManJ3Q3VPTmh2UGRHQXltczVWbmdCMy1Mank5YzZOYmtqTURxeFkxY3hZVDN4a21QQmZweFNyMks4dU82UGdRYWFZUW1YSkstZGlFS3htWHNhYm9mQmJFcGY3Vy1QeGFwUGVpOGNzcUswRU5ZV1U1Y0xkclBlSDVyQVQwRDhSQU01MkJUd1RJNEttLUZVSG1UZ2FIWFVmdng1WHRhZ1RRTlJJUllZMHp4STVWaDJuU0hjQXIzWmZVc05LMFRVdE1GMGNNWkI2Tkc1UXNlSFRmeVV1a0hYcnl5UzBIQnhvU1V0Tm41VlJqRmJBX3pOeUxZUnRnMWVJ?oc=5",
+    "description": "Immobilier. La Mayenne parmi les départements où les prix sont les plus faibles en France : où trouver les logements les moins chers ? lecourrierdelamayenne.fr",
+    "published": "2026-11-30T17:30:00+00:00",
+    "media": "lecourrierdelamayenne.fr",
+    "media_domain": "lecourrierdelamayenne.fr",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "immobilier la mayenne parmi les départements où les prix sont les plus faibles en france où trouver les logements les moins chers",
+    "collected_at": "2026-11-30T20:26:30.260751+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Meghan Markle’s new UK neighbour breaks silence - Real Estate",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUkyeGdDZXRjS0tQMUtHTHFHTGRSajQ0ZllNdWdsdnU1QnhGOGRuQm9VdmcxMHhuNEFUMzYyUS1hWUxfTUNxbC0yNWhlR0FRcDRjTHo0ZVM4ZF9HX2NXcXNYaDJnR25qQzNuYzJHOThnOHNSUGlGYXRob2Q2ZWZGNDI1UEZwemJnNGc?oc=5",
+    "description": "Meghan Markle’s new UK neighbour breaks silence Real Estate",
+    "published": "2026-11-30T17:15:06+00:00",
+    "media": "Real Estate",
+    "media_domain": "realestate.com.au",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "meghan markles new uk neighbour breaks silence",
+    "collected_at": "2026-11-30T20:26:34.755029+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "عقارات في مهب الشبهات بالدريوش.. متضررون يطالبون بكشف خيوط الاستيلاء على أملاكهم - inews.ma",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5fMjAtV1l0Q2hFVWVkV2ZCV21nREFSVGVER05sVVFEelo3elR0UlF6UVZNai1ZQUdiQzl0UzNWTkgzUzQ?oc=5",
+    "description": "عقارات في مهب الشبهات بالدريوش.. متضررون يطالبون بكشف خيوط الاستيلاء على أملاكهم inews.ma",
+    "published": "2026-11-30T17:10:31+00:00",
+    "media": "inews.ma",
+    "media_domain": "inews.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "عقارات في مهب الشبهات بالدريوش متضررون يطالبون بكشف خيوط الاستيلاء على أملاكهم",
+    "collected_at": "2026-11-30T20:26:32.849156+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Dubai rent payments get easier as new scheme lets tenants pay monthly - Travels Dubai",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEh6ZU93LXhJLVVBSXg1S3hRRjVra05HaC0wYzZEc0g3aTdTVXhUWFhvaFVuVjJrVlczTm9xNFlLdFVzcTJZVW5jeUNKZTJ6YmVwVENLVEZvYmlqNWoxQUNKa0JSeXkzOEJUOExIVzE4dnR2bWZaZG9FM1VuY3dHaXdUczdJVG9pUlBhMUNlRTNQU3lqMl9V?oc=5",
+    "description": "Dubai rent payments get easier as new scheme lets tenants pay monthly Travels Dubai",
+    "published": "2026-11-30T17:01:00+00:00",
+    "media": "Travels Dubai",
+    "media_domain": "travelsdubai.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "dubai rent payments get easier as new scheme lets tenants pay monthly",
+    "collected_at": "2026-11-30T20:26:33.485271+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "682 مليار درهم تصرفات عقارات دبي في 11 شهراً - صحيفة الخليج",
+    "link": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPT0tXY3FILVFib3BvWEFHNjlELWNDNW83VDFlNU5tWTllWU1oajFJa3YxMXZnTUtuaG9IVnpOV2dHSElUR1VRNzd3NHMyUmJ3YzI1TVRKZmZrQl9CNEFUZ193SGk4OS1POXJHS003eGxjWGRidDBhcXJFOWxfUkxuYjhCZkxYNkdVSURBSElpMDdiMmFTWF8zdWxtb1o3Unpyb3NuSGdEeURqRHhYX3Rfb1phSGFDdGliSXNNcjBYZ3JXVkQwTWxuZzVKdndGNkNsUEV0RnlyTGhwVEV2bHllMDlfSmpNUUo5WHd3eWRjM1RWN0RzTTdmanNrQTdoRkxXXzluU041MmIxQ2J4bFV2dHlXQkZzdHRwM252aW8ta3lCTEhDMkNhNFZ2czFCMWVTVjFXNmNGVF9OVUd5WS1TdUZpVTJ2Z3lidkdacVZJOXFFMWZfQlJxWHlQZVBmcDNkaXhGekhtLWVlQWlqU1RidDl0ZXhaWG1sTzB0QzhEVFhZbXppbUdDTkVvTjR0aVAybXJsNjgyS1Fqc181WW5UblNGMktIZzMtVUJNT3dzYmhOQldpdDRBU2lZckQyaTJzRWt0cGhQU0VLeDM1bnI3QkNiRWFiTFNiaVM2c2JRbXR4eEk0QkUwaTd3?oc=5",
+    "description": "682 مليار درهم تصرفات عقارات دبي في 11 شهراً صحيفة الخليج",
+    "published": "2026-11-30T16:32:47+00:00",
+    "media": "صحيفة الخليج",
+    "media_domain": "alkhaleej.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "682 مليار درهم تصرفات عقارات دبي في 11 شهرا",
+    "collected_at": "2026-11-30T20:26:33.962435+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "دبي.. إيجارات المنازل دون 100 ألف درهم على 6 أو 12 قسطاً - صحيفة الخليج",
+    "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOVXo3NjlsUTJJQlRjdWhrYmhEZ0wwV0pnM0wtWmJzVzRuYzBrcFBIelZycllzWXhYUmNITjYyZ1hQSFhXTEl0dWM1eXpZcS1sS29CTWJ2ZEVmZFVpcG9qOUZQc2NhYlRQcXU5U2pxVWlGcVRQZVpORFlHWFFyT2FvcXRJVWhvX2FCY1luRDFjX0o4WXYya2VQa2FVZXBRZjlxWU5fdFBRT2IxaWJpUXlONHVNdk4ycTFOUDJ1bzAtX1lCNFlfNmJBdzRRcGU4OTM0eFJUWko2NWFBc28zTWlQckFab0ZiMkhlV2prby0zalhnS2kyTHNZWE9fNkcxdGlpQ0h6djNIaFctbHdQOXRXUE44d0RMMm1zdFdPTkRwdk95dlNlbHp4VXRzQjhsY1Z1bmtGWnpEcTNRdUhWS3N1RzRTZEpXaFVXckJJa1hBalRtV0IyZ2RfUUdpZ0hwblRZWUFxSWw0OTRrTHVscGYzMm9WUlNqQzdpb24tMnNuaGZRZDM4eHVsYVRoQlpfZlQtVTNBSVRwX0F2Wml1R2pZcHFrSXItZ0xweWFKWFlLaXJsbDVKQlJnNWFJSGRLTzR5ZVk3cWgtY0VDZWlFS0ZmNXlJSks1M0JieXZNZXNtOEJiYmFPSzY0WVk4Z0U3SGVsVXJ1Y3FzTktpOWd3cUF3WGN1ajhKc2pfTlM3UGoyazMtaVlpLXNYY3IyT1ZUbnM?oc=5",
+    "description": "دبي.. إيجارات المنازل دون 100 ألف درهم على 6 أو 12 قسطاً صحيفة الخليج",
+    "published": "2026-11-30T16:31:38+00:00",
+    "media": "صحيفة الخليج",
+    "media_domain": "alkhaleej.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Marché résidentiel",
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "دبي إيجارات المنازل دون 100 ألف درهم على 6 أو 12 قسطا",
+    "collected_at": "2026-11-30T20:26:33.962821+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "«الإيجار بالسداد الشهري» في دبي.. 10 أسئلة تكشف تفاصيل المبادرة وآلية الاستفادة - البيان",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HdTRldTZWOTZxNzFFWi1NU21GUy1BMkFsZmZ6STNRYU5NZjY2c29pcE9EdUtxMVJvT0FoSlFnNGJDVWZGUXVlREJvVVNNdUhsNDBibDM2N091OW9yYlZWR1VaZUs5UVZjc3gw?oc=5",
+    "description": "«الإيجار بالسداد الشهري» في دبي.. 10 أسئلة تكشف تفاصيل المبادرة وآلية الاستفادة البيان",
+    "published": "2026-11-30T16:27:20+00:00",
+    "media": "البيان",
+    "media_domain": "albayan.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "الإيجار بالسداد الشهري في دبي 10 أسئلة تكشف تفاصيل المبادرة وآلية الاستفادة",
+    "collected_at": "2026-11-30T20:26:33.962722+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Paying For The Privilege: Reluctant Landowners And The UK’s Coverage Shortfall - Legal 500",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLXp1RDEwZXJtcXBmSkJQVzF2R0VKcFpoODlacGw2TFNIOXNhV1RfY2tIVS01RklYSjJ4SnA4RV9xb2dzRUFNVTk1OHdmZHJDQ25ROVRWX2ZLNEJjZi1zeVpzdklFOVlUdzFpVlV1NksxblVFV1dLY3lrdnpkeVJFVlYteTZaRU1CdkIyMDd6QkVJbWxlQ2JpN0g3ODhFVWRjNmUycTJDZkFia20xcnVLeWh5VVE1MmcxazUtMzE1MVBLbmQxX1padWVGVTNPVGlYNjFJX04wbUR2dU5JT2JuN1VkdWQ1N0o1cUs2Z3lzNA?oc=5",
+    "description": "Paying For The Privilege: Reluctant Landowners And The UK’s Coverage Shortfall Legal 500",
+    "published": "2026-11-30T16:05:01+00:00",
+    "media": "Legal 500",
+    "media_domain": "legal500.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Foncier & urbanisme"
+    ],
+    "primary_theme": "Foncier & urbanisme",
+    "dedup_key": "paying for the privilege reluctant landowners and the uks coverage shortfall",
+    "collected_at": "2026-11-30T20:26:34.751141+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Résidences Dar Saada : les préventes dépassent 16.300 unités à fin septembre - laquotidienne.ma",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHNxZFRUSnNKenFFLUtmNmkyN1ZvREdMRXo5ZVg0Y3NhaDBGTkIwRG0tU25yU256TWFGOHoxZC11M21rUFdmOHlxbFYxeDBQZEZmbmRIRHQxaWpIVzltbUFZX2Nvb3lXRW9nbVZiTTNXbGR2bDl4cFRYQlRicjZXU0RTR3ljVVdmaV90b2k2emNXZ1M5aWFoUC1qUkZCc25CZ05rUDVST05INkVLenVkS01rWGRFUQ?oc=5",
+    "description": "Résidences Dar Saada : les préventes dépassent 16.300 unités à fin septembre laquotidienne.ma",
+    "published": "2026-11-30T15:56:43+00:00",
+    "media": "laquotidienne.ma",
+    "media_domain": "laquotidienne.ma",
+    "country": "Maroc",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "résidences dar saada les préventes dépassent 16300 unités à fin septembre",
+    "collected_at": "2026-11-30T20:26:32.067148+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "TPT Investment Management launches $288m U.K. property fund - Institutional Real Estate, Inc.",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ1d0YmRlVm9Vbk1COUxLWm5QZjJQak5BMlp0akJwd1JSV2dnUVk2Q0dNZ0tGS1ppOVVXOGZNZEk4VzIxcGIzSC0wQzJOdmxTaUtBSVA5UV9RTUcyVTZHNWdBMWZseU1hbGJwODk4LS1BNWsxU0YzbVg1aFRYQnVYOHI0Rm9SekE?oc=5",
+    "description": "TPT Investment Management launches $288m U.K. property fund Institutional Real Estate, Inc.",
+    "published": "2026-11-30T15:56:17+00:00",
+    "media": "Institutional Real Estate, Inc.",
+    "media_domain": "irei.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Investissement"
+    ],
+    "primary_theme": "Investissement",
+    "dedup_key": "tpt investment management launches 288m uk property fund",
+    "collected_at": "2026-11-30T20:26:34.751373+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "التامك: عكاشة هو ثاني أكبر حبس فالعالم وغانعوضىوه بمركب سجني جديد فكازا. وها فين اختلفت مع وزير العدل وها علاش الاكتظاظ كثير بزاف ولا يعقل - كود",
+    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPV1lidXZtRm5uYlZJUnRrUVlmampfbnlWQ25xdDlHalJzc0FNOHNKV2s2MC1HR21keC1mNjJXX3RGNGdqaEEtTXh3SmppeHRnM1EybGdLMXU1MmcwRWNaOHVEMFUwMURSVkh3bGFhcHVEVWpUSmJ0WGFlNFR2WVlEZ2RSemZnRHF2NWg5Sjg5ZkZqZHNTSkJDbmloaEdpWHAycWhJN0F5eHpSOTRxcWoxTUpGMWFyeVUzcWxsTVF4SVAyeHdHQmJLNlRXYW82Z2xpUF9MaWNMNFB5dlRJZWVPQmdkeTZFRGZSbk5Sd25tbmlHd3E3Z1FxN01VNHk5dTg1OU1pS3BsTEZVdVRNU1I4VWFETC05anBNcF9oUmhEaVJDOGtlS2ltcHN3S0pCanRpOHhlUWdBNE1BNlJGaTBHaWg0MjdBeUJsakpoeA?oc=5",
+    "description": "التامك: عكاشة هو ثاني أكبر حبس فالعالم وغانعوضىوه بمركب سجني جديد فكازا. وها فين اختلفت مع وزير العدل وها علاش الاكتظاظ كثير بزاف ولا يعقل كود",
+    "published": "2026-11-30T15:31:49+00:00",
+    "media": "كود",
+    "media_domain": "goud.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "التامك عكاشة هو ثاني أكبر حبس فالعالم وغانعوضىوه بمركب سجني جديد فكازا وها فين اختلفت مع وزير العدل وها علاش الاكتظاظ كثير بزاف ولا يعقل",
+    "collected_at": "2026-11-30T20:26:38.840993+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "«الكونغرس العالمي للعقارات» يناقش مستقبل السوق بدبي - الإمارات اليوم",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZGZPSmhEWVIwN3loYnpTZThPRnptTTNOeW5NazB5ck9mMGduYTdNM0YyY0RIMER3cGhrQVBnVGEyZHlUMHRmbFhfa3Rmdmp1SjRrcU84OFFtbHZPdXF1akk0Nk9ObDhBYmxUYTEwOHhVTTg?oc=5",
+    "description": "«الكونغرس العالمي للعقارات» يناقش مستقبل السوق بدبي الإمارات اليوم",
+    "published": "2026-11-30T15:31:30+00:00",
+    "media": "الإمارات اليوم",
+    "media_domain": "emaratalyoum.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "الكونغرس العالمي للعقارات يناقش مستقبل السوق بدبي",
+    "collected_at": "2026-11-30T20:26:33.962505+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Beyond the Sale: World Realty Congress 2026 to Explore the Future of Dubai's Real Estate Sector - Biz Today",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTjdiSjdFdjBmSHFSN21haEIzMl90SHF2SXNKTHdmOW40QnpjUzVBVFlUMnhWY2x3SG1CWUx6RnVBZ1hQOU0tNEhoWEktbGc5N2t1ZHA4Zm1SVFhET0I2N08wdTVfOFNzdkZveG0zaVZBV1BCR05OcmR4OFZPT3N5Wk5vLVZHd3B6by02X2liSFVLVGpvRmhyTV9UblBYNVl1eTRpVjVfMmVRZmY4alRoRXFiV0tQSWdDQkxENzFPVkxkYmV0c1VNakN1TQ?oc=5",
+    "description": "Beyond the Sale: World Realty Congress 2026 to Explore the Future of Dubai's Real Estate Sector Biz Today",
+    "published": "2026-11-30T15:21:57+00:00",
+    "media": "Biz Today",
+    "media_domain": "biztoday.news",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "beyond the sale world realty congress 2026 to explore the future of dubais real estate sector",
+    "collected_at": "2026-11-30T20:26:33.481561+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Pallas Capital expands UK portfolio management team - Alternative Credit Investor",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT3VYLUJ6VVVzYnpIalJibzVYamR2d2EtWUpxZ2FUZXhBMlFmQmcyc0tNV2lpSzd0b1RRQnMxNjJJbkNuWm5wUDNBY2pIOE42RFNrRXRRVlduaDMyOGRyd083bkRMNU1lWl95a3ZsU2d5N0VOZG01V1cyclQ4TXlvcHllUnZ0LUhYbDNLRjRudmczUjVFMzZuNUJjQ2dTSXplYUo4?oc=5",
+    "description": "Pallas Capital expands UK portfolio management team Alternative Credit Investor",
+    "published": "2026-11-30T15:13:06+00:00",
+    "media": "Alternative Credit Investor",
+    "media_domain": "alternativecreditinvestor.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "pallas capital expands uk portfolio management team",
+    "collected_at": "2026-11-30T20:26:34.751428+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Property transaction fee cuts boost momentum for ACRES 2027 in Sharjah - Big News Network.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbE5pVmZBSGdsekZvR3VXUWpWR3d6UEgxbmdyTzhCMTR3djRfMnVYdHRqbTl2RGlEQkViRkZmbEg2MnBkbHZVeHpXOFNBVDJwby1QdEJsYnduck1HUF9WYXN5SkZsUlRHLVpnZTR6Mjd1SzF2SVdKcjdjMVQ0WlRmU2wydk0wbzRCM1k0QUxtN0FCZmRWU0xYQmhsX3BoenB3V3FqMWltUHo2bE1SN0FwZHhQVGxMYTA?oc=5",
+    "description": "Property transaction fee cuts boost momentum for ACRES 2027 in Sharjah Big News Network.com",
+    "published": "2026-11-30T15:10:00+00:00",
+    "media": "Big News Network.com",
+    "media_domain": "bignewsnetwork.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "property transaction fee cuts boost momentum for acres 2027 in sharjah",
+    "collected_at": "2026-11-30T20:26:33.484934+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "هل تتجه أوروبا نحو اليمين؟ الانتخابات الإسبانية تعيد فتح النقاش حول مستقبل اليسار - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNU1c5b1ptRkp4dVlCTk05RmFzN1BJUVdROHA1QXNndW9VZWkyV2ZZMXNjU2I3N0wxdVIwdWxqQ1hsVUwzVHBNNWFqc3ZiaE15YjBSUGJwLWNxSWJlNE9idTlLQ25sVU1zZnpadEFRUl9jTk5FU0RoQk1pNWNwRUh1dHNFUXljdzBMdWluSUtfQ1Exdk84VDFRdm5DUmpscnlDTWxaMnEzdXhPTzk3dHI4NVdNQUUybTB3Q1k2RTF3RGdfcWNCVGF5SDlYY3RRQ1g1QUpld1dMYjVqelE0dndRbEJuMVhYekxwcnpHdnZ4UkRjY3Nud1RrNGNtSUNBOURWaE04ZzJHb0RVa2VnaDE3THgzVll3cWZFcFZFMDA3Yk9OSEJfVjE4SVJPbVNjX0JaaFgydDBTMklmdkFoZFdJWDdB?oc=5",
+    "description": "هل تتجه أوروبا نحو اليمين؟ الانتخابات الإسبانية تعيد فتح النقاش حول مستقبل اليسار برلمان.كوم",
+    "published": "2026-11-30T14:37:48+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "هل تتجه أوروبا نحو اليمين الانتخابات الإسبانية تعيد فتح النقاش حول مستقبل اليسار",
+    "collected_at": "2026-11-30T20:26:39.444367+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "بالصور.. حموشي يوسع التعاون الأمني مع آسيا وأوربا على هامش اجتماع “الإنتربول” - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4dV9XenZiem9qTVlYaWhlMFF3Ny1vT0lHeDJPaS1oaHBCd1cybWNRZGZCZGRYLTFWU0dpVm1sUER2cmRq?oc=5",
+    "description": "بالصور.. حموشي يوسع التعاون الأمني مع آسيا وأوربا على هامش اجتماع “الإنتربول” Assabah",
+    "published": "2026-11-30T14:30:42+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "بالصور حموشي يوسع التعاون الأمني مع آسيا وأوربا على هامش اجتماع الإنتربول",
+    "collected_at": "2026-11-30T20:26:37.851509+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "ACRES fee cuts reinforce Sharjah’s real estate growth - Sharjah24",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LNkxEaGhLc015X3hiSmdheXBYbEprU24za3hkUkFyTkhZWVZGMUxWTmx5cHhvRUxTUmRxbGpKMVZOQ2RFMmdpV2kyNnppOGlwSk41S3o1ZUlfaTEwZXc?oc=5",
+    "description": "ACRES fee cuts reinforce Sharjah’s real estate growth Sharjah24",
+    "published": "2026-11-30T14:26:49+00:00",
+    "media": "Sharjah24",
+    "media_domain": "sharjah24.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "acres fee cuts reinforce sharjahs real estate growth",
+    "collected_at": "2026-11-30T20:26:33.481749+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Can Canadian Net REIT (TSXV:NET.UN) Keep Growing Its Payout With Fully Leased Net-Lease Properties? - kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZkN2U0I5T0hEdXJXVGdmV0xDNWlKbk1ITXdaS3pwTDE5VmxscGc5XzdReERqdDFsb1JReXR6eTltVlpSSnk3YXpFNC00cWxVMVlVQ0lBVEV3elBBU1Q2ZUFpdkdFQlR3RlZxeGdQb0NwMlVhS0hRNlJhdlJlSzJ4cklYeHdKUmdrTHdkMjdEeDRHQnkzSTBYQklGcWVIZktSYnRSOVdkdFlSU2s2S0ZxRUJVb1B1dE5QSG1xdUc1NXIxV25wVVNJQ0lJbDllQ0U?oc=5",
+    "description": "Can Canadian Net REIT (TSXV:NET.UN) Keep Growing Its Payout With Fully Leased Net-Lease Properties? kalkine.ca",
+    "published": "2026-11-30T14:12:00+00:00",
+    "media": "kalkine.ca",
+    "media_domain": "kalkine.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Investissement",
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Investissement",
+    "dedup_key": "can canadian net reit tsxvnetun keep growing its payout with fully leased netlease properties",
+    "collected_at": "2026-11-30T20:26:37.313361+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "682.2 مليار درهم تصرفات عقارات دبي في 11 شهراً - البيان",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUzVSMnBsQlZ1ODl1dmNlZnJ5aE1zYkRxTXdoRUt0R2JleFE0aDB0MGd1bG9Hd3RBazdmV3pLMkNIQU90NDA5QjhueEFVRF9jekE3cUk5SE43bUxsMjlvZFpkNzVJMUZ4SG0w?oc=5",
+    "description": "682.2 مليار درهم تصرفات عقارات دبي في 11 شهراً البيان",
+    "published": "2026-11-30T14:10:00+00:00",
+    "media": "البيان",
+    "media_domain": "albayan.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "6822 مليار درهم تصرفات عقارات دبي في 11 شهرا",
+    "collected_at": "2026-11-30T20:26:33.962558+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Real estate businesses back UK Budget REIT tax changes - Pinsent Masons",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ2tTR1pFMVRwcDZVUnBIR19YaTBrQ1ZieTU3cnlBY3UtRGI1VlRNc3ZGbVRzamRFZWxEYWVxMWgtRzRVNHdtV01vTmwydWtyQ2hSZ3NhdzVVU3YwTUg0TTBGaVU1MWRmRVRZOHJTLXRPVVhjSnZ2ZUZSSkFoejdjM3RQcko4Z2J2djdkaGtQNXdZQ3FFdUpmMmRLOFRTZw?oc=5",
+    "description": "Real estate businesses back UK Budget REIT tax changes Pinsent Masons",
+    "published": "2026-11-30T13:55:17+00:00",
+    "media": "Pinsent Masons",
+    "media_domain": "pinsentmasons.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Réglementation & fiscalité",
+      "Investissement"
+    ],
+    "primary_theme": "Réglementation & fiscalité",
+    "dedup_key": "real estate businesses back uk budget reit tax changes",
+    "collected_at": "2026-11-30T20:26:34.751044+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "30 ألف درهم مقابل الأجوبة.. تفكيك شبكة للغش في مباراة التعليم بتازة - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qTV83a2VxVFpQUUlwSHBQdHdLQVlsenVyT0RMWTc5OHNIYTItSVl3ME1PSlR0UHFZS1ZCdTgzbEczWXYw?oc=5",
+    "description": "30 ألف درهم مقابل الأجوبة.. تفكيك شبكة للغش في مباراة التعليم بتازة Assabah",
+    "published": "2026-11-30T13:27:43+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "30 ألف درهم مقابل الأجوبة تفكيك شبكة للغش في مباراة التعليم بتازة",
+    "collected_at": "2026-11-30T20:26:37.850606+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Plaza Retail REIT agrees to $1.3B takeover by Axia Real Assets - BNN Bloomberg",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRHBzNkdpUjFXX19xQWJwUUNmQjFCWVhpSU5zMXNMMDhCVnVBUF9zQzRTb2RWd09pN3ZYMlYtWXk3UUI0UTRUSWxvdHVpSzAzV2diQ1VVOUlJUmxrMjJYSHhvZDVXRUZKWW5NWWtydmxOT2FidWtMOHJtemc4dUNwS20tWHR3c3BobkFGQm5FYjEzbEJhN0xYU2ZtcmU0UktiWDU0R1Yyb2JrWTBpcGJSOWFOTnN6UElBbzdSVUI1VQ?oc=5",
+    "description": "Plaza Retail REIT agrees to $1.3B takeover by Axia Real Assets BNN Bloomberg",
+    "published": "2026-11-30T13:00:33+00:00",
+    "media": "BNN Bloomberg",
+    "media_domain": "bnnbloomberg.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Immobilier commercial / bureaux / retail",
+      "Investissement"
+    ],
+    "primary_theme": "Immobilier commercial / bureaux / retail",
+    "dedup_key": "plaza retail reit agrees to 13b takeover by axia real assets",
+    "collected_at": "2026-11-30T20:26:37.313551+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "جماعة فاس كتوجد باش تقيل عدد من الأعضاء وغادي تدرس تهيئة الطرق ومواقف الطوموبيلات - كود",
+    "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQVENkeEs1WkJXSVgzd0h1M0FkVlJxZkVsN0RtR2thOTFNS3ZJbGwzUzdaZmsxa2ZFTW1JYy1WRzAxQ2lSN3pOMGVoMzA1TDRiMGIycHVhZ0VycTRuaFY1ZTdicTVhSU1LRDNOWjhVcWlqNWlGd1UzYUpWMThnc29UNWR3aTAxQjRrb3FtS0NhRUxlYXpTdDFmcFJkcWtOd0NFZkRIZm5WUHpEMEd6dy16NkwzVERBM0hoMy1LRFRQWElTaVpNUllZTDRXSUQ5c000NXFqNng2c05MWFVLUXJkdDFLY2YzenRNb3YxdG9Xa0JUMzZ0YmRkNzFwWVZjRFVqR3FPaThqdjl5dGZOWE9RcU5aQk5PcHY2Tkd4LUJyeXYyLXZ5Z25RRGVRTzh4WDFoWmo1SUE2UUpyb0p2ZlZUbEtPM1pBVHlQNXotbg?oc=5",
+    "description": "جماعة فاس كتوجد باش تقيل عدد من الأعضاء وغادي تدرس تهيئة الطرق ومواقف الطوموبيلات كود",
+    "published": "2026-11-30T12:46:23+00:00",
+    "media": "كود",
+    "media_domain": "goud.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "جماعة فاس كتوجد باش تقيل عدد من الأعضاء وغادي تدرس تهيئة الطرق ومواقف الطوموبيلات",
+    "collected_at": "2026-11-30T20:26:38.841056+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "أرباح شركات العقارات الإماراتية ترتفع 15% إلى 21.9 مليار درهم في 2026 - XTB.com",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdjZCTnRJcXNRSWlvUlpJUHZHaHFRQmNvUEN0a3FaR0JtcDBQaEQtLTlVbWdKLVZIbkViWDlyWlpFLUg0QlZ1SjRlaWY0SFNBdjU2TmdLbTBJZkJFbjJ0YkIybGN5ZzJ6VHIxcE82NGE3RFRlNmdpdDU1OTlkY3BaZUNySW4?oc=5",
+    "description": "أرباح شركات العقارات الإماراتية ترتفع 15% إلى 21.9 مليار درهم في 2026 XTB.com",
+    "published": "2026-11-30T12:25:16+00:00",
+    "media": "XTB.com",
+    "media_domain": "xtb.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "أرباح شركات العقارات الإماراتية ترتفع 15 إلى 219 مليار درهم في 2026",
+    "collected_at": "2026-11-30T20:26:33.965278+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "دبي تطلق «الإيجار بالسداد الشهري» لتعزيز مرونة السوق العقاري - صحيفة الخليج",
+    "link": "https://news.google.com/rss/articles/CBMigwVBVV95cUxQU2w4R1hjQUgzSHRlZVljWlBJa2xQVzZuRG5NcDFCb1VkZWE3ck5xcEZBRXVRMHN5MDB4MEl6dlFkNmtCeHdYYVdIM05RY1g2eHJNWWk1ZkZoWmZVRUNHbG1SVXZBQjFkLTJaMG5PYmxMemc1SGhEb2kwWlI2dFhUMU1BU3BxT3JqUG8xQ2VkX25acjBxcFR2dFhsY2hvLXdQdVBOem53SmkwQlhubThORWkzdG5Fdkt4TkZlZEphR0M4ZGI4QzhXUWdtV2lOcEtqa0VNN29nWE1yLVdoa0drZFlBOHVoTFdoZEcta3BCNWk2X2pVSzhxMk9CMWdZRmFVYU1STEhMd2lkb2dVT0ViR01wOTJRa3Boc2JuczhPTmZSQllEdHBUdFR5WGNBdGdZWVVtSVI4M1ZVSk90SGNqTzFRTFNYWktmRjcyalFPeEs3T0Naa1c2ZURrbzNtVGdsVVBQdDd6aV9sNGhBMnAzZWZaSC0wMEZBa2ptb3IydS1lVENVWGhNVmVCeXhqLVVuWnZHN3UzbEFfRVJ4Y1pUMmNRYzVrQVh4X1pjMzBJSHRWaFNXcHBVMDNQQVMtR2lpZmtJZ0swX1owUl94WWlsblNEcGJGeGRXRGwtSDM4MmlvYzRnM3RSbURmVFNMV21UcV90M1ZjVWl2OXNPc2RJODFldGh2T0lzYkl2TnFfSDdzWjFXZjFlQ2FpMEJZMWNRWEszSHE5SVBUS2F1TjAzQ2tTZllXWmxMSHVzWXpnajhUWDF1VXc3UnZSRWNldFR1aC1BcWhIbFh5S3NrYXhhOHk2NHpYQUt4SWlqM20yUlNOOXZ2bGV5cTR2eWRpcXEzNElz?oc=5",
+    "description": "دبي تطلق «الإيجار بالسداد الشهري» لتعزيز مرونة السوق العقاري صحيفة الخليج",
+    "published": "2026-11-30T12:12:25+00:00",
+    "media": "صحيفة الخليج",
+    "media_domain": "alkhaleej.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Foncier & urbanisme",
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Foncier & urbanisme",
+    "dedup_key": "دبي تطلق الإيجار بالسداد الشهري لتعزيز مرونة السوق العقاري",
+    "collected_at": "2026-11-30T20:26:33.963058+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "46,3 مليار درهم للصحة.. بجيجو يكشف تفاصيل ميزانية القطاع برسم سنة 2027 - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tbEF4VkQwQzlPQWVjYjhPOHVhMy01Vkt6NEN1TmZ1Q2dMd1E1NzYzV3pfYW0xUHpDa19RRnVkbWgyQVZQek5ZX0dUZWVNOW1KTkhDeUVQaw?oc=5",
+    "description": "46,3 مليار درهم للصحة.. بجيجو يكشف تفاصيل ميزانية القطاع برسم سنة 2027 هبة بريس",
+    "published": "2026-11-30T12:06:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "463 مليار درهم للصحة بجيجو يكشف تفاصيل ميزانية القطاع برسم سنة 2027",
+    "collected_at": "2026-11-30T20:26:38.445871+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK property industry awards recognise 144 agencies - PropertyWire",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2hYTXlkM2djdkVWZVVPenM2ZFNSZ1h4enZYVzNNck5ybGxDbF92emtFNVlXcjNqSXJBSHY4OUlNLXhhYTlxQUJmTEpyb0ppNW1uYUQ1M21SQk1GOVJZdzBKN3Eza2JJZDJ6S0xvdEdfWEt2TnJNN2Z2TVRmZHRGTW9qaDdUU3R2ZjRtWTJn?oc=5",
+    "description": "UK property industry awards recognise 144 agencies PropertyWire",
+    "published": "2026-11-30T12:03:09+00:00",
+    "media": "PropertyWire",
+    "media_domain": "propertywire.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "uk property industry awards recognise 144 agencies",
+    "collected_at": "2026-11-30T20:26:34.752499+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Dubai Land Department, Emirates NBD launch monthly rent payment initiative - Emirates 24|7",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa04tWFFXUU9xOC16YThkVHMyeTBac3VUZDQxc0trMnBNOVFfUEhtMjJ0Y2JvQ3FndXNWZEptNWNSNFhNQnRITUlLQnR1Z3B1M1JtUWVrbWllcWpNZnNJQmZTeUYwZlZuNTRFMUhmR0RPYktNREtPZENpb19JRFNhejhWN0N3NTdYOEdSS3JONmRqVHp1SVl5WjJLR01GcTFkLTRTTDJaWk44LWFzWkQtcUdFcElZQdIB0AFBVV95cUxOOGlGNl84c29HSFg0ZmJURmxnUXZnWE43dDdHMmpHLW1Ud0FOcmJPYlFkcllyb3pLY3ZXQVZoejl4UXVGLWxCdDR5blQzNFRnZmdSeFQxVkJVS2RrUGZ2M3RyNTZtSERPcjNvczBOVHA5OEhaLUxwZDc5dHMyb2ExZ3l4Y2FhdDlOa25xanh5V0tlR2Zqdlo3MEUzTGtBeVg5dXN1X0hxODcya3FYbTJYcVhyMllTME95aHNDTXFVWW0zSGNWenctbXE4ME5UQmc1?oc=5",
+    "description": "Dubai Land Department, Emirates NBD launch monthly rent payment initiative Emirates 24|7",
+    "published": "2026-11-30T11:45:00+00:00",
+    "media": "Emirates 24|7",
+    "media_domain": "emirates247.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Foncier & urbanisme",
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Foncier & urbanisme",
+    "dedup_key": "dubai land department emirates nbd launch monthly rent payment initiative",
+    "collected_at": "2026-11-30T20:26:33.482468+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Susan Cardinale Named Top Real Estate Agent in Carmel by RealTrends 2026 | Best Real Estate Agents for Buyers and Sellers 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWnVWS2VaaU55b2JiZUpwYlVsV0c4T01UU0szY1lBQTBxS2VKa2NuQktjZ1RsUnVhUDhRM3lFN2ZaV2gybkY3NmR5V0dHbzhTY3NDam1URTI2X2JKbTBZOVlmcV9mV1ZJemNBcUM1NE1DMUkyUTBZYzA2U1pnSkQ1V0FSSXNPRG1OZTktNVRYMml1cnBLWGxKNEtCSndteFlleE5ET0xCejUyRmJhWEstb1d0dF85TXdkRkJyVUtHQlkxNjhJTjRTbWNTeHo5enhGdUVqcEFuM2ZxLWdrWjE1emduUkNYclpDUFEtdzluTVB5dVpjVlUwNkVvOUgwTXlZWkt2V2tIWQ?oc=5",
+    "description": "Susan Cardinale Named Top Real Estate Agent in Carmel by RealTrends 2026 | Best Real Estate Agents for Buyers and Sellers 2026 USA Today",
+    "published": "2026-11-30T11:34:04+00:00",
+    "media": "USA Today",
+    "media_domain": "usatoday.com",
+    "country": "États-Unis",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "susan cardinale named top real estate agent in carmel by realtrends 2026 best real estate agents for buyers and sellers 2026",
+    "collected_at": "2026-11-30T20:26:35.283227+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Top Realtors Team Blair Tahoe, Named #1 Real Estate Agents in Tahoe City by RealTrends* | Best Lakefront Realtors 2026 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTTRSaGp5UU1FUG1GWDV3UzdiNTNUUWNwZDdCV0FwWE14Z25ObUNEM2RLdXdOcGl0R213OTVsWE15aThKUURkblZmV29ZU0pDVWQ1LTBjTlZHSXhQN2ZpNWttQzNlWTFNLW1kX1RMUndLRkw0ak5Wa3hOemg3aGZDMlRCRXlpUGFUbUxtaFdqblZVOEUwbDFJMEhZczBESjJ3SFVKSVFfVGE2SEV3V21QaFozYUNvWnNxQi1LVkJVdlB6MXl4MG5xalZIZy05WnhqSHdaWnY4LUY5UnNSekxlOXctNF8tTEdJcmVWZXZ4dmR3ZEl2QjRyRw?oc=5",
+    "description": "Top Realtors Team Blair Tahoe, Named #1 Real Estate Agents in Tahoe City by RealTrends* | Best Lakefront Realtors 2026 USA Today",
+    "published": "2026-11-30T11:34:04+00:00",
+    "media": "USA Today",
+    "media_domain": "usatoday.com",
+    "country": "États-Unis",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "top realtors team blair tahoe named 1 real estate agents in tahoe city by realtrends best lakefront realtors 2026",
+    "collected_at": "2026-11-30T20:26:35.283357+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Josh Dempsey Named in Top Real Estate Agents to Watch in Calistoga | Best Realtors for Buyers and Sellers in 2026-2027 - USA Today",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOX1l4SnVvTE9IMlcwclptamdzM181UkRnUUlkTFFoZGxrZ3p1RUxwbHJjTHNYR3VTekEzdVVfOERBSExLYjZfMURVTEU5T0JvSnNRZ0dabXJMdUFXb3VPTE9LZEo3b1BkV2Z2d2djdUJpeTRONGFCWEFDSkRsamdtZ1VEUlhrWlVqQjlESXF3WUxOdTBKOUlZdzkwMFZNQ1ZDVDBzbHBsNnhEa2hWQWlkYUl6bGxJcXJXRlZranZJRkxsOEJ6Tk9zcUpUdlhWaUMxalpYaUtLSUkyeC1ILXlRd1dwLWlfb0g5MjNiM3BWUGxyTVVJdXdwNmZBcDI?oc=5",
+    "description": "Josh Dempsey Named in Top Real Estate Agents to Watch in Calistoga | Best Realtors for Buyers and Sellers in 2026-2027 USA Today",
+    "published": "2026-11-30T11:34:02+00:00",
+    "media": "USA Today",
+    "media_domain": "usatoday.com",
+    "country": "États-Unis",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "josh dempsey named in top real estate agents to watch in calistoga best realtors for buyers and sellers in 20262027",
+    "collected_at": "2026-11-30T20:26:35.283037+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK Mortgage Approvals Edge Higher in Subdued Housing Market - Bloomberg.com",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG5iU29Xb2pOMHBfQldBZXRlV0lZRk9DcEZQQlpYaGRTQm5Bd09JcDdmRjlEVENVRzVKaGJQdkNIR0ZlSF9YaXNaQTFCcVY2eDVzX216OWMtenk5V0lYYnpEWk5lUk00ck9QQlNiZ2tCdERtWlhBU0VpLXZzVUhHQ2E2TXJ2QVNRTjM3YzUwX2kwR3piX21pSzNONFRfM1I5UzhNMG1WRGFibWVtY3cw?oc=5",
+    "description": "UK Mortgage Approvals Edge Higher in Subdued Housing Market Bloomberg.com",
+    "published": "2026-11-30T11:26:08+00:00",
+    "media": "Bloomberg.com",
+    "media_domain": "bloomberg.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel",
+      "Financement & crédit"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "uk mortgage approvals edge higher in subdued housing market",
+    "collected_at": "2026-11-30T20:26:34.753298+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "À 24 ans, il veut devenir le \"ChatGPT de l'immobilier\" - La Libre.be",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTZUQ1Q4ajR0aFlMb2hfNHBWRkJIaGNyMUFEYTA4T184LVRraFpQQkVOMXhVbUtrTG1rR2RNWlVMZ3ZkZkJmcnBsbXNwWTFBOWpTTDlrd0E2MUZVLTNCTXJVTmVhcXVNSmZwdkZlNFJ0UVlNSmsySU5YQVVNTDgzcUxfZjVWY21yc0VjcHRKU1NhUWxxN3dPM0YxcFc1WEtJVDRjaHZaTFNlczl2Q3I4YjJvUHB2QTM3Wk9tNHlPU2cyV0tU?oc=5",
+    "description": "À 24 ans, il veut devenir le \"ChatGPT de l'immobilier\" La Libre.be",
+    "published": "2026-11-30T11:21:00+00:00",
+    "media": "La Libre.be",
+    "media_domain": "lalibre.be",
+    "country": "Belgique",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "à 24 ans il veut devenir le chatgpt de limmobilier",
+    "collected_at": "2026-11-30T20:26:30.901181+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Immobilier d’entreprise : Caroline Hussenot nommée présidente de BNP Paribas Real Estate Valuation France - MySweetImmo",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUVd6MkVlZS1KTDV2dVMxckllTkp5N2cxWFZsMXpqZDlfTTdlRFJ1WW9qVTBhRGVDVmk5WVRPZG5yTVRfTlhybUV4QngzTnd3c3E0ZG1rVE1RSzRzc3N4bWdQczltTXBTbFhrNkpoREdJbU9sR1k0Uk9nWi1tTXhsYllCbDE5b1BLWk5Ia20tbXljTkhBdGpOZlVRSnZfZXo2blZvcw?oc=5",
+    "description": "Immobilier d’entreprise : Caroline Hussenot nommée présidente de BNP Paribas Real Estate Valuation France MySweetImmo",
+    "published": "2026-11-30T11:17:52+00:00",
+    "media": "MySweetImmo",
+    "media_domain": "mysweetimmo.com",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "immobilier dentreprise caroline hussenot nommée présidente de bnp paribas real estate valuation france",
+    "collected_at": "2026-11-30T20:26:30.260605+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Dubai tenants can now opt for monthly rent payments when registering, renewing Ejari - Khaleej Times",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa3IxS2YwRG41aHNpbXdHVXltbExtMzF1eGFtUVlWeE50azNTa05hdnM2dXF4bEpZZEU2MVhXeEo3dElJdm5TVmhTM3VWRm9uUGJtRk4yOHlVLWJuZzRQbm5XZU8yblZwWjJWRVlkR1ZWWWNhTFp5TVVyZDFScmIzbnRzZ1M0VVdUQlVpV0dQUEpzNVZOMlVoYzQzUV9fOTRGbDdMcGNBTGVHUWZ2U05wMmszdWs3UDTSAb8BQVVfeXFMTjRlbG5TV3dDRDFWNUJNTUhPNHdENWhxSmJWbXJKcUZ3Ulc3alhYQTVGSnd4NGxZOVhiYS11eEdsRy1TQktQdTMzNkpnZ3laY0xNZnhlVV9DQ00zel9ncmxiNnV1YXp1SkgyTUttZjdfeUlKVGpWTGF2U3o3eThyMVVFZTU3WFFVQU95Ty1nTVc5MVNtR3c3WEY0RlFfUjk5QWZvM0VuS3NERlBfOVp2a0pzUFRER19LMzlBOWJTb0k?oc=5",
+    "description": "Dubai tenants can now opt for monthly rent payments when registering, renewing Ejari Khaleej Times",
+    "published": "2026-11-30T10:42:03+00:00",
+    "media": "Khaleej Times",
+    "media_domain": "khaleejtimes.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "dubai tenants can now opt for monthly rent payments when registering renewing ejari",
+    "collected_at": "2026-11-30T20:26:33.482940+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "هونغ كونغ تحتضن الدورة الـ94 للجمعية العامة للإنتربول بمشاركة مغربية - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0Z3BxVnVDV24taDFySHJUSDN5SjVfZENkdUZJQ3VFbUpEcEk3dGNaa2doeV9RNnlGbFk1YzBmRUNLb3JZ?oc=5",
+    "description": "هونغ كونغ تحتضن الدورة الـ94 للجمعية العامة للإنتربول بمشاركة مغربية Assabah",
+    "published": "2026-11-30T10:26:29+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "هونغ كونغ تحتضن الدورة الـ94 للجمعية العامة للإنتربول بمشاركة مغربية",
+    "collected_at": "2026-11-30T20:26:37.850814+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Introducing The Collective: BOLD Developer begins a new chapter in Dubai South - Khaleej Times",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnVhVXF0WlIybkQ3Z1owR0FrMjFzbXRFaUx6enQyNXNXWExsbmlXcUlsRHFkRnhFbUk0RGN4YjJvS1lnVWhMWUI4elFHMHVtVnRSZDMzdjFwN1VQbl9wa1FPWWNYa3h5MGplOGJXWkFmNFpIVExzckE4YkxlWnd6TFYzSzdqNHliRmtlSGd6M2szQ19mSHc4TGxqX3dQR1Z6cFVocmFzYW9DSW9PUXlZbmpkSnUxR244N0hsODJGTGpiQdIBygFBVV95cUxOeExubUJvdWhFdDNtdDl2M250RHZpUVk2d2Y3Z3h4RTlEUXNGVHIzT2JJNFFNeDBuN0ZNcTB0UUZmN0xQMF9QaktUTmphR1Nnem13aU9YbXhZRm5valJyb2EzalRmUGFTQWhyaHVUN1dQeGF4bTdEU2tGcG42S1NkbG5jQWxyMnZUS2s3RHA2Rm96aFdQN0tJWkFvSUdiRXRHbmVISWM4QmlNTkNNWGtuci1FY09mMlA0T2ZyZnIyTmJwMGNvSUphYWlB?oc=5",
+    "description": "Introducing The Collective: BOLD Developer begins a new chapter in Dubai South Khaleej Times",
+    "published": "2026-11-30T10:26:18+00:00",
+    "media": "Khaleej Times",
+    "media_domain": "khaleejtimes.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Construction & promotion"
+    ],
+    "primary_theme": "Construction & promotion",
+    "dedup_key": "introducing the collective bold developer begins a new chapter in dubai south",
+    "collected_at": "2026-11-30T20:26:33.482662+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Dubai tenants can now pay rent monthly via the REST app - Arabian Business",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4Tmw1OVdpaGh2QkNPZnYtWlFuOGUzdURiM1REdVBTbkxSRjBfMXd3by1qYkRkbW4tUWs2c1c0N192MFR6Z08tYXljeVpwY0xYTFlzbXNfc1lVdVltVW81cXNEWnpjelgxQk9nM3lpNGltSkFP?oc=5",
+    "description": "Dubai tenants can now pay rent monthly via the REST app Arabian Business",
+    "published": "2026-11-30T10:14:56+00:00",
+    "media": "Arabian Business",
+    "media_domain": "arabianbusiness.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "dubai tenants can now pay rent monthly via the rest app",
+    "collected_at": "2026-11-30T20:26:33.482354+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "تأكيداً لما نشرته «الإمارات اليوم».. دبي تطلق مبادرة «الإيجار بالسداد الشهري» - الإمارات اليوم",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CUmhlYUhrdFBrSVZmcnozNGRRVTJyOFJiaEJNS1ZsdGM2TUg1X3NoRVNFUF9fcFlVVUVCd3ZBcmdJN3BSbDFrcG1UVkhYYUcwYklEbWEzRm8yWHR4LWhiSWZaTjl3MGtsUm1RZU1kei1TT2FWQlhuUkZjSQ?oc=5",
+    "description": "تأكيداً لما نشرته «الإمارات اليوم».. دبي تطلق مبادرة «الإيجار بالسداد الشهري» الإمارات اليوم",
+    "published": "2026-11-30T10:10:03+00:00",
+    "media": "الإمارات اليوم",
+    "media_domain": "emaratalyoum.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "تأكيدا لما نشرته الإمارات اليوم دبي تطلق مبادرة الإيجار بالسداد الشهري",
+    "collected_at": "2026-11-30T20:26:33.962620+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Colliers forecasts selective opportunities for UK real estate in 2027 as market divides widen - Colliers",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVBDVnBtWk5YVGplZzdBRk43ZWdrQXptcGlOdzdaMGpBbl9Sa0dUcDlSaWNlakpqOS1FUXdxdGhycVEwY0VpVW5UWmJMWXpNRzJtM0ZlS3NENzN3eTVjcHBwRDVVSE9wU3hFY3hFREdiZUJvM2Z3YW9lNkR5Qm90LVRuMDZFMFU1ZWl3Q3ZMb1BFbW0xQ183WXJBYTE3ekxmbWhNYUxGcEZ1ZGVIUTNjaDFjMzM?oc=5",
+    "description": "Colliers forecasts selective opportunities for UK real estate in 2027 as market divides widen Colliers",
+    "published": "2026-11-30T10:07:30+00:00",
+    "media": "Colliers",
+    "media_domain": "colliers.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "colliers forecasts selective opportunities for uk real estate in 2027 as market divides widen",
+    "collected_at": "2026-11-30T20:26:34.751205+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "What will shape the uae property market in 2027: Quality, connectivity and execution - Khaleej Times",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1FfVV9xSUc5UmFJd0JkYTZjcFhJT0N4dkZXTDV2RGtwS0dZTGVGTU1uWHhrZlZRUERzSjNQSkMxSS1FNUo4QlZuLUtldGtNWkVDSTV6Uk9BZU5MNWV1dEpvM3hfdm4zb2FlenhVOHR6Rk91WkxBT3dTeUdhcVl3WGVXMVIxQWJmVko3UWNKSV95S1lwcTFzZEVVSVY4bnNlOUZjdXFUUVFQbUtPcmRlRmVTei1NaFBYWURONm5kam1tc0VENFRSY1JBNlNERWpTZmN1Yg?oc=5",
+    "description": "What will shape the uae property market in 2027: Quality, connectivity and execution Khaleej Times",
+    "published": "2026-11-30T10:00:00+00:00",
+    "media": "Khaleej Times",
+    "media_domain": "khaleejtimes.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "what will shape the uae property market in 2027 quality connectivity and execution",
+    "collected_at": "2026-11-30T20:26:33.482147+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai - FF News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzY4akVPOVhZVThENmp1bTEtVDlSWlB6U3pTc2p0R1d4V21TcHZIbG1BaW5WbVdWMG1JZzRLOFk5dlBBRHVOZnVjLUhXMk95RzVUNEhkZXNxbnhUSnVBZDNnSDhkUURwLUJWa0c1RDRRNTNVODdKY3ZDV0s0QndNcHlDZHRBNDR0Y1o2cUZWbTJPZm9BX1JTWWZ2cllxalZQQVpKT0pFMlZULTR0SDYtVzVUWQ?oc=5",
+    "description": "Scintilla Network Launches $1 Billion Tokenized Real Estate Revenue Project in Dubai FF News",
+    "published": "2026-11-30T09:34:28+00:00",
+    "media": "FF News",
+    "media_domain": "ffnews.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "scintilla network launches 1 billion tokenized real estate revenue project in dubai",
+    "collected_at": "2026-11-30T20:26:33.481497+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Sobha Realty, NEOPAY Collaborate to Streamline Real Estate Transactions Across UAE - Realty Plus Magazine",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUlBWejBWTkhOc1liYVNTTmZINHhKa0NnQnZISG9BSmhPWXktNWdKRTBGUmF3MWtqeWoxc0JYZGJSd1VXdEE2bS01RDk4QTUxaGJpZk5UcEs4MmkzZXN1XzNjWTBqUlA5bFdDOXp3cWhkUnRLUS1qeExFTlR5QnJQcXNGV0ZvS1pDSU05WTltd082WU9IUk9acXpaVkVac0k3dUt4SGVHWVJVOUNqclhKb25wV0FJRnVqVGg2SHJXdXZlRFAtR3pBQV9zV2x1dw?oc=5",
+    "description": "Sobha Realty, NEOPAY Collaborate to Streamline Real Estate Transactions Across UAE Realty Plus Magazine",
+    "published": "2026-11-30T09:20:40+00:00",
+    "media": "Realty Plus Magazine",
+    "media_domain": "rprealtyplus.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "sobha realty neopay collaborate to streamline real estate transactions across uae",
+    "collected_at": "2026-11-30T20:26:33.481432+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UAE property market holds firm as foreign investors eye 2027 rebound - Zawya",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRm5qS1BNazI4Q3lCOVl1ZXFRT0NjZDRIcGxRLUU5d1VkdTFSaUpxc0JjWFpmMklueE40Qmt4M2I5aW5YTDNHcENzbXRrSFdIOGJoZmtIOFozRmdxa1lRLXFRSnhpRUhKaVQxczVrRHloRm82N2JNWkdUdlVtVXhZd3NRX2VUd1RNOWc3bml0VENLc2l6VUFDRzRJbUlGUzBBbEZkZ1p6UHl2bDlZTDF3?oc=5",
+    "description": "UAE property market holds firm as foreign investors eye 2027 rebound Zawya",
+    "published": "2026-11-30T09:20:12+00:00",
+    "media": "Zawya",
+    "media_domain": "zawya.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "uae property market holds firm as foreign investors eye 2027 rebound",
+    "collected_at": "2026-11-30T20:26:33.481680+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "\"El mercado inmobiliario español está al límite\": el precio de los pisos se dispara un 15,6% y las compraventas sufren su mayor caída del año - Líder Actual",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ0lFcEVFUkdDNG4ySVBXanAya0hxc2h3YUl4OUdjVnUtT2o2MkprN2JqVmlsQUhpYkE5cXIzaUItM08yODFtNkNnZXZZXzhubFJWUnJYREJ1V0VkZ0lUTzRDbEVuczBNNDc3VmJHSGJfZnJENm83X1ozZFVWOG5wbnc0YTRDbHFhR2UyUWhpTGIyOUE2TFpLNkNJeXZaRy00em9ucnVneFcyVXU0dFptTXk0MkZBN1V2SXNVSlRjel9VOU5PNWlLbm9YX3A0Z1d4REhNNFNaS3NZNG5NZTZyZ3RrSjkxbHlVLXB0NDlnQVR3dW9nNzA5QmtzRDVGNWY1eXA2WmlwWVRTcElMbUg0Q2szb2w5UXJhMVE?oc=5",
+    "description": "\"El mercado inmobiliario español está al límite\": el precio de los pisos se dispara un 15,6% y las compraventas sufren su mayor caída del año Líder Actual",
+    "published": "2026-11-30T09:20:00+00:00",
+    "media": "Líder Actual",
+    "media_domain": "lideractual.es",
+    "country": "Espagne",
+    "language": "es",
+    "language_label": "Espagnol",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "el mercado inmobiliario español está al límite el precio de los pisos se dispara un 156 y las compraventas sufren su mayor caída del año",
+    "collected_at": "2026-11-30T20:26:36.009418+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "«Comme 80% des victimes sont hors de France, beaucoup ne sont même pas au courant» : un château au cœur d’une escroquerie présumée à 40 millions d’euros - Figaro Immobilier",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNbmtQOHFQWkM5bDFyemNzVjJnQzJrSUM5V1l6Z2xMTzhub2hfcW9nTHU1T2RyelhORnc2WC11elNRYU9NOGJNTmxIRVZQWUVJQWlMU1NYOE9kN0RsLUg0cFJzVy1BVWdkd0lNM0JJRnVlR0VxNkVOMGxCbVd4alkyMUw1TjZ5TV9mbDJlTm1vVnB5andGaEpBSUFiR2dMT2ZYSzk3bFZuYXhfbEdvOFl6aUhzWURGTXN2dFpkcjVUWDNwVzJLSWNxWGwyYTJncnRBdGc3aUlkZkFzTTY0a1Z4WGNYMEdtbmtmTmM0Wl91M1VmZHNwUFhTZVpkNWVxS0VnMmdRd1U2aFRYeEJKRndQaW5ia3czenpqeEx6V3hrWWc?oc=5",
+    "description": "«Comme 80% des victimes sont hors de France, beaucoup ne sont même pas au courant» : un château au cœur d’une escroquerie présumée à 40 millions d’euros Figaro Immobilier",
+    "published": "2026-11-30T09:11:11+00:00",
+    "media": "Figaro Immobilier",
+    "media_domain": "immobilier.lefigaro.fr",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "comme 80 des victimes sont hors de france beaucoup ne sont même pas au courant un château au cœur dune escroquerie présumée à 40 millions deuros",
+    "collected_at": "2026-11-30T20:26:30.261189+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK house prices to become most affordable in 25 years as values flatline - The Independent",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUHlzTXdaSWVEWTZHUGRzNERqelp4a3Fka2hkZkNqWEFNWjVVNjRNTmJKN01BQVZyQ3RQN1JEYy1pUF9SdWlvZ1BqZXZCVmpJZl85X0hiRFhDd2o3dUpLWUVGQnZVRWoxX2YtcjFQWS11TlpzUGp5WUNHM0JpMURZU3NmSkdrcFFoNmQ5YWNROG9ZM0ZtS0MxN2hSRQ?oc=5",
+    "description": "UK house prices to become most affordable in 25 years as values flatline The Independent",
+    "published": "2026-11-30T09:01:00+00:00",
+    "media": "The Independent",
+    "media_domain": "independent.co.uk",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "uk house prices to become most affordable in 25 years as values flatline",
+    "collected_at": "2026-11-30T20:26:34.751532+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UAE real estate sector shows strength in stability - Khaleej Times",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmI2cEVrd2JpMVJmMEUyN2FLTjQ3T29XQmNqa0xUZFVzMDg0ZnpYS1Y0d2hsRHY3SXVVNnUtaFdVQjBVNTVvM2MxSlZWMGxsSzFramdDRXk3Zl9iTlh0QWt0WnNoTW9kbGM5RzcwektZeXpxN0t6UG84dW9JdkxJX25UbHN4a2JFSV9jSHdPNVNJZ1FQTzRFdWxKN050SkZwYWVRUEdldUpJUQ?oc=5",
+    "description": "UAE real estate sector shows strength in stability Khaleej Times",
+    "published": "2026-11-30T07:35:43+00:00",
+    "media": "Khaleej Times",
+    "media_domain": "khaleejtimes.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "uae real estate sector shows strength in stability",
+    "collected_at": "2026-11-30T20:26:33.481800+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Lettings revenue surpasses sales for UK estate agents - PropertyWire",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZjZRM2I4SXpYT3BHN0JXVGFvWTdfVUpxNmF6UEtqWFh6ejVYNktoSEs1dW5ZS2dDR1BRU2F1QXoxWDZhbXJRb3doanVrYkdPSnN2UFVpelpLeHBTZnJfTFlSOTJ1RGVFOG4zaU5Nel9EbDJFUXRnV0FBelRFSlUxdmE2cERjaVdLTzJ0UVNSRnh5UQ?oc=5",
+    "description": "Lettings revenue surpasses sales for UK estate agents PropertyWire",
+    "published": "2026-11-30T07:28:13+00:00",
+    "media": "PropertyWire",
+    "media_domain": "propertywire.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Location & gestion locative",
+    "dedup_key": "lettings revenue surpasses sales for uk estate agents",
+    "collected_at": "2026-11-30T20:26:34.752315+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Retraite en Italie : cette ville à deux pas de Nice où l'immobilier est deux fois moins cher qu'en France - Be Magazine",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWgxei01U2ZibW9DbkdnaG82aUlHZFZ2X2FmS0NJWmstdzZCREV5U25nUDR0Ynk1OVp6MnBKZ283M2JqbGp0bmQyZ0dtTXlrbzR6MTl1RGM0NWtqOEo3LU96YUIxYWhUenZoMXZ5S0ZfUjJYc2wtYi1YdEtsS29WalF4Zm1ZZXBxeEp2X2JtYkVjMk5Mc2tmbVlPYXdKWFd0enRlcEdKNmY3dS1DNFhZeVRGeWo4a0hSTmZTa0NDN0FRMzRraVpUUGw4MGpTLU1KdkMzb1Q2TEo4Q0VseTU5MQ?oc=5",
+    "description": "Retraite en Italie : cette ville à deux pas de Nice où l'immobilier est deux fois moins cher qu'en France Be Magazine",
+    "published": "2026-11-30T07:15:00+00:00",
+    "media": "Be Magazine",
+    "media_domain": "be.com",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "retraite en italie cette ville à deux pas de nice où limmobilier est deux fois moins cher quen france",
+    "collected_at": "2026-11-30T20:26:30.267265+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier - Le Revenu",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTJrY2JlcUxDSjBMMEt4MEJzZ0VxVnVQQXpPMms1bk81R2drS3VoOWFZWjREQmp5QUt6WDNoZFZRVTNUUEpack1PTUNLUnZNUldYYzZZV085VlpuMUNJTUxtMDkxWkVhcmd5a2xvd1hfeVJNT0t6WFdyazV4c1JITGJ1em00OUloMVlMTlNUYlFmd3dCZVVZaGJ1SmZpNTh1S1dpbldMMjJzQ1JOc040aEg3eFZFQUF1VzZtRlNzeXZ1clM1MXlyYVdodWdBUQ?oc=5",
+    "description": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier Le Revenu",
+    "published": "2026-11-30T07:11:00+00:00",
+    "media": "Le Revenu",
+    "media_domain": "lerevenu.com",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "présidentielle 2027 un français sur trois revoit son projet immobilier",
+    "collected_at": "2026-11-30T20:26:30.260850+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Comment la Suisse réapprend à récupérer l’eau de pluie après un siècle d’oubli - Le Temps",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelF2TjFQaXNNbHZDUGtFLUpxaldZMm1heE56bzFDU182OUdzclBXcE4tWTlDNGVWUHp0TTdMVVIySE9STEJxNDc2a0dSUVlHUFV2aWwxX2JESjFYcU11b1JOQ3dxOTBUTXpGT1FMRHhZMFNBQVpDUmZVaVlFVTlFdS04LTR3eDc1aDdrRWI3SEtrc0I2ZGdqNTJaN0c0cm5wUm90QVFZYWY0bkZKSVN1R2R3?oc=5",
+    "description": "Comment la Suisse réapprend à récupérer l’eau de pluie après un siècle d’oubli Le Temps",
+    "published": "2026-11-30T07:06:34+00:00",
+    "media": "Le Temps",
+    "media_domain": "letemps.ch",
+    "country": "Suisse",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "comment la suisse réapprend à récupérer leau de pluie après un siècle doubli",
+    "collected_at": "2026-11-30T20:26:31.481126+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK house prices forecast to hit 25-year low relative to incomes - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVhBQi12TFF3VDhQREpyMzJtbVlPSHRZMXU2bTBNMG1tdUZCdG9DMUZSSlprb0JFRnctelk3RVQyWTFYRTFzQlpxb01CRE1PRTZ6X1RhanEwUzVLT3NYNThtWV80Z0VWV2ZCZDhqMU4ydWpkUDNFRmUtTGpMclNXSjF4VjN6MDRvdC16bk1vN2RBR0RDczdfdU9VSHlhMWVJNkpmaXRyZ0U1MHo4T0E?oc=5",
+    "description": "UK house prices forecast to hit 25-year low relative to incomes The Guardian",
+    "published": "2026-11-30T06:55:00+00:00",
+    "media": "The Guardian",
+    "media_domain": "theguardian.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "uk house prices forecast to hit 25year low relative to incomes",
+    "collected_at": "2026-11-30T20:26:34.751256+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Trouver un logement en France n’a jamais été aussi difficile : peut-on vraiment relancer le logement avant la présidentielle 2027 ? - Challenges",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZUxUUzIzcTI5NFE4ajRPbHU5eHRTTFJhTVhDVjlyb1g0R2d0cG1EN1p2NG1UbGlMdWhGc2VmaGEyRmZ1M1FpRkRUYjJyR2Z1RWZYYW9lU2pmZnJhNXJiUms1amZyOXhuY0o4cTd4aHNyaG9MVmlPNDFaTWJ5bmxDSkRXVkJHMnRuMVcwRTZ1d2NucWN3TkpxaUpFZmZaVjR5VW94RkREc1pvc193ajNjMmxlTHJVWF9QQ0xZQkoyZjBwQzktLVZLOTN5bE9LX1ZWSEt5UUJHZnIxR0lYTGFBVG1UTXRVRmI2TEZVVEtjNlNVbE1lR2oxVUQ1SnpGbXM?oc=5",
+    "description": "Trouver un logement en France n’a jamais été aussi difficile : peut-on vraiment relancer le logement avant la présidentielle 2027 ? Challenges",
+    "published": "2026-11-30T06:45:00+00:00",
+    "media": "Challenges",
+    "media_domain": "challenges.fr",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "trouver un logement en france na jamais été aussi difficile peuton vraiment relancer le logement avant la présidentielle 2027",
+    "collected_at": "2026-11-30T20:26:30.261026+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Immobilier suisse : une valeur refuge vulnérable aux crises économiques - Le Revenu",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVDBfTXZZMzQtbXFLOS1ZdTdvMFJvTUpKcnlubEdFZS01MHJFQ2JGYVZGbFB0aks2emdJZExjYkVPZm9uXzc3M09zcThmWEdhOVIxeUREb1FldWNYb053SU9WOW9PdmNLYy0yQ242UG50Z29nNWRQSW1xc2haOW9fM0xURHBIWjRrQklPY24yVV9EMEtMN0VnODhBdmdKMHVSM2YzYUJHc3lTUlI2RU1DXzM0a2poWFJaRVh4ZE5aeXlJOG01UnBsTGFQZ1RjUjdqX3JVOVM2bw?oc=5",
+    "description": "Immobilier suisse : une valeur refuge vulnérable aux crises économiques Le Revenu",
+    "published": "2026-11-30T06:30:00+00:00",
+    "media": "Le Revenu",
+    "media_domain": "lerevenu.com",
+    "country": "Suisse",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "immobilier suisse une valeur refuge vulnérable aux crises économiques",
+    "collected_at": "2026-11-30T20:26:31.481618+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK house price-to-income ratio set for 25-year low - PropertyWire",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmstRnUwUzlBOUFGLVYzSEFsVWhwZzZYd1BEb3RGZUM2Qk9pU0x3OXRVcEs4d0d5ZExjbXJWLVg1S2hETVBNNjBRZmNMYVJZa0NLLXJDYzBFZHkwak5pSDRGWHg2VndIV1Q2azBpVzliZXFpLXhXVlZMdW5CbFpfMVBzT09HTVMwU3JlUVpB?oc=5",
+    "description": "UK house price-to-income ratio set for 25-year low PropertyWire",
+    "published": "2026-11-30T06:25:14+00:00",
+    "media": "PropertyWire",
+    "media_domain": "propertywire.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "uk house pricetoincome ratio set for 25year low",
+    "collected_at": "2026-11-30T20:26:34.752539+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "« Pardon de ne pas appeler suite parentale une chambre de 9 m2 » : cette agence manie l’humour pour décrire la réalité du marché immobilier - Ouest-France",
+    "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUy1qTXMwZGtmS2xTMC1QRDAtTkRkV0M2V0R6UlRjLVdVTFh2WVd2RXl3bFNMcGlVbDktNGhwc0NCM3ZWY0pLallKNGNaQ2tLZUI5a09DMkQxTlNzSGVjZEV4dWM5LXgzd1pnR3BKd01seUVUT1NQNXhTWkxpb1FkSEcxZHBlcDB6Q1Rqa2luZ2dXRzFxSUZZTzlFQUw3S1FIeEF6MG9zUUkwWmppVkR1ZU1IV2tiYXAtRURjOVpJeTZmYm9pdmZCNmdoaTJhbE9nSS1ZT2dDbVhLU21qc1NsNzhDeElZOVptWWFJMENvZnFjVXZsV205RDdrN3lRSDB4SURDSXBOVFlzbUVIOGJyWE9DRGNTTkh2R1VKR3dXdXc0Nk1mUjROUmNpMDlONDFpYk5lRkpZVXNzSWt2dWIyRFEtbnhsNG1UY2d3?oc=5",
+    "description": "« Pardon de ne pas appeler suite parentale une chambre de 9 m2 » : cette agence manie l’humour pour décrire la réalité du marché immobilier Ouest-France",
+    "published": "2026-11-30T05:45:11+00:00",
+    "media": "Ouest-France",
+    "media_domain": "ouest-france.fr",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Marché résidentiel",
+      "Location & gestion locative"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "pardon de ne pas appeler suite parentale une chambre de 9 m2 cette agence manie lhumour pour décrire la réalité du marché immobilier ouestfrance",
+    "collected_at": "2026-11-30T20:26:30.261331+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "El mercado de las fusiones y adquisiciones en España - Valencia Plaza",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjZMSXVhYklURkJTTVJwY1dGaC1lc3kxbFczMWJYOHY1dW9xYWY0QmRjUHFVeW9GejQyaFpJcWZRWjJXYy1Sa1RIeUs0RXZBRWVHVUVOTmZTOW9PUG1LQVpDRDRVd016OEVHM2NlSmx6eWhsam8wbk9EbWJHMkFVUUNCSjlRSkZraXNVMERUbW5MMmJPNnlDZlBNQmRoRHZCWENZME8yYU5CeXVsRVE?oc=5",
+    "description": "El mercado de las fusiones y adquisiciones en España Valencia Plaza",
+    "published": "2026-11-30T05:02:22+00:00",
+    "media": "Valencia Plaza",
+    "media_domain": "valenciaplaza.com",
+    "country": "Espagne",
+    "language": "es",
+    "language_label": "Espagnol",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "el mercado de las fusiones y adquisiciones en españa",
+    "collected_at": "2026-11-30T20:26:36.009478+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Connectivité: la Caravane de la Fibre Optique by inwi fait escale à Casablanca - Le360",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEhyeEp6RUE3aGRFNFlOMTVpOWhtcVlMWm5NLUNNdjcybGphTC1yTnFhOE82SDhhbnhwcFQxVE1jRzZqdDB1MlRlUmRFTlpkRkJSRmp5ZzVsV1hHbGZSMlVWdjc5d1VrdmZrT2k3ZnJGZ21kTHVMdnAtNnUwckhRcm43MUdKRDFCeVpKVExscTkxd0hpZVJ2anllekJFNnJza2ktVmJjNGZ5YUREbG1IUVVzeTd0cm1PT3pmb0RvdzJBYW9rTldxRmltUldoV3c?oc=5",
+    "description": "Connectivité: la Caravane de la Fibre Optique by inwi fait escale à Casablanca Le360",
+    "published": "2026-11-30T05:02:00+00:00",
+    "media": "Le360",
+    "media_domain": "fr.le360.ma",
+    "country": "Maroc",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "connectivité la caravane de la fibre optique by inwi fait escale à casablanca",
+    "collected_at": "2026-11-30T20:26:32.067011+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Built in the UAE, built for the world - Arabian Business",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVWhjTzdzWGE4VThrM3E4Ujlaa1E4SVBscWdUVFlZWXBkSGxTaURZQ2JqWEdSZzZPc3JUQnZLMFZfVWtWVUhTN0FlSkNJNjZPVFdBQ0xnQkxOMUp3ZXhSbjBXQi1MUE9XcHN2VmNsckExNjA5d2cyQU1nX2FXaVExaExB?oc=5",
+    "description": "Built in the UAE, built for the world Arabian Business",
+    "published": "2026-11-30T05:00:00+00:00",
+    "media": "Arabian Business",
+    "media_domain": "arabianbusiness.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "built in the uae built for the world",
+    "collected_at": "2026-11-30T20:26:33.482257+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "HIH Invest pone en venta su activo estrella en España, Nervión Plaza, por más de 150 millones - EjePrime",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObDZ4bkxnMlYwYnR4WEdSSDh6REdpdTlOYUhyVl91d1dGc3ZRcGFSYnpIakxlbTR5VVlvQVJ6cGpRV2NzcGdOTE5WODAwWUNUTEpFcEFIeWVKUUVMb1IxZV8zV0ROcUlHVkZfN1RJYVhaQjFTWlltRUdydWZMZzdDYmMzWFFoTHpaSzZxMDIxeEpQQ1BrRXBjV20wRzBHQWdBQnZFUW01ZW41Y3lYV21jM0VieDhUMG1kdk4yXzZDdFo0cExt?oc=5",
+    "description": "HIH Invest pone en venta su activo estrella en España, Nervión Plaza, por más de 150 millones EjePrime",
+    "published": "2026-11-30T04:00:00+00:00",
+    "media": "EjePrime",
+    "media_domain": "ejeprime.com",
+    "country": "Espagne",
+    "language": "es",
+    "language_label": "Espagnol",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "hih invest pone en venta su activo estrella en españa nervión plaza por más de 150 millones",
+    "collected_at": "2026-11-30T20:26:36.009544+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Acheter une île en France : est-ce possible, que vérifier et peut-on y construire ? - Reda KOHEN",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzR4LV9SY2xRN01ocnZRaEEyVWNZWnJNT3plNUs5eWpWVGhxU051eHBjMkRpWjdyQnJfOTl3clJpSGNSYU1UcEdKd1BvNHFBVDB1cFhVUllfbzFRdU5QbmdxelpUempfVmNrdkZlMExvNUExWDU5TDNkbjZkcXlFRi13MHByRDM4ZE5haGljR3lWN1JxejhpTldzTmNTWHgtWDNj?oc=5",
+    "description": "Acheter une île en France : est-ce possible, que vérifier et peut-on y construire ? Reda KOHEN",
+    "published": "2026-11-30T02:03:00+00:00",
+    "media": "Reda KOHEN",
+    "media_domain": "kohenavocats.fr",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "acheter une île en france estce possible que vérifier et peuton y construire",
+    "collected_at": "2026-11-30T20:26:30.261534+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "La croissance du crédit immobilier australien s’accélère en octobre - Zonebourse Suisse",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWnRHUU13V1gxanNyVVc2d0RidGJRS2VESk5ESW14dVpOQ3pzclo0RjQxWm9HMHM2b2N2c0xxOUVMSmFRb0t1U1R1VkxOZVQ5RUZSZUtOZGFSWlYtTXViMXFvdHp1aVYtNXZmLUhzYmFUVzFjSXlGVVBOdkwxelRYSUJDa0wwRkltbVdmRkxUaFlSTE5YVzdKLTZfY3ZWb0FFdlo0Ym93c0lyLWRYVDR1Z1JhaU5ET19OamY0bmNnX2dpV2JhTzI0?oc=5",
+    "description": "La croissance du crédit immobilier australien s’accélère en octobre Zonebourse Suisse",
+    "published": "2026-11-30T01:26:11+00:00",
+    "media": "Zonebourse Suisse",
+    "media_domain": "ch.zonebourse.com",
+    "country": "Suisse",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Financement & crédit"
+    ],
+    "primary_theme": "Financement & crédit",
+    "dedup_key": "la croissance du crédit immobilier australien saccélère en octobre",
+    "collected_at": "2026-11-30T20:26:31.481395+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "UK homes set to become most affordable in 25 years - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZ3lrWmc3ckRhenRoX0ROTUMxeVhBaWZXOWs5aFNHOFpZTm13dTd2c3ktT1d3cEwzay1IcVg1d2R2X0YwVTVLTGw4TUxxWG5CenloOFJCbkt3UjBxUXpRelFtZ29lc0Z5QmZMbHFldVhSMzN5dG1ZTDZGbDRZZy1xR2lMOHM?oc=5",
+    "description": "UK homes set to become most affordable in 25 years Financial Times",
+    "published": "2026-11-30T00:01:04+00:00",
+    "media": "Financial Times",
+    "media_domain": "ft.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "uk homes set to become most affordable in 25 years",
+    "collected_at": "2026-11-30T20:26:34.751480+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Immobilier : quel salaire pour acheter 75 m² en France en 2026 ? - Le Revenu",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSXJkY3pFSjE5T0RBVGpqQlI2cXg5VHlNVEo4S0xQWmFmRk5wVnFwVjNxUDFnclBXV182NDVoU3NwRTl4Y0QycGVwWEFPTVVYaWkyaThucmdUUXhTTXVxRC1vVFVrbnZ1bmFJRkxwUWtwRnJOeFVIVkVXRHFCUUtDWkEydGo5ZnVuU0lQZGtOdGhZUG91T3ZLZktuaktHVHRPbWNkMjVwbTBOTUVES3pTdVVNRGVQdURTWEtJTG5ESU9HZ0FtVkRocC01dVlsb1VsTEhxeE9adVVCOVpzSEtWU2lmU1hLZw?oc=5",
+    "description": "Immobilier : quel salaire pour acheter 75 m² en France en 2026 ? Le Revenu",
+    "published": "2026-11-29T23:00:00+00:00",
+    "media": "Le Revenu",
+    "media_domain": "lerevenu.com",
+    "country": "France",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "immobilier quel salaire pour acheter 75 m² en france en 2026",
+    "collected_at": "2026-11-30T20:26:30.262343+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "رقم الهاتف المحمول يُبطل طرد شخص من عقار - صحيفة الخليج",
+    "link": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxNUXg1LUlwTUZvQjN0S0JrMFhzMTI2eXFoNUZXdE9WUFcxMTRONXdIelRNRTI3X2RpQzhxWGdudEljV0t1VUlRRzVlRldGcmp3aUR0OFA4WTI1cWhwbnBrVENCTWQydVdFR3MxMmxDWElWTUpNSWdxVUtkamVIelZwTWJ3QTZUWV9hV1Q0WUxpNElFX0k3V3dxMzFNN2FTTVZPR0d6b281S3didUt4dThNSk5ZQ2FBQU1tdi10cVJPeHFWckpNSWlqV3U2dWdPM2E4QW5tbVNHSzYzSkZjNVhGZGdYZnlraE0xUHh0Z3JxeVNweE5aTk1Bb2lsdTVMVGpGOGJfcVoyd0E2Z20wRHF6bUduTnV6MmMyU0pCVlczRDNEVWUyNnpYNnJUcmtCbVNDaU1uNk9obzFIZWdKa05WWnFfS0F0eFdkQzFJa3daUm56d2hXYkU2OUFLVUpjMk4xTWNYbnBwdGFaVTd5dUtfbDlaUDBiN1NUUHl0WkI5Nnk4WDhuS2tJclFCZnNCLThzVXAtOVgxMXlSQ0MtLTJDOC04eDMwY21LSjlJOEpPZ21PS3RSdmY2M25fSG9KVGk3SVlDODI1S3UzeTNsUVJwb0Q4aFUxSTJha1p0UmxjMHA1TGtJbE8taFNUTXdxdjZYN3c?oc=5",
+    "description": "رقم الهاتف المحمول يُبطل طرد شخص من عقار صحيفة الخليج",
+    "published": "2026-11-29T21:57:12+00:00",
+    "media": "صحيفة الخليج",
+    "media_domain": "alkhaleej.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "رقم الهاتف المحمول يبطل طرد شخص من عقار",
+    "collected_at": "2026-11-30T20:26:33.963284+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "“سجل كوب” يقلص تنقلات حاملي المشاريع التعاونية - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZZWZYVW80a2RrZXQyMnQ0ZVlRd0VHaHRFeVNFS3g4am9LTGV4WVZmUVlUdnJfdkY2aTc4RUVNN3VCQ0hr?oc=5",
+    "description": "“سجل كوب” يقلص تنقلات حاملي المشاريع التعاونية Assabah",
+    "published": "2026-11-29T20:06:48+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "سجل كوب يقلص تنقلات حاملي المشاريع التعاونية",
+    "collected_at": "2026-11-30T20:26:37.852244+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Qatar real estate sales rise 21% to $135m in a week despite annual decline - Arabian Business",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS2wxUDBCOVJQSDJybkNiTEExOTFndFhpcWVJeWxManZ6Q25vXzRhZ040cXVPX2ZfNXRTOE5yVGlINHNOMUxLOEVMVmlFUzlGTDcwMVZmQlpPNUlDWndCS0JyZXNRcHdZb1dsZUlHMkplMTFJeDl4cWZ0TEFsUl9SLWxRZjU5b25wZXlXWnVOYy1pQlBCdjF5eVFIZjYyYTU5aXNXajV1cHpGQnhCVG1XNFpqd09qYUE?oc=5",
+    "description": "Qatar real estate sales rise 21% to $135m in a week despite annual decline Arabian Business",
+    "published": "2026-11-29T18:17:54+00:00",
+    "media": "Arabian Business",
+    "media_domain": "arabianbusiness.com",
+    "country": "Émirats (Dubaï)",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "qatar real estate sales rise 21 to 135m in a week despite annual decline",
+    "collected_at": "2026-11-30T20:26:33.482050+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "«جود وود» تحصد تكريماً في المغرب تقديراً لمساهماتها في صناعة الأخشاب والأثاث - التعمير",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqemptRkpEUlFPUW1HT3h6LTI5ZzdBMzU1djFmM3VPTDZtalprUnhNSF9aeWFPOXp3cE8tQWVDQmhsOVB3a21BakdjRE9uQQ?oc=5",
+    "description": "«جود وود» تحصد تكريماً في المغرب تقديراً لمساهماتها في صناعة الأخشاب والأثاث التعمير",
+    "published": "2026-11-29T17:55:56+00:00",
+    "media": "التعمير",
+    "media_domain": "eltaameer.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Foncier & urbanisme"
+    ],
+    "primary_theme": "Foncier & urbanisme",
+    "dedup_key": "جود وود تحصد تكريما في المغرب تقديرا لمساهماتها في صناعة الأخشاب والأثاث",
+    "collected_at": "2026-11-30T20:26:32.848753+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "أرباح شركات التطوير العقاري ترتفع 15% إلى 21.9 مليار - صحيفة الخليج",
+    "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxNdWhxR1NQRURTeVhKUHdKU2pWamVISUF0ZUFZYkFndENIV3Q4M2xrVHA4d2x5NjYxMzNCUUdMTC0tSmJ0SE9wMzlLNFBNTm5lTU1lS0ZLaHlOVzBWZWlmOE84UmpNYndpZ01XVlM3VzdXOXVxSkZoVHdaWVpPMGgtbDl4S0ZKZjhsQVBLRlBmQTBENEVPLTFCcmY5NEZieFVMVzd0OHB0V2dELTdORHNudC0taHZrZ2lrMW96cmd4Y0xHY1htV0tIcVBWQzhIdzZsclkxNTU2T2l5VXB1cmtKZ0R1VzlUcVNjeDFDS0J2LWpjOFA3U2JQVXgtdm9oWFU1ZGs0V2F3RHh4WWdJVjVkT3ZjVXpXbUV1SFpDbVhhZFdrME1UREtiV0JpcEpfQV9jTloyZmR1SE1BRGNPY3ZkeEo3OWxIRnA0Y0gtc2pIQ2hOUXptcWlEa1YwSlA3T0dnVzF3MjhhRE1vWWN3TXQ1X1hSdkQ3WTBCZ3VHTUQ4MG02XzZ0aE9GVWdNbzVkblJDaXFnWjlPbjU4YzhDcV9aS29xZ1ZEOEN6QnBMd3lVcXhrNVRWRk44WjhhN25sYmlCVTktTTNLMVdWZlRuZHVhUWdwaHd5Z0hCWjR6aW1xRy15eUZkLTcxTm5UVjdoYUhWTURfYkw0azBkaW5NempfdU9uaWlGWEE3U0hleGN6NWhlU1ctQ1FxMkwtUkl6cHIwTEE?oc=5",
+    "description": "أرباح شركات التطوير العقاري ترتفع 15% إلى 21.9 مليار صحيفة الخليج",
+    "published": "2026-11-29T17:36:19+00:00",
+    "media": "صحيفة الخليج",
+    "media_domain": "alkhaleej.ae",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Foncier & urbanisme"
+    ],
+    "primary_theme": "Foncier & urbanisme",
+    "dedup_key": "أرباح شركات التطوير العقاري ترتفع 15 إلى 219 مليار",
+    "collected_at": "2026-11-30T20:26:33.963620+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Crise du logement : 1 Français sur 5 a déjà dû renoncer à un emploi - MySweetImmo",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR3k0bXNQOXNiOGc4dkJ2djJVTkdLOUJ2MHdfblZFMi1sbi15bnVzTV9JZnQxeFlycDdHSnVORzQtaUM3LVc1MnFsdjg0X09xSUpBNW9jVGhqbUszcTMxbXlBMzhRM2JzcThWbnZFQ2UwcmF6MTZLSENZQ0EyaXdNM093?oc=5",
     "description": "Crise du logement : 1 Français sur 5 a déjà dû renoncer à un emploi MySweetImmo",
@@ -34,6 +1428,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "شكايات بشأن الاستيلاء على عقارات بالدريوش تثير مخاوف حول حماية الملكية",
     "collected_at": "2026-11-29T16:26:07.186479+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "فيديو داخل حجرة دراسية ينتهي بتوقيف أستاذة في النواصر - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5DYkh6ZXVpNWpmOFdWSFdUR19SVWRqVFlNSExyYWZvcDlmVFczdVZkdXFuNExyQVNSRE0wUjR0VHR4bjFf?oc=5",
+    "description": "فيديو داخل حجرة دراسية ينتهي بتوقيف أستاذة في النواصر Assabah",
+    "published": "2026-11-29T15:07:25+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "فيديو داخل حجرة دراسية ينتهي بتوقيف أستاذة في النواصر",
+    "collected_at": "2026-11-30T20:26:37.851959+00:00",
     "mentions": 1
   },
   {
@@ -593,6 +2005,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "لبؤات الأطلس يتوجهن إلى فرنسا لمواجهة فنزويلا وفرنسا وديا",
     "collected_at": "2026-11-29T16:26:08.274240+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "المغرب الفاسي يفتتح دور مجموعات أبطال إفريقيا بالسقوط أمام بيراميدز - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xaEJrQXBQYzlkWXNaRVY2MWJ1RkxQV1o0WnlyaFlVYTViT2ExeTRwMGR6dTF4dFpYMEZWcjhXQjA1T0Js?oc=5",
+    "description": "المغرب الفاسي يفتتح دور مجموعات أبطال إفريقيا بالسقوط أمام بيراميدز Assabah",
+    "published": "2026-11-28T18:00:18+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "المغرب الفاسي يفتتح دور مجموعات أبطال إفريقيا بالسقوط أمام بيراميدز",
+    "collected_at": "2026-11-30T20:26:37.851840+00:00",
     "mentions": 1
   },
   {
@@ -1302,6 +2732,24 @@
     "mentions": 1
   },
   {
+    "title": "Falling student numbers will hit property markets all over the UK - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xVmc0cGVkeDE3VTM0eXhyem82emRSNHZOeW92Y1g4bFZGMFRyTERVZU5KbmtYTjFOVHZfbUlqQXB2T2JXb1pXYVJKUkg1TTZmVTI4UXl4Wm1zZmR2UVpHamFNUmRVbHV2a3BCTFpwVWw?oc=5",
+    "description": "Falling student numbers will hit property markets all over the UK Financial Times",
+    "published": "2026-11-28T05:02:57+00:00",
+    "media": "Financial Times",
+    "media_domain": "ft.com",
+    "country": "Royaume-Uni",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "falling student numbers will hit property markets all over the uk",
+    "collected_at": "2026-11-30T20:26:34.751829+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Quitter Paris : calme, nature, reconversion et immobilier accessible en région - France 3 Régions",
     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUnFFZVJab25JMUVDZEd4Z0hlVFBVRS1TQmVRbGVoN1pOMm1SM0dsWmRabUdBWjZOWndkOGVqS1o2aUpnUTBvWFloM3dLS21BTTN0MGUxQlJ0akNXY2NENVh6c2NQSmg3alJBeGtaMEtvYTBGTnJCdExzNW1Ud2NtS3NnNk1BRV9BaGNBYUZHWElnX1dpcU90UWRIellZSzVZLW9WcEF0eGdKX3RYaW1DUFNmYk50MW1FRno5Y3h2Z1MyTDZDalNsVmkwQjZCRlFNakwxY2dYSGFzcS1mai1oQWpUS2JnUQ?oc=5",
     "description": "Quitter Paris : calme, nature, reconversion et immobilier accessible en région France 3 Régions",
@@ -1461,6 +2909,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "أكادير 30 سنة سجنا للمتهم الرئيسي في جريمة قتل الشاب نجيب",
     "collected_at": "2026-11-28T16:18:44.080848+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Canada’s real GDP beat expectations in 3rd quarter, StatCan says - Radio-Canada",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdndHV1VPVHo3Q2V1cFV2bGg3RmtZX1RzMml3SzVwRWdvVjdhdlZMNDVVd3VVb21ubnBkNVF4T3huQnc1ZEVVenZkNjUyMVJDQU0xeHRXdmpYQUtiMEN6cmY4MmkxN3M1XzdOZjd1Um1HNmdmUWF6ZFFNTlhGaFVqNTRJS3JXcTdISFBuekhGdzVsVkd4eWNRaldzUGdubE5NN0RxaUJZOElXcVluV05z?oc=5",
+    "description": "Canada’s real GDP beat expectations in 3rd quarter, StatCan says Radio-Canada",
+    "published": "2026-11-27T22:22:39+00:00",
+    "media": "Radio-Canada",
+    "media_domain": "ici.radio-canada.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "canadas real gdp beat expectations in 3rd quarter statcan says radiocanada",
+    "collected_at": "2026-11-30T20:26:37.314195+00:00",
     "mentions": 1
   },
   {
@@ -2096,6 +3562,24 @@
     "mentions": 1
   },
   {
+    "title": "طابع بريدي مشترك يحتفي بنصف قرن من العلاقات بين المغرب والفاتيكان - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBHWi03ckdhS0V3dXd0a0VHZElDV3FUOWFhLU1FWm1fbTRyZUJ6TURxd29haV84YTZodTBnbzV4VDRXcHFN?oc=5",
+    "description": "طابع بريدي مشترك يحتفي بنصف قرن من العلاقات بين المغرب والفاتيكان Assabah",
+    "published": "2026-11-27T12:00:36+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "طابع بريدي مشترك يحتفي بنصف قرن من العلاقات بين المغرب والفاتيكان",
+    "collected_at": "2026-11-30T20:26:37.852203+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Étude de la Banque du Canada | Une hausse des taux n’est pas une solution durable à l’abordabilité du logement - La Presse",
     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOd3VXR0k4SDBkdlJhNFhUcW1DSGs4QXJEQ3UwbXFFbFgyMlVYZk5RV1R1R2JDRldSclVmWEtWMUduTTJScUI4ZU14VWM2RnM5NFF6SHhGYlRyaG9KM3IyWHdoeF9XMTFhQ3A3ZFo0US1wUGNrZmZDNGhjczlUa0RYY1BpS3FBZWtNeHp4UFgzb0JZMERVQXJjb09nd3NoUE5tQUVxWnltRy0xbE1sanNPbWk5YzJqM1RzbmRidW5KVlFsMmhZZkg4LVYzekRad3N0bGsyUXgzdldKdmJyNHhyY2h3eFJFSFVmWVBSUUNGbENpZ2xjYWdPUXhxRkQxd2xzajNpZg?oc=5",
     "description": "Étude de la Banque du Canada | Une hausse des taux n’est pas une solution durable à l’abordabilité du logement La Presse",
@@ -2478,6 +3962,24 @@
     "mentions": 1
   },
   {
+    "title": "مشاهير - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1YOWhCTHQ2UHhTVlNJRVVDTHMwUTY3UGtJOU80bHhqeEtvTnlrY2lGdmp0YUNiWURVZTRRYm0tRWwwWXls?oc=5",
+    "description": "مشاهير Assabah",
+    "published": "2026-11-27T06:29:03+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "مشاهير",
+    "collected_at": "2026-11-30T20:26:37.852078+00:00",
+    "mentions": 1
+  },
+  {
     "title": "أكتوبر الأكثر غلاء - Assabah",
     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB5end2dnozbXJORjVKc21TVDhXQi14bG1uOTgyS3ZHTnViRDRkZ1RJcGtMbmREcVlkNGJrQ2JIbEtzMlA4?oc=5",
     "description": "أكتوبر الأكثر غلاء Assabah",
@@ -2529,6 +4031,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "رئاسة المستشارين محجوزة للاستقلال",
     "collected_at": "2026-11-29T16:26:07.190318+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "وهبي: لا مساس بالأحكام القطعية بمدونة الأسرة - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BMVRWMlJJOWRkcEV6czBPeVNmUEhJNFp2eE50N2lHMU00R1ZTZHozNzBZeGVNZ0lsZkw2eVpWSzJQb3ZM?oc=5",
+    "description": "وهبي: لا مساس بالأحكام القطعية بمدونة الأسرة Assabah",
+    "published": "2026-11-27T06:06:29+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "وهبي لا مساس بالأحكام القطعية بمدونة الأسرة",
+    "collected_at": "2026-11-30T20:26:37.852394+00:00",
     "mentions": 1
   },
   {
@@ -2622,6 +4142,24 @@
     "mentions": 1
   },
   {
+    "title": "خيانة الأمانة تورط موثقا بمكناس - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE40d1hob212WHhaQTAwWmFvSFFUb1RSZHYxdmh4aG94VDZrTkxuUGZmaTFtcmI3cnRjWGptWDRRaS12cmY2?oc=5",
+    "description": "خيانة الأمانة تورط موثقا بمكناس Assabah",
+    "published": "2026-11-27T06:03:21+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "خيانة الأمانة تورط موثقا بمكناس",
+    "collected_at": "2026-11-30T20:26:37.851877+00:00",
+    "mentions": 1
+  },
+  {
     "title": "تزنيت يواجه تطوان بالبيضاء - Assabah",
     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5HTEJGQmFGekwtVWw2VFZNSE44VlZtd3UxYmx2UXNNMGlyTjZaTEI4czFSODZ5TV9sOGdmMDBkM3pfdFpU?oc=5",
     "description": "تزنيت يواجه تطوان بالبيضاء Assabah",
@@ -2655,6 +4193,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "مغرب صناعي صاعد",
     "collected_at": "2026-11-29T16:26:07.190606+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "اعتقال محام بفاس متلبسا بالارتشاء - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uYWNnYmNPUFN4Q0NUUmFxdTFOWElva1V4bnNYUm1ydEE4ZnNhdlRPWUVYc0JQdXdxSEptSFlzSWl1UnUt?oc=5",
+    "description": "اعتقال محام بفاس متلبسا بالارتشاء Assabah",
+    "published": "2026-11-27T06:01:35+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "اعتقال محام بفاس متلبسا بالارتشاء",
+    "collected_at": "2026-11-30T20:26:37.852550+00:00",
     "mentions": 1
   },
   {
@@ -4526,6 +6082,24 @@
     "mentions": 1
   },
   {
+    "title": "مصر.. 30 قتيلا و15 مصابا في حريق الوراق واستنفار صحي بالمستشفيات - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZmNPMmc0WnVmRXN6d1hsQl84OUd0YktCcnJzYjlDbGgyNm1fdU5Wcl9PWDBwQ3MtTmFDLWlqRlc0YWo4R25US3pqb243RmpPcHZ4NjZMR19ENkZIYXJJaWVlVUotc3h4MXE2blk2WnFMcUs2RFI3d1pwTjh3YXF6ZFZlaDdKSC1qOElxN3huZFZXdHFJYnpjbG5uQ2dGQUdFVkdJTm9HSlFXUndkOVBUYy1UemY5VUhBY0NwekE0bEJXRUFkQTBxSXV4Q2tEVmNZbzZjMUFBbVFkMnFRT0x3ZlgzMm9aMnVBUlhpM3RqSG1aV1NiOWlLWGNtYmQ1b0xwWmw2VHpiOTRkRlU0b3RzUU5MWE1WVXV5UXZ1MTFkVGNCMU82SUdDOTNwUWtSbnMxZklvLS12RGxsaXNSak1PazNWWQ?oc=5",
+    "description": "مصر.. 30 قتيلا و15 مصابا في حريق الوراق واستنفار صحي بالمستشفيات برلمان.كوم",
+    "published": "2026-11-25T19:49:24+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "مصر 30 قتيلا و15 مصابا في حريق الوراق واستنفار صحي بالمستشفيات",
+    "collected_at": "2026-11-30T20:26:39.446676+00:00",
+    "mentions": 1
+  },
+  {
     "title": "22 مليار درهم لصناعة الدفاع.. المغرب يعيد ابتكار هندسة تمويل الاستثمار الاستراتيجي - هبة بريس",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51SzBLR3JoX1VUNUI5S1pSclVta042RnVoZXNJWld3NXgtZm8zRkpPcnVwdnVxVHVGYzVnMHRPRHFYeTJXQ3R2cVJ1TmUxeUM2Sk9Bc1Yxaw?oc=5",
     "description": "22 مليار درهم لصناعة الدفاع.. المغرب يعيد ابتكار هندسة تمويل الاستثمار الاستراتيجي هبة بريس",
@@ -5036,6 +6610,24 @@
     "primary_theme": "Location & gestion locative",
     "dedup_key": "lendlease to focus on uk and faster exits as debt concerns grow",
     "collected_at": "2026-11-26T17:50:08.319860+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "سيتوتيك Archives - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3YTFHOXBVZzdMQVp5RENXckpWdnFsZ3ZhS2tkT3B4Z2pjZWxPalZpMUY3UGV0VWNtcEJUbDZhaFllMkZKNGc1SDN2TVBNUEFkVmRyWThOLXlqSzZIclhvcTFxLXBZWmJlZHJRX2ctcEtGQU50NlNILQ?oc=5",
+    "description": "سيتوتيك Archives برلمان.كوم",
+    "published": "2026-11-25T13:06:23+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "سيتوتيك archives",
+    "collected_at": "2026-11-30T20:26:39.446958+00:00",
     "mentions": 1
   },
   {
@@ -7553,6 +9145,24 @@
     "mentions": 1
   },
   {
+    "title": "Qué pasará con el precio de la vivienda en 2027 - Fotocasa",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0EtWmdjZjlHd2pDN0FNVmJWUjBiUU9DbmdQblM0SFdsaWtOc0pnYWJBVDFxYURXU1FuT3N0MlJJdG01T25VS2ZxaHpSbFlmWkNXX2p4WFgxYmF2X2EwLWZkYkRmM3I5bW9JMjI2Rms0b0RpMG8wMmc2amRqajhjVGNramF5T0JrcXFTZjNGQjQ5aDJUdkhYRQ?oc=5",
+    "description": "Qué pasará con el precio de la vivienda en 2027 Fotocasa",
+    "published": "2026-11-24T07:05:25+00:00",
+    "media": "Fotocasa",
+    "media_domain": "fotocasa.es",
+    "country": "Espagne",
+    "language": "es",
+    "language_label": "Espagnol",
+    "themes": [
+      "Marché résidentiel"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "qué pasará con el precio de la vivienda en 2027",
+    "collected_at": "2026-11-30T20:26:36.010095+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Prix immobilier : Paris tient à 9 590 € le m², les maisons reculent et le crédit monte à 3,49 % - Actual Immo",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNUZCTTBMY2F5YXRoazdFajNMRXB2YVROUXpfRU5GR0JMaXVzNFo5MzE1Y1lzemtqLTVQUC13VnNzMWxUN1pxUkFscllpX2J1ZGh5bHFn?oc=5",
     "description": "Prix immobilier : Paris tient à 9 590 € le m², les maisons reculent et le crédit monte à 3,49 % Actual Immo",
@@ -7857,6 +9467,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "الحكومة تعلن مواصلة دعم مهنيي النقل الطرقي للأشخاص والبضائع",
     "collected_at": "2026-11-29T16:26:08.273340+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "كأس العالم لقصار القامة.. المنتخب الوطني يكتسح نظيره الأمريكي بتسعة أهداف دون رد - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcm5KaE93aGRiZU9oZ05UWnkwNWNLS2oyWlhydjJQWmF4ZlVYM2lNU2ljc0thczFvVDZVUnh2OF83UUJsVkNnTlpGcUptT0VjRFZSSzFCUzltS2d2RzBzaHZUd2xWMTQzVVNKazQ5ank3RktYVlp5SzRPSVB3WGNSNWlYX3MzY0VMRDB0M19yZXdDUnpKVmRhSjF5d3R2WUtuU2hxWWkxNW1MakdEM0RmbnhPd21Wd3Nka2pWcjNicEJOSldmZEhLTk9EWkhZVHZpSVo0WlJBaFFPU2JEVWdhbUNlNmxjV1dKRXRRai05TXo2Q2puUTFDelItcXJtcTgwd1puTHhZbjJBc0p2NlRQTloxb1pDdWhRZXlHWHk0ZFkwZFVqemppU3NFM3poeWVSUFpvMkpFVkkyNHRFTURabWJn?oc=5",
+    "description": "كأس العالم لقصار القامة.. المنتخب الوطني يكتسح نظيره الأمريكي بتسعة أهداف دون رد برلمان.كوم",
+    "published": "2026-11-23T20:50:58+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "كأس العالم لقصار القامة المنتخب الوطني يكتسح نظيره الأمريكي بتسعة أهداف دون رد",
+    "collected_at": "2026-11-30T20:26:39.448058+00:00",
     "mentions": 1
   },
   {
@@ -14903,6 +16531,24 @@
     "mentions": 1
   },
   {
+    "title": "المنتخب المغربي يواجه النيجر بالرباط.. وعينه على التأهل لـ\"الكان\" المقبل - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPN1pLWXNqSXQ1UHotTXBLZWxNM0phWmxUVURFSmU2U2J6MXg5cXl5QWdrSGxhcHFham4tODFZNW5QVm1wdktQTU12Rm5qN0NaNGtDSVdKNFNjTE94RDlmaTlJX1kzWUVHb2VzOXJISzgyaVRUbUxNS0xYUGxKRDNwNlBjY1huYzRiRk03bF8yc1F2a3JzLUlYOV9kMXdaZGFNdjNiMDJObDVfT210MnlfYWVHUVc2blc1dFJSRWxGVUFNYjQzVW13V0Fibm50QndzenViWlFZdmtQSC1KVXlGVjNLMThsQlFJdkROWmxHc294NGdrTUNUcUlGR1o3WmRqX2puX0czN2FNQW83M09obVI0UWhxVVZ4ckdUenBzX0NKRUVUeUdOdU5mNGE2YzRXVzNCbzJqTkt3S252bWZHQw?oc=5",
+    "description": "المنتخب المغربي يواجه النيجر بالرباط.. وعينه على التأهل لـ\"الكان\" المقبل برلمان.كوم",
+    "published": "2026-11-17T09:50:30+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "المنتخب المغربي يواجه النيجر بالرباط وعينه على التأهل لـالكان المقبل",
+    "collected_at": "2026-11-30T20:26:39.448889+00:00",
+    "mentions": 1
+  },
+  {
     "title": "تفاصيل الحكم اللي صدر فحق لمرابط النائب السابق ديال الوكيل العام ففاس: ها الجرائم اللي تورط فيها وتعاقب عليها - كود",
     "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOeHZsRUJla2pGUmJQcjBoQzM4VFpnZXR5d09JS29wVlE2TkJ3Qi1QSTFLdDJodElhNk5nNzhzS1pweld5MWg1enFwQjJLYV93dWEyTWpMbUFRZ2JMdVBrbXZ3S2V5ZUFDZkRNek9JdHlDSE5LMmNrUWxUY0J5TllaWUtBM3E5THV4eEJlLUV0dkE1V3JCempTQTU0WGZiWVJxVU5yTXFpczY2ZWU3QjZ6eDJKOEhXY05xemlfZEN5MnpoYWJEUENPd3c1RDBBVTM0aVljbmkzN1dEcUZ1Rm0xZjJPdFhXWUtKNzNyaHN4Y3pOT3JlN0lOd0VaaWxtYnE4VVp0SktCbDBveFNKRTlHT3RCTTFCa3lJMjFxbmtIdzlpTHZjazNYTVlZMmFWUVhBbGdnd2ZJZWh3SllxNGE3UGNkRjJRdW4zc3A0?oc=5",
     "description": "تفاصيل الحكم اللي صدر فحق لمرابط النائب السابق ديال الوكيل العام ففاس: ها الجرائم اللي تورط فيها وتعاقب عليها كود",
@@ -15100,6 +16746,42 @@
     "primary_theme": "Marché résidentiel",
     "dedup_key": "la compraventa de viviendas en españa se desploma un 134 en septiembre",
     "collected_at": "2026-11-27T17:35:03.750647+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "AI is becoming more common in real estate photos. Now, the industry’s regulatory body is taking action - CTV News",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWmltMjNTMkh2TVZ2c0pwRng2SHVFTWdpVUxCNzhfY3k0VmRqNXpSQW9Ub2JpTVZkWW9keHRBdnN4UGdhZWU0aHg0Q0VZYktlVllGYUxid0U5OVo5QmloWWh0SFIzS3ZCM0ZIblgtaEp3OVN5MHpRd1VWVmtfMHU1bENtR0JqNG5jSTJzZUw3SFlZdTFwU0dpcHJaQmJ3OE8zVGwwb1kyZ1RQTmpEVkt4NnU4QTJsaGE0MllUUDRIckxIY01aWEJWSXMwMGZiN2E0RXlndHFNenBRdndrckJlMkRXWjc1dw?oc=5",
+    "description": "AI is becoming more common in real estate photos. Now, the industry’s regulatory body is taking action CTV News",
+    "published": "2026-11-17T08:00:00+00:00",
+    "media": "CTV News",
+    "media_domain": "ctvnews.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "ai is becoming more common in real estate photos now the industrys regulatory body is taking action",
+    "collected_at": "2026-11-30T20:26:37.314338+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "CT Real Estate Investment Trust: Is a Canadian Tire Anchored Payout Built to Keep Growing? - kalkine.ca",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVJNOWY5U0Z6OUp0T040eWEtMHYtVHhoT01aaTZxMVFmMnM1aFI1dGZlY1A5amt6SlZqSTF6ckk4UmI2ZmJoaFhUdUxKQTVoMEtTZnhfczRkS3ptWHdwZFRGazloclFMS1RyT3o2TWNDdzAzRU9ORlQ0LV9pR0gzMVpTVU8wYzFBNjNmTzQxMnBPT3pIemw0dWpIZEUtb3NhdjJMQ1NKVFZIeVFuWnNmTWdQSW8zQ3EyeGcwOHF6MkVXbzh6ekVB?oc=5",
+    "description": "CT Real Estate Investment Trust: Is a Canadian Tire Anchored Payout Built to Keep Growing? kalkine.ca",
+    "published": "2026-11-17T08:00:00+00:00",
+    "media": "kalkine.ca",
+    "media_domain": "kalkine.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Investissement"
+    ],
+    "primary_theme": "Investissement",
+    "dedup_key": "ct real estate investment trust is a canadian tire anchored payout built to keep growing",
+    "collected_at": "2026-11-30T20:26:37.315904+00:00",
     "mentions": 1
   },
   {
@@ -17085,6 +18767,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "بن غاطي لا نعتمد سياسة خفض الأسعار بشكل كبير ونركز على مزايا السداد الكامل فيديو",
     "collected_at": "2026-11-28T16:18:38.553263+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "عطل يشل الطيران الأمريكي بعد تعميم الذكاء الاصطناعي.. هل كشفت الأزمة ثغرات التحديث؟ - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQekx1R2dDb2N4VUNuVVNBVHB0dEczX2hFNUlyMkR4clBaUGlhX3pGd2QxdThsZDBlZ2xObVJrX1RvM2I2SlVOZzhwOUo1aGlXT1ZpVW5jOUJUN1IxTG5QdkRWWEYyWVpTczBicGcxWmlsTGUwTXdva3BnQ05ELV94bUdtb3RvU1lvaW5mbzN3WXlvVTk3b2VRbHVUeldIVFdNYW9sRFA0andvOTZfekkzX3VjVzhqeTVnZEZEMEFmSUF5ZkJVbndTdU9sTmJyWVZ6ODc5VlV5NUFaQVNHNXF5QXpDR0hJbjVCYW52VVUxXzBiSml6d0dNdk9PTjg3NVNxZUt3d3M1aV82V2JmNnNlVmlZR3M5ek9DempTRWUwSXVIbHJQUGZOa3hWQ0VMaXRtRkg5bHM4X1Zva0tOS1d0TlIxaw?oc=5",
+    "description": "عطل يشل الطيران الأمريكي بعد تعميم الذكاء الاصطناعي.. هل كشفت الأزمة ثغرات التحديث؟ برلمان.كوم",
+    "published": "2026-11-14T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "عطل يشل الطيران الأمريكي بعد تعميم الذكاء الاصطناعي هل كشفت الأزمة ثغرات التحديث",
+    "collected_at": "2026-11-30T20:26:39.445390+00:00",
     "mentions": 1
   },
   {
@@ -24548,6 +26248,42 @@
     "mentions": 1
   },
   {
+    "title": "The Tactical Wealth Strategy: Capitalizing on Canada’s Luxury Trade-Up Arbitrage - REMAX Canada",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55TlBFLWtfSEdCa0V1VXdIdVVqUTFNMWRTQm5LaW9KTkdIOFlsbjF3MDFYYWQwYUhVOXZTTXpvVi1iWFlQN2FuRWVvVlZSS2dyM0xjRnZuNjlvNUVCcGt1TWJhOGZ6ZE4zc0Y3WFM5SmM4SFl3YWc?oc=5",
+    "description": "The Tactical Wealth Strategy: Capitalizing on Canada’s Luxury Trade-Up Arbitrage REMAX Canada",
+    "published": "2026-11-09T08:00:00+00:00",
+    "media": "REMAX Canada",
+    "media_domain": "blog.remax.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Immobilier de luxe / haut de gamme"
+    ],
+    "primary_theme": "Immobilier de luxe / haut de gamme",
+    "dedup_key": "the tactical wealth strategy capitalizing on canadas luxury tradeup arbitrage",
+    "collected_at": "2026-11-30T20:26:37.315356+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "Ontario and Canada Making Homes More Affordable in Peterborough - ontario.ca",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmZ6ZTR6SHlqY2VyZWNncmtYeHdmYVFRdGFkRmpHN1M4ZEp5X1hJc0pnVjNTcFo0Wm1qZzFZRTF5eUV6MWdVZkV2ZnpsOVphbTBpYTk2YVlqOE5GanlKdWlPeF9qa0ZHa1piTXJVNG1MT3BaRGRsOXZ4U1dBSmNWLWpQVXY3WDhjSW5iblRrM2JLcGlENTVocTA5REtDeVMzVnp4ellGeVVCUQ?oc=5",
+    "description": "Ontario and Canada Making Homes More Affordable in Peterborough ontario.ca",
+    "published": "2026-11-09T08:00:00+00:00",
+    "media": "ontario.ca",
+    "media_domain": "news.ontario.ca",
+    "country": "Canada",
+    "language": "en",
+    "language_label": "Anglais",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "ontario and canada making homes more affordable in peterborough",
+    "collected_at": "2026-11-30T20:26:37.315505+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Canada : les loyers baissent de 3,2 % en octobre 2026 - Le Revenu",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY0o4d05DQUtoZDFLZ0tqTXRiNGg0bWZuaU1pRENpamJZdkFici1ZOE84NGhnMXNrZzFCTmdQUHBoaDlZNGtqLTFBMzFvTmIwenYyMllGbUR0eGtWQ3luTWNTcEw3Uk1GLTE3WXM4bkl2ekdsVVJnMU5aQUR2YmhPazlpSV9zZ01uMVBDWnpSaHdXVERtX0JtSmVydmlDa0Vza0tuUEVsaklvbWE5TlJRMko2SmQ?oc=5",
     "description": "Canada : les loyers baissent de 3,2 % en octobre 2026 Le Revenu",
@@ -27862,6 +29598,42 @@
     "mentions": 1
   },
   {
+    "title": "Miniso revient en Belgique avec un flagship à Machelen - L’Express Franchise",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjRIX3dWM2RHX1UwUlZnMEUwYnR6QlN2Q1FEQmFLX2hpRnBlRk9CTnFQYU40SS1vU2NTSE5xdGJyTEtsYkFSaVExWVZlUlJDTWJaSmJmR0hDNjZCUkFQbHVCN1hJMEFpcHhiejJPRzJqTTFOMHpXTTNid3pQT0VBQlo4SVRaWlpZLVpN?oc=5",
+    "description": "Miniso revient en Belgique avec un flagship à Machelen L’Express Franchise",
+    "published": "2026-11-05T08:00:00+00:00",
+    "media": "L’Express Franchise",
+    "media_domain": "lexpress-franchise.com",
+    "country": "Belgique",
+    "language": "fr",
+    "language_label": "Français",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "miniso revient en belgique avec un flagship à machelen",
+    "collected_at": "2026-11-30T20:26:30.905588+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "ردود فعل دولية متباينة على هزيمة الجمهوريين.. ترامب أمام معادلة صعبة بعد انتخابات الكونغرس - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNVUpISVBScjNKU2w5eFNxWVFCUkFrNm1PazBYbG9DSTdtNzZUVWxUcDNzWVR4bjZxZndmWTZESFF1U0lzUVBwWUFJb0VTcDZ1NHp6OWI0dWo4X0hPalpUTldETWdyaG5oMFNVam9XUGhqSHVucFFuNWVadHhaMEQxMkdLT2ZaZ2FxMXpZSkFfTzhUM21pWC01Xy1IaXdsMTlIZWZOdG4xU1RaelhieDRCWkhZdDdhV0c2VHp4YkotNnVJSVRETUY5MVFPOHhhS25DZGp1ZFZZa3MyWUUtVnZTMnYwb1hBci1wZHpPc2N2UUJ5cFlsVFg1b19IVlF0X3dpeHl0Yy05VTBnS3VSUjBmUVZiNzRiWS1rX3RTSDRFVzNsd1dad0U5ajZFWFREcFRYMnl0aHd3bWpEN0MxZm5mOUFkSQ?oc=5",
+    "description": "ردود فعل دولية متباينة على هزيمة الجمهوريين.. ترامب أمام معادلة صعبة بعد انتخابات الكونغرس برلمان.كوم",
+    "published": "2026-11-05T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "ردود فعل دولية متباينة على هزيمة الجمهوريين ترامب أمام معادلة صعبة بعد انتخابات الكونغرس",
+    "collected_at": "2026-11-30T20:26:39.446877+00:00",
+    "mentions": 1
+  },
+  {
     "title": "News | Leading UK commercial real estate adviser Ryan Dean dies - CoStar",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNekdnYVRRVndpSEZYejZWM1BVSHczOUE4Ml9tXzYtN1Y1VmJBWkY3Nm5pVUpVMlBLMURzeFZKQmhaZTdkZE5JdlpRSkJaWjNyS3RMNkMzYnZTbUtxWWYzVm11WWZlMGtJV28zZHBacTFGcmtGdXNZTUVHMGsxbGdNTVhzNFNoRmViYzNhaFZHVDdEcks3NU9pcE5YVGpyczg?oc=5",
     "description": "News | Leading UK commercial real estate adviser Ryan Dean dies CoStar",
@@ -31093,6 +32865,24 @@
     "mentions": 1
   },
   {
+    "title": "ميزانية التعليم في 2027 تقترب من 107 مليارات درهم.. وكتلة الأجور تستحوذ على 81 في المائة - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOam5tbk1MNjltNkpISkM1RERaeFVoOS13X3FvUmJqUzNqbzBwd2ZoTWtiUWFLaDlrd19vMWN4N3c5WXpTcnJTN3hZRnBFWEIycDJuQklXZkRCZzh4S1hmV3l2Rlh2Z3h5MXpkT19TR3VCRnhlc2otejdMTTg0RVotWDR6VlJPVi1PaDJzZHo0RXFpNVBUN0VpZGlOOF9fQnZvWWdmNlhNRkd0SVZVMEs2VGpPdDAzR09KaVk0dkY2ZWZjMGswVk42c0xiam9aa25KR3RuNlY5ZzctRlpXWkNQd0NWZ0Q5cC1mN181ZUdwWk5tVThET0ROcE40OENBbzNqX0c3am84dGRwYUpiMGhGMm9KZ2FhWXVfY0VUaDhOcXhoeFowblVfQTM4bWR4bmFKZ0VsYTFwNXFBVHJaUVE?oc=5",
+    "description": "ميزانية التعليم في 2027 تقترب من 107 مليارات درهم.. وكتلة الأجور تستحوذ على 81 في المائة برلمان.كوم",
+    "published": "2026-11-03T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "ميزانية التعليم في 2027 تقترب من 107 مليارات درهم وكتلة الأجور تستحوذ على 81 في المائة",
+    "collected_at": "2026-11-30T20:26:39.448619+00:00",
+    "mentions": 1
+  },
+  {
     "title": "How UAE Developer’s Focus on Nairobi Opens Fresh Work Opportunities for Skilled Gen Zs - Mpasho",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUhPSlNQQzM0SENrSFJKUGQyTi13ejhxNFViekZZVUZaR2NUMzRabGVxUml1dFZ5ODl1bXRYRHQ3dUo1ZUVOQmxtcmF1WGJBVHlBTXdvbUpOeG5sYmZiTEFxaEFwMUJxWHhXVnNVbW90VUg3Tzc2TzZyWmQ3Z1FDSWUzdHhSYlpjcFdXeGdXRE4yZ09BRV8tOXVVZkVVMURybXFFNDFsLTJRTERGN0NVTzBB?oc=5",
     "description": "How UAE Developer’s Focus on Nairobi Opens Fresh Work Opportunities for Skilled Gen Zs Mpasho",
@@ -33261,6 +35051,42 @@
     "primary_theme": "Non classé",
     "dedup_key": "رسميا الأمين العام للأمم المتحدة يعلن نهاية بعثة المينورسو",
     "collected_at": "2026-11-25T18:05:40.010096+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "الأمم المتحدة تؤكد استعدادها لدعم جهود الحل السياسي بالصحراء المغربية - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QYVFaVkR3X3J5bnAzcUQ5Vi1ISzNXUlNycVlMQnAzTlQ3ZzJ4LVJxNmVMXzBteUdwdFNuUFBraVhaRUJZNXdGNzVlSDgyM08wbzk2N3piRQ?oc=5",
+    "description": "الأمم المتحدة تؤكد استعدادها لدعم جهود الحل السياسي بالصحراء المغربية هبة بريس",
+    "published": "2026-11-01T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "الأمم المتحدة تؤكد استعدادها لدعم جهود الحل السياسي بالصحراء المغربية",
+    "collected_at": "2026-11-30T20:26:38.445556+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "انقطاع دواء «الغاردينال» بالصيدليات يفاقم معاناة مرضى الصرع بالمغرب - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84dnpfN1VqVFVzNktyTDRHa3ZEaVpBUGtpcGk3WDNNdjlyV015N09SQldvd2lkWVJjcUozZ0s2SXhQU1JzSThaeS1GdURzckl5ZVBzOE9ZYw?oc=5",
+    "description": "انقطاع دواء «الغاردينال» بالصيدليات يفاقم معاناة مرضى الصرع بالمغرب هبة بريس",
+    "published": "2026-11-01T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "انقطاع دواء الغاردينال بالصيدليات يفاقم معاناة مرضى الصرع بالمغرب",
+    "collected_at": "2026-11-30T20:26:38.447234+00:00",
     "mentions": 1
   },
   {
@@ -55302,6 +57128,24 @@
     "mentions": 1
   },
   {
+    "title": "جنوب إفريقيا.. الجوع يبلغ أعلى مستوياته منذ عام 2010 - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORmlMMWx3UnVhbDhseXlEcGV1ZnNMWUFuQVMwSFFoc2dLQ3F0aWQyLVkxY2ladkRpZ0p1UE5yV3pFaW5HenB5bDQ1WGp1SzZSVDdscW84ZlMzU1BDbzgxMTVhM2JLZW44Tjd2NlZVeVFBbXE2dW1fVWR0UXZrTEJoWDM4MHJBQnl6aTNpMkEzeE11ZUMzM1pCZEdrWWVMV2NnZnNfQVdTVDZBRkZGWnljM2N0TmZMaFZLN1lwWXVtRFhQclBaYVV6UWltSUZhZ1pEajdQU0VZOHBEWWdXS2xjSUF5UUhQdUI4a2gxNHBmZ3lOY2VYOTlwSmh4Z2dOWnRkZ3cxWFh3TkU3YnpZRUdKOXdTaWltU254WmgyenN4Y0VFTXloUzdOMmJYY2o5VG95Q2pXWE5GQ3hhb3dqRnROMV93?oc=5",
+    "description": "جنوب إفريقيا.. الجوع يبلغ أعلى مستوياته منذ عام 2010 برلمان.كوم",
+    "published": "2026-10-13T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "جنوب إفريقيا الجوع يبلغ أعلى مستوياته منذ عام 2010",
+    "collected_at": "2026-11-30T20:26:39.445914+00:00",
+    "mentions": 1
+  },
+  {
     "title": "كيفاش تصرف إلا وقع لك انتصاب غير إرادي قدام الناس؟ - كود",
     "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOY3lRZFhiMF9SWnU5WXNzblBBcmhTeXJmeWJ3NkRGcmI3ekllMUN0akd4T1RkeWY5VGN4Skp3Z3lxVmwwR1lWMnBKQjVXdWdGQXpBWDRZYUMtUjl4Wm4wQlp5MGhxZW9EanFPRXRYRldkcVoxZERXTmREd05TNUNPUk5ySlpQTWNtQTlyVDhPY3dPS3VoMnhudkFyNFUxR1dYUEZkMV9qTTVwZ1NyU3pwQ3ZqQl94LXJHcGxCNUJUeDB5ZFpuYXZkRjRLNE5IVWFlUTBvc2UwTVVyMVVsX1AzTmpVdzU4b0tGSVBXZGZYUHNMcmhMbGNvZjYtNXNndzdaOGxqS0JPOWM5VHVUb0d4MGhtV3p6c1I1Zjl4cnlabUxuU2t0Y3VnUmFFZGlHODY3aFBJUEJGYzZhZHBHRjBwRkZqUU0xcUJxdWdzdXN3?oc=5",
     "description": "كيفاش تصرف إلا وقع لك انتصاب غير إرادي قدام الناس؟ كود",
@@ -70538,6 +72382,24 @@
     "mentions": 1
   },
   {
+    "title": "فاس.. مهنيّو سيارات الأجرة يحتجون لمعالجة إكراهات القطاع – فيديو - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSSUJsTkZEOWFQR2dJZlo5cnFLNFdMSktLbWtNM2hUQkJ5dDFxWjZnbW1hbjlMVV9QZjV3VnJsd3dWUEY1blBTam9LZU9fcHpxYTZwdE96aw?oc=5",
+    "description": "فاس.. مهنيّو سيارات الأجرة يحتجون لمعالجة إكراهات القطاع – فيديو هبة بريس",
+    "published": "2026-10-01T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "فاس مهنيو سيارات الأجرة يحتجون لمعالجة إكراهات القطاع فيديو",
+    "collected_at": "2026-11-30T20:26:38.446155+00:00",
+    "mentions": 1
+  },
+  {
     "title": "UK annual house price growth weakest since December 2025 after surprise September drop - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWRFM2pjVFRXbVdYTXAxQjAzMjJwQWRjcUlVLWU4bzZSaDFPeU5RM0dDblFHMDNYZDlUOTkwWHpLYVNDNWlqS1JaQldITjlxYnJreEV4WDBwX2ZRXzhLZk16OUt4SU1QS2hfejllclpMMXpNVmpSOXh2SkhlR3lEckxpVWZnLW1KbzU2SnZaYWRObmRR?oc=5",
     "description": "UK annual house price growth weakest since December 2025 after surprise September drop Yahoo Finance",
@@ -85613,6 +87475,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "كنت قريبا من التصويت لحزب العدالة والتنمية في كل مرة أقول علي أن أفعلها وأضع علامة على رمز المصباح وفي كل مرة أدور الفكرة في رأسي و أكاد أقتنع فيخرج لي نشيد بإذن الله كود جريدة إلكترونية مغربية شاملة",
     "collected_at": "2026-11-25T18:05:39.408332+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "أحداث سبتة المحتلة.. سفير المغرب لدى الاتحاد الأوروبي يدعو إلى حوار منفتح وصريح - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXcFh6UW1CYnV3NjV3R0g1LW9OWE15aHpwMkVmNFhNbldQdUs4SmhyV1pVQ0J4alhBZllMTGlWQVQwVjJRRVBpZm5OYndKaGtqWWVPV0I2bw?oc=5",
+    "description": "أحداث سبتة المحتلة.. سفير المغرب لدى الاتحاد الأوروبي يدعو إلى حوار منفتح وصريح هبة بريس",
+    "published": "2026-09-17T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "أحداث سبتة المحتلة سفير المغرب لدى الاتحاد الأوروبي يدعو إلى حوار منفتح وصريح",
+    "collected_at": "2026-11-30T20:26:38.444919+00:00",
     "mentions": 1
   },
   {
@@ -116237,6 +118117,24 @@
     "mentions": 1
   },
   {
+    "title": "ارتفاع تسعيرة الطاكسي من فاس إلى تاونات تثير غضب المواطنين - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVLWRGZEJ6ODI5N05YN0RURDhfSWRmX1IwNUtaWGxGdjFYcGx1WE1ZdlBZUEptbk52aFVDWVQ3OFMxOVdMZk9TLV90WExudF9waVZ3dWJ0cw?oc=5",
+    "description": "ارتفاع تسعيرة الطاكسي من فاس إلى تاونات تثير غضب المواطنين هبة بريس",
+    "published": "2026-08-31T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "ارتفاع تسعيرة الطاكسي من فاس إلى تاونات تثير غضب المواطنين",
+    "collected_at": "2026-11-30T20:26:38.446700+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Immobilier : la hausse des taux pourrait freiner les prix sans provoquer de chute - 21News",
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPczVobUhTZ2taVkNfbHRrVnRQVTdfVmdjbVFYVnBKT1U4aHZsSWI5RE1tT1hyUkhBX0xPNUFwRTZiZGpFTWpzX2lUbEhUTnRHSWpZVVZFNndudWs4T1ZQU3FPcXlrdWhxakxsTE00LWhGekFlOWc5dHBfMmFxdkNucExaRnpoRVhCNjVRWURtUldIMllOUmJjS3ZUaHpISTgzSGdlTA?oc=5",
     "description": "Immobilier : la hausse des taux pourrait freiner les prix sans provoquer de chute 21News",
@@ -125113,6 +127011,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "près de charleroi un terril cherche acquéreur pour 220000 euros",
     "collected_at": "2026-10-02T13:59:53.746375+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "أكثر من 26 مليون إصابة بالملاريا في الكونغو الديمقراطية - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNZ2J0TEx6YmJoTEhLMUY0SkM5T2VVV0NTNFpGQWVWMFd6Q0liSm9JYkJoUjJHd1owbVJMQ0F2UkdKMjFmaDliX3V0di12YTcxdEo2bmtDZDgwMkxmMzhGVkVrTlBuZHJvYzlPWnJVX29YVkxQUWp0M2h3QXRnSVB0Ym5RODJVMWJrVkIyZ0s4X0RVdnFQOVFxUjZYNk8xdTF3Y0IyZjk2eGZicXNOUnpwQ1NIaThhOG1vbXdyLTd6aUxSanR2cWtVYlVSX3FKWXB5RkhQbUN4Z1lFNEVCdDh4MVRSbEhBTktUbWxfZElFZHBMWk5rc0FVUXhUZ3pVZkZLYW9WYTlMX2FZelZjdnV5ZVdfT1FGUGVGcGRVbjljcXpZb1NrWHVhNTFXaFNOWEwzb3AxMTFKUFBQSmFmQ3V3?oc=5",
+    "description": "أكثر من 26 مليون إصابة بالملاريا في الكونغو الديمقراطية برلمان.كوم",
+    "published": "2026-08-16T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "أكثر من 26 مليون إصابة بالملاريا في الكونغو الديمقراطية",
+    "collected_at": "2026-11-30T20:26:39.446442+00:00",
     "mentions": 1
   },
   {
@@ -155556,6 +157472,24 @@
     "mentions": 1
   },
   {
+    "title": "عقارات دبي.. قصة صمود عبر الأزمات - الإمارات اليوم",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yMEE1QkRqWXFkbHR4UU0yd0ppOExVaXo1NFpZbHRuU0dNTlUyRk91Z0h6WngyenJrSmVTY0NUMWtWclpjN2Q4WkZWRnBPNHBJN2V3T1ozS2FMWUZla1pZZXNOeFRrN190?oc=5",
+    "description": "عقارات دبي.. قصة صمود عبر الأزمات الإمارات اليوم",
+    "published": "2026-04-15T07:00:00+00:00",
+    "media": "الإمارات اليوم",
+    "media_domain": "emaratalyoum.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "عقارات دبي قصة صمود عبر الأزمات",
+    "collected_at": "2026-11-30T20:26:33.964958+00:00",
+    "mentions": 1
+  },
+  {
     "title": "امتلاك سياسيين ومنتخبين عقارات بإسبانيا يثير جدلا في مدن شمال المغرب - Hespress",
     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPOVozU3BXWUEwbFNtZHZ0aktNd3ExRWYtWGsxcmNmZlpuaWtuQkxHUG5kdVVTUGtvRVU2MlNqQ1RVZ0dLOXNaVVB1SlJLWFpjdTJVY2ZDR1lWQXdmckpmV3lkYkVCcGdDMDJyZWk1TU1vSDBFazczZ1k3a01XMVRTWEJicVVNR3NZLS1tNDJ5SG9VeFJ0MDA2TXVReHZUUHd2anFabmY4QU1GNHdnWXVIWlU5T0JXSDVXZUN6NmlPaF9NM0EtOVFpV3VRN1FXMU12UE11VzdCQ08xM0VKa21qZHBtcE5UclR4UDFJTnh1LWRDVDRqSnZsZktGT1hTZTdCN2ZSZGlNeXM2ekFRQlJFdVhONnRaYUc0LTRUZXJoNzU5bjgyUmI4aTRMUGQ4b195OUxaWWozalBxZ21iWllGYlltb3cwaW4tZTRXa3VZem5xNGlJ?oc=5",
     "description": "امتلاك سياسيين ومنتخبين عقارات بإسبانيا يثير جدلا في مدن شمال المغرب Hespress",
@@ -159583,6 +161517,25 @@
     "mentions": 1
   },
   {
+    "title": "عقارات دبي تسجل بيع شقة سكنية فاخرة بـ 422 مليون درهم - الإمارات اليوم",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qQXdjWmJodXF1UFFUMEx0SlZmY0ZibXZZbkdDRDNRZ1NOMkRzREJ2Z3FKcjFjWFp3NnkxUFc0U3NfSjBtdmhtcDFLLW1sU1prVnJpUml6TFM1RGdBWk1DNWZvUG1BNmJhcG5wOG9scHBoQQ?oc=5",
+    "description": "عقارات دبي تسجل بيع شقة سكنية فاخرة بـ 422 مليون درهم الإمارات اليوم",
+    "published": "2026-03-05T08:00:00+00:00",
+    "media": "الإمارات اليوم",
+    "media_domain": "emaratalyoum.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Marché résidentiel",
+      "Immobilier de luxe / haut de gamme"
+    ],
+    "primary_theme": "Marché résidentiel",
+    "dedup_key": "عقارات دبي تسجل بيع شقة سكنية فاخرة بـ 422 مليون درهم",
+    "collected_at": "2026-11-30T20:26:33.965218+00:00",
+    "mentions": 1
+  },
+  {
     "title": "Parlons solutions : quel apport personnel faut-il pour acheter un premier bien immobilier en 2026 - RTBF",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbXpNNVk3RzBfenJtRnR0UWt6SHd6Nmp4UkdKRkRnNk5OYUFkeFdLbjJfUXBpVks1Y210bG9XSmZ3UFBtM1dvSG04eTlZN0hpMU4yTUhxeVFhVXFnX3RLZ3hwcXpzci1ZODZ0Y0djMWdoUW9acFZKRnlidmU1UE02M1Q0a25wMHZiMDZibENFelFlcXlxaGtCMmxybHpzWlkzZUU3T1dVTXlzV1ItRTV0ZjdqenZOMlNoZ282ODdub2pSVzVIdUN3V2RJR1g?oc=5",
     "description": "Parlons solutions : quel apport personnel faut-il pour acheter un premier bien immobilier en 2026 RTBF",
@@ -162422,6 +164375,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "comprar casa ahora o esperar qué es mejor en 2026",
     "collected_at": "2026-10-22T13:05:27.221518+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "مبيعات عقارات دبي تختتم 2025 عند أعلى مستوى في تاريخها - الإمارات اليوم",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XRzgzR0hiVl9zbHdobVB0Y21EY3ptQnhiTlJuMmtuVHFmQ3JIVkdiTVYxc1JmOGY4bzIwQVV6NkhvMTh2dzltNm12NC1OOWItLTVrYzA2bzhzWUcxaXNhSjBveFFadkM4NzF3X2ZNQ084dw?oc=5",
+    "description": "مبيعات عقارات دبي تختتم 2025 عند أعلى مستوى في تاريخها الإمارات اليوم",
+    "published": "2026-01-01T08:00:00+00:00",
+    "media": "الإمارات اليوم",
+    "media_domain": "emaratalyoum.com",
+    "country": "Émirats (Dubaï)",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "مبيعات عقارات دبي تختتم 2025 عند أعلى مستوى في تاريخها",
+    "collected_at": "2026-11-30T20:26:33.965327+00:00",
     "mentions": 1
   },
   {
@@ -169387,6 +171358,24 @@
     "mentions": 1
   },
   {
+    "title": "محلل اقتصادي يوضح لـ\"برلمان.كوم\" أهمية خفض سعر الفائدة وتداعيات القرار على الاقتصاد المغربي - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNVDFTeHlNYXVIQnpLZEhDdmJPcUFCX0ZmXzNadVppU0xnb25YM0p1dU83ODZMbEVRNWpyTEp1Nmc2ck03b3ZndnJUWFJuMUNQQVN5bjVrMGFjV1ZxMkVabTYxOGdxdVZtb1VkM3gtT09EMjRRaEpkYVl4Q3BhV0UzRXZrcVA2bWVjcktpRFB0TWZRZUs4ZzRncWgxa2YyV0dfRzRuVEdfOWdSSGhMVlhpeVl4aEM4RTM4OFQzejE2VWM5Qkl1UzJBa1NwT2padnphamcyNW9BSEc0MjgtaVIyaUZuLVgwYnY4ODhlYlNMUGJ1NXkxMVBCY1hqSGRkaTU5LTZRWHdwLU1zd3FlTEo1Rko4QnYwcFF1VHQtRVZKbFRadzJRQTJTM0lmZDNLTXp0RU5YOGJLSzlPUQ?oc=5",
+    "description": "محلل اقتصادي يوضح لـ\"برلمان.كوم\" أهمية خفض سعر الفائدة وتداعيات القرار على الاقتصاد المغربي برلمان.كوم",
+    "published": "2024-12-18T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Financement & crédit"
+    ],
+    "primary_theme": "Financement & crédit",
+    "dedup_key": "محلل اقتصادي يوضح لـبرلمانكوم أهمية خفض سعر الفائدة وتداعيات القرار على الاقتصاد المغربي",
+    "collected_at": "2026-11-30T20:26:39.447263+00:00",
+    "mentions": 1
+  },
+  {
     "title": "القضاء ففاس رفض يطلق سراح المحامية لوميم وباقي المتورطين معها بسبب خطورة الأفعال الإجرامية المرتكبة - كود",
     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQY2VjNWV2Q3ltQ3J2ZTFlLU5Xb0dIY1VBMXUzYUYzaFNnUlctNWNRTkE3UW1SQWdKNTVBM0diT3RkUHF1ZEZIbUhRbDNKQVFCQ1lDRjdEbDc3OURrZWZyUXBZSGNGYWt2ZjBNX2Z1aVpkQzBWOHQwU1RhTXEtbmlYR0NQZXp6MHl2RklCemFZa28tLTVWamJ4Z3ZmcW13dzBIcE9zdFhOZ3NwejdURlpwaU1aaHFxcjkweTVkeHl1anpoUDFuVDM0bkpIRkpGX21vaUVxUzRWVmNJd29keGwzS0JMbzh5MXVjcS11MHhvWTh2UDNrZFV2MUZfUUJfbHN5VHh6Y3Y1MTZaV1B1LW9uLWN4TUQ4Tzd2WUFtUmZoV2tTa18yNHlodzZMWDkwQmh4MDVtQ24tYXRpYVhqUmRhZGNrakFab3AtQ0E?oc=5",
     "description": "القضاء ففاس رفض يطلق سراح المحامية لوميم وباقي المتورطين معها بسبب خطورة الأفعال الإجرامية المرتكبة كود",
@@ -170002,6 +171991,24 @@
     "mentions": 1
   },
   {
+    "title": "محام ورجل أعمال في عصابة “عقارات الأجانب” - Assabah",
+    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8wRjlmc1p0TTk3aUF0ZDkySGVzcU9hUktkTjMxYVJ3dzNtSHhFYTJlVEVUaDZlS0hBdC1CSTVwVWFiTmFa?oc=5",
+    "description": "محام ورجل أعمال في عصابة “عقارات الأجانب” Assabah",
+    "published": "2024-11-07T08:00:00+00:00",
+    "media": "Assabah",
+    "media_domain": "assabah.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "محام ورجل أعمال في عصابة عقارات الأجانب",
+    "collected_at": "2026-11-30T20:26:37.850346+00:00",
+    "mentions": 1
+  },
+  {
     "title": "علاش باقي مشدوش مول ريسطو \"كاسا يما\".. واحد من أبطال فضيحة \"كراء الأموال\" فالعاصمة وها شكون المتورطين معه: وكيفاش جاب ضيوف سيدنا باش يسوق بيهم الريسطو لي سمعتو طايحة للأرض - كود: جريدة إلكترونية مغربية شاملة. - goud.ma",
     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNZm9QY0E1T2pXTWh4YTdnTVFpUlRGTG1JWTg1OU5RUWRtV0JydWtYSzZKTGR5UmoxQ2Vnam42OWExazluWEVDdUNwRWdFWkhxOGhXQU5zMjA2SVlPSjVWUmVzaDNsNjBNcktZYnY0WmxrOTdzbDF1X2pSLWthR3pSMkVObG9HbHljLTd6ZklkT3ZfaGNoUVY0RDB5cXdndlNmQmhhYWEySU5ZdFU0bHBmc21mdExhZ0pHLV9aM0ktVmtVYk5XNVhFSlprc0NOczR6eUZ6aUVObU83N0lucERqeVR6dG5LTHRSZGZ2ZkpXYndEMzBiaXVkMy1xanJRMHV5Q3hlWFBudDM4WXlzck9OaDh0TEtELU5DbldUN0k1OEphUE1sWjBsS25lU09DSGVtRkhMV1hPRlVhdmt5US1LQUliZw?oc=5",
     "description": "علاش باقي مشدوش مول ريسطو \"كاسا يما\".. واحد من أبطال فضيحة \"كراء الأموال\" فالعاصمة وها شكون المتورطين معه: وكيفاش جاب ضيوف سيدنا باش يسوق بيهم الريسطو لي سمعتو طايحة للأرض - كود: جريدة إلكترونية مغربية شاملة. goud.ma",
@@ -170253,6 +172260,24 @@
     "primary_theme": "Foncier & urbanisme",
     "dedup_key": "homes england invests in schroders capitals real estate impact fund",
     "collected_at": "2026-10-21T13:03:45.685527+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "لوبي المطاحن داير مبغا..ها كيفاش فلست شركة التعاونية المغربية للحبوب: تفويت وبيع عقارات الدولة بلا رقابة ومحاسبة و\"مافيا\" دارو الملايير بفلوس دافعي الضرائب وعجز مالي ب30 مليار غير فتعاونية سوس - كود: جريدة إلكترونية مغربية شاملة. - كود",
+    "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTzhWWDJJcFlfNmdzV2JfVGhXekN1cjd6QjhTaUl3ZXhKaEdBamRXSGNTZE1WT1JCRzZlLUxkdXJ3dURmRFYydmFuSGZfQnk2RHpBOXFQSHhpRTFaM1o5dWJkZnRWeE4zWU1EUWswaVpReVVJN0pkdG1HdzNnQnJSUmlxbFZwSGVhNHdGaEg0Zi0zMF91UzRrdUNrd29nUVppOHZyVG1BUVJZNUZFeEhFQTF5V0pBSFh6YnBWUEc5ZEUwQXg4THVXV1Z0U1Z0UldrZjJEWTZYU1pMUHktTGZaa1B1QXBROWJpOHNkbVAtMzJHMnktRGZKdTJwQ3ZnZUszU3FmblUyV0duVU5SRUpISzRUMTBVbE9zeUdfajlFbE1EaldHZzRLaWNGZHc2WWE0dWdjczNVRldBMXUybkZBSUNJYUdaWnI4TnY0?oc=5",
+    "description": "لوبي المطاحن داير مبغا..ها كيفاش فلست شركة التعاونية المغربية للحبوب: تفويت وبيع عقارات الدولة بلا رقابة ومحاسبة و\"مافيا\" دارو الملايير بفلوس دافعي الضرائب وعجز مالي ب30 مليار غير فتعاونية سوس - كود: جريدة إلكترونية مغربية شاملة. كود",
+    "published": "2024-10-14T07:00:00+00:00",
+    "media": "كود",
+    "media_domain": "goud.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "لوبي المطاحن داير مبغاها كيفاش فلست شركة التعاونية المغربية للحبوب تفويت وبيع عقارات الدولة بلا رقابة ومحاسبة ومافيا دارو الملايير بفلوس دافعي الضرائب وعجز مالي ب30 مليار غير فتعاونية سوس كود جريدة إلكترونية مغربية شاملة",
+    "collected_at": "2026-11-30T20:26:32.848544+00:00",
     "mentions": 1
   },
   {
@@ -171300,6 +173325,24 @@
     "primary_theme": "Marché résidentiel",
     "dedup_key": "el desajuste entre oferta y demanda determina el comportamiento del mercado inmobiliario español",
     "collected_at": "2026-10-22T13:05:27.221641+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "مطارات المغرب تستقبل أزيد من 15 مليون مسافر - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DcDFkSmRfQ0J2NDh5OG1lN0ZQSXdsdlJfRU83WFE3UzR3c0pyWDJJU1JfcktSRFNla1JYLW54T3E4cC1EMFVYLUlHTEUzZi1yY3gtYzJvOA?oc=5",
+    "description": "مطارات المغرب تستقبل أزيد من 15 مليون مسافر هبة بريس",
+    "published": "2024-07-22T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "مطارات المغرب تستقبل أزيد من 15 مليون مسافر",
+    "collected_at": "2026-11-30T20:26:38.445121+00:00",
     "mentions": 1
   },
   {
@@ -172622,6 +174665,24 @@
     "mentions": 1
   },
   {
+    "title": "\"ذاكرة رمضانية\".. انتهاء بناء جامع الأزهر بمصر - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQeEhqOFRYT1FOM2hZWnZONlE2c3BxLUlTMXVtR3BsQU5WU3J3ZlZ1dk1VVjFLN3dxaTdkMHRjMVlMRURIYzFmUGF0SFBoSHlEdGQ3QTl2WmxPWF9fVzZ1LXZEZ3hVdU9JeEM2NXFubXQ4Xy1LYkR3YlF6TkRZem5FYkJLSzFneEFVTGd4ZjBwMDdXMXYzbVZvMldwcFhWNUQ2bTlGX1Zwd3YwbFo3U0k5SXl4SnQ3MjM1Tk9BUUYybkEzNl9zUjJHU3F0VW14QTI2ZUFxSG54ZV9PUng0M0RoNW9zZXlPVGtVeGRsNjQwOTh2M19TdjlVUGpaUXNkUzdwTEFwUS1qbHFpU2dWOXQtTFB3Nl9JZFdOMEJNek9zTXlHU09OLVFWNlFVTHBqX05MOFBaLTh6VUxrQQ?oc=5",
+    "description": "\"ذاكرة رمضانية\".. انتهاء بناء جامع الأزهر بمصر برلمان.كوم",
+    "published": "2024-03-24T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Construction & promotion"
+    ],
+    "primary_theme": "Construction & promotion",
+    "dedup_key": "ذاكرة رمضانية انتهاء بناء جامع الأزهر بمصر",
+    "collected_at": "2026-11-30T20:26:39.448381+00:00",
+    "mentions": 1
+  },
+  {
     "title": "حلمة غريبة \"كلنا خديجة الزومي\" وسط الاستقلال..أجيو تعرفو شكون هي الزومي: من نهار بدات تركب فموطور 103 فسلا لفضيحة النجاة وقصتها مع شباط وألاعيب التسلق التنظيمي للفيلا والعقارات - كود: جريدة إلكترونية مغربية شاملة. - كود",
     "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQS3VRaDV5T3JDQXBrbVRMUVFIMUhQQjg2R2ZnUTY2Q0pBVlUxSGhPR3pMNEgyRmVlWVV4RVE4b1gwckgyYWN0YlJid1AwdGk0T0pnMnFlRXFzNFJKdnVpX0NEWmhjUHRTbnJCeWhwcFF3TkZySTc0d0k5Wmoxbnk2YTROdHpFekdJVjdVSk9TQ3BiX0lmX1I4aXBsdUpKQ0JEdlZzcEF3eVo5YnNURFQ1RUJDbXpkSFpzLVdZeUZJY2ZMSXd2aHp5dlpueUJGWG9UaWVvMmVGUW94RGp1YzgxcXRlci1ZYVVwSlViUWE0czJXUHdYclZDT1lxLThuZHhxN2hYRVZUbGd4djRpa0ZtWXVhQWNBOHFMS0dPck5jTURKV2hfMnJGbTZGTG1DLVRRcWtBaWxXQTRxMmlpN1ZtYmVn?oc=5",
     "description": "حلمة غريبة \"كلنا خديجة الزومي\" وسط الاستقلال..أجيو تعرفو شكون هي الزومي: من نهار بدات تركب فموطور 103 فسلا لفضيحة النجاة وقصتها مع شباط وألاعيب التسلق التنظيمي للفيلا والعقارات - كود: جريدة إلكترونية مغربية شاملة. كود",
@@ -173557,6 +175618,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "us real estate house creates first international base in uae",
     "collected_at": "2026-11-04T15:39:02.930253+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "بنك المغرب: الدرهم يرتفع مقابل الدولار بنسبة 1,08% - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aYjdFcEctVW5FY1Z4dUlrZmZrWW5SYjExdTVCUkhTYzRyMXlqVFY2Y0R3Q1Jqb3VETWlmbVFoRmlUQ3hLOV9NMGtvaUw2dmktY0hQcG5MTQ?oc=5",
+    "description": "بنك المغرب: الدرهم يرتفع مقابل الدولار بنسبة 1,08% هبة بريس",
+    "published": "2024-01-13T08:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "بنك المغرب الدرهم يرتفع مقابل الدولار بنسبة 108",
+    "collected_at": "2026-11-30T20:26:38.445733+00:00",
     "mentions": 1
   },
   {
@@ -174930,6 +177009,24 @@
     "mentions": 1
   },
   {
+    "title": "بيئة وعلوم Archives - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPc29LN1dqLVdwelVHdXBTTGtkMmh2NW9NSHdSOU9vV1dzYmlqTEwzb3NJQ1htQmNYaU5fUW8tZnRuRG9pS3lUS3V4elZsb1Q3Y2NIS25qZVh4cncwbENaZVEyTkVrM1RQM3hjZnVGNVIwUUpyWTRuT3I2ck9PVXhla3dzRFJvc001ODlfZDJjNjZiSEMzc1ItV190eDJKWDl2ck40c3l5ckZjM3hYLUJHUlotM1FhMzQwQW15UjE3X2JPblZmR1lCTnFR?oc=5",
+    "description": "بيئة وعلوم Archives برلمان.كوم",
+    "published": "2023-07-20T19:14:12+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "بيئة وعلوم archives",
+    "collected_at": "2026-11-30T20:26:39.446586+00:00",
+    "mentions": 1
+  },
+  {
     "title": "برلمان تيفي Archives - برلمان.كوم",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcF9lTlRCSUJOd0hkYWNpakRBM20tT1QwdWJMN2pmZXN6Z0dnU0pPcWF5SVZ0VlhNUjZONnFoRXpMc3dIMWtmX1VPd2JTZzdDZzBVOEVvcnVlZnpBX0FzMjhiVy10RUtyNlYxVkl2ZzRWMkJHbUhLamNzWTdEWUVYRDdCZzR6Znd2bU1MUFdQcE80UTNKZDV4aw?oc=5",
     "description": "برلمان تيفي Archives برلمان.كوم",
@@ -176158,6 +178255,24 @@
     "mentions": 1
   },
   {
+    "title": "جرائم فرنسا في المغرب.. عمليات قتل ممنهجة لترويع السكان - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOU20wRXowS1B2ZFQxRzdFY3FFMHBuWjhSTkstLTZTNWZYcU16Q3BXNjBodmZ6Q2U3U3B6a0l4QVc5MWtmZURyRFJOVkgyemJNTmZCN2tfOTdPcDJZYTkzdDBfYlJBckJjUU5BMVBiZElWbXJGR0pYMG5oUDQ2R0F5anBQaWY0R215OGZOdW1PS1BhSFVDSW8yWmcyWE9lV1V1a1diVTk0cUQzSS1ZNlNhYkFTUHFyd3BadVdvU25maEZTdEI4X3NKbnpsQ1cxT0dITDNZd29NTGYwQW9QOU1tM0I5cXZTSEVNX2NzSWV0eUdoM2VKYzE3aGppYTlvbk40bjBwbDAzQWtoaWZNTTdGMmxFZGZHekxMa1lmeTc2SjhTTTJjWDNDZ3ZfUEtnLTRHS1A2elB1NEJjd2xlTEpXN3prMA?oc=5",
+    "description": "جرائم فرنسا في المغرب.. عمليات قتل ممنهجة لترويع السكان برلمان.كوم",
+    "published": "2023-01-23T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "جرائم فرنسا في المغرب عمليات قتل ممنهجة لترويع السكان",
+    "collected_at": "2026-11-30T20:26:39.447060+00:00",
+    "mentions": 1
+  },
+  {
     "title": "خاص.. الوزير بنموسى كلّف قضاض باش يكون كاتب عام فوزارة التربية الوطنية بالنيابة وسط تقرب لتعيينات جديدة - كود",
     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPZDFCYkVxUWFIWXFsU1gtT0FnZVNQaFk1VXo4Y3EzSG1Jd0FTNTFoMl9mX1pyQTZNX0hoMVJtNjNHZFR0dVg0U3NKODdoRkJrMkV4aC01R0M0aEdpNmMzRXE1M0I2V1dub0NKRlRoN1FkR1JoVzNWNjF3MU1TeVcydkRPUTVEa1h3U1Z6R0NRM1dUWkVXVm80Tk12d2h0ZlNWVHludFE0Q3A3LXZXMURRejdzZlZIY29oa0Vob0FZTzU2N3R4cmZSd04wbmhCZFZISWl4NnBxSUFSMkVyR1VzYUVYbWVxVG90aGZIcjNhSF83QTRxNzNZZDkxakx5dEQteDhlajBzbzdJZzZaLVRsVUlyY242Y0VYNjVDb2lWVkRSZjVPM210cUNfZnNrM2VPdXY4MXFQOHN3ellyRjR2dFFlZw?oc=5",
     "description": "خاص.. الوزير بنموسى كلّف قضاض باش يكون كاتب عام فوزارة التربية الوطنية بالنيابة وسط تقرب لتعيينات جديدة كود",
@@ -176677,6 +178792,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "ها لائحة القضاة اللي تعينوا فمناصب قضائية جديدة فيهم عيالات خداو لأول مرة المسؤولية وثائق",
     "collected_at": "2026-09-18T12:18:44.091558+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "الأولى بالمغرب.. جماعة أكادير تلج إلى أسواق المال عبر إصدار قرض سندات - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TMWlsc3k1V2ZScTRlWWdBOEk4RG1nUnA2bHFmVm5zd042cXBWTUQtX3djbG5Sd1dPM0lBTTl5bW1rclZYYXB5ZUxOZHNlelRITFZXOFJIRQ?oc=5",
+    "description": "الأولى بالمغرب.. جماعة أكادير تلج إلى أسواق المال عبر إصدار قرض سندات هبة بريس",
+    "published": "2022-10-25T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Financement & crédit"
+    ],
+    "primary_theme": "Financement & crédit",
+    "dedup_key": "الأولى بالمغرب جماعة أكادير تلج إلى أسواق المال عبر إصدار قرض سندات",
+    "collected_at": "2026-11-30T20:26:38.444739+00:00",
     "mentions": 1
   },
   {
@@ -177343,6 +179476,42 @@
     "primary_theme": "Immobilier de luxe / haut de gamme",
     "dedup_key": "pas de crise dans limmobilier de luxe à québec radiocanada",
     "collected_at": "2026-11-04T15:39:05.412638+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "ذكرى عيد العرش.. الملك محمد السادس يواصل بناء العالم إلى جانب مكونات المجتمع الدولي رغم الأزمات - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOUkx2THBUcXRoa1NKYW5kcE1oaWlvMHNDU3F1OS1MY2FKa1R2WnhSaXZDTldPZng2SndleUh0T0pKTzNoRXY1TXI1TzhBbkowZlQzRFl4NjFJOW8wWTNIcUVtZzcxN3ZSNGFYRG1IbzBxam9wd2haeDRCYUNUYm9wY1pjUjJHWU9UdzNwb01USFpoVkVubGFWZC1acERiS1doR1I2NHk1WXBaRlNUTG1mM0ZjUTJvd1VyeTk3LUZxU0c4NjlDbFJhY1g2RE5OeWJLeDBUUFNJX2Rtd1R3REo1YXRxM1FpMkF4SmwwRU5uQUlSMERjYU1WNzhGZWxCWUtiamFOWXpaY1JPNVhabVlCRFV0c05adnRxcm1YN0dHOHQyTkRObWRRd2QyRkVfTGJEYlpVeGhqTjhkcDlPeFB1N0FvYw?oc=5",
+    "description": "ذكرى عيد العرش.. الملك محمد السادس يواصل بناء العالم إلى جانب مكونات المجتمع الدولي رغم الأزمات برلمان.كوم",
+    "published": "2022-07-30T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Construction & promotion"
+    ],
+    "primary_theme": "Construction & promotion",
+    "dedup_key": "ذكرى عيد العرش الملك محمد السادس يواصل بناء العالم إلى جانب مكونات المجتمع الدولي رغم الأزمات",
+    "collected_at": "2026-11-30T20:26:39.448243+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "قضية مافيا العقار ف”كيكو” نواحي بولمان.. الغرفة الجنحية ففاس خلاّت رجال سلطة ورؤساء جماعات وعدول فحبس “بوركايز” ورفضات طلبات السراح المؤقت كلها - كود",
+    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNdmJlZ00ycFY0ZEE1U1k4VnRPcWgzU25hSnR5Z0E4dlNMZGZLTHhPNFNZb1lWWHc0S1hyWjdoM2xTS1NwT2ZpV3BXRWJBRWZTaXVQcGw5clBwUWFpM0JUcUdWdjdGdkltYXNSaXhpNG5Cb2tFYm9fTjFWNVoyaUZkZ293YWtfM2ZXcEVFUnUwZkhveWdhZjhQYlQwMXRPWnhDMWc4YkZtVmFvWm92bUV0N05ySjhWTnN5d0NydEt1SDE0b2ZWa09udTF3LUdXd3dPTFJPMkE2S29BSnBsdTZJWVdzQ1hYdmczb09YbW1yd2phWHNXTVg4WHJnLWljWkhFQnVpYVhvbHZ1NGMyV1JRSk5xdnBBbGlfbkF1RkRwcnpmS1R0RjY4amg0YWc1MVM2b0lNeWhmRDE4ZHhjeFBTTQ?oc=5",
+    "description": "قضية مافيا العقار ف”كيكو” نواحي بولمان.. الغرفة الجنحية ففاس خلاّت رجال سلطة ورؤساء جماعات وعدول فحبس “بوركايز” ورفضات طلبات السراح المؤقت كلها كود",
+    "published": "2022-07-25T07:00:00+00:00",
+    "media": "كود",
+    "media_domain": "goud.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "قضية مافيا العقار فكيكو نواحي بولمان الغرفة الجنحية ففاس خلات رجال سلطة ورؤساء جماعات وعدول فحبس بوركايز ورفضات طلبات السراح المؤقت كلها",
+    "collected_at": "2026-11-30T20:26:38.841868+00:00",
     "mentions": 1
   },
   {
@@ -178643,6 +180812,24 @@
     "mentions": 1
   },
   {
+    "title": "حماة المستهلك يحذرون المغاربة من استعمال مصابيح تحتوي على مادة ''الزئبق'' تسبب السرطان - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNZE5WUV9JZUxFMFkyOGFJa2JnazlYS1RnSjdodVpaVGxUMms0VExzZXFlZFVPLThXTG1VOER4M2QxNHQ2TlQySUhOZ0M5TUxKUHd4Tnk3bXRBUHYxbmx3c214bWFEVzN0NzVRZFllYnl5TU1hZlBaLTMzWFcyWUZfZDdOT3lBVHZQWmNiY1VzeW12dTctTW5EdU9qYWltTWtTQW1rTkhJUWNabWN2UWxLMUJtQUZUaWIyaUxjOHZEbkV6NmtnekZJNXB5WkFFYkYzNXJjZzlvc0Ywc3RaTWJXT3J4bUg2TTBIb3RDbkZFSG5naGJPdXpjTHpKR25NM0FTbGhva3lQajRzQ1g4emtzOFJpMmhRcDlUcWQ5Ym9ubWhLYmlMbWxRNkE2QzdLa0NfdTZWd1Y3ckI2bzhvNUlVZTR3?oc=5",
+    "description": "حماة المستهلك يحذرون المغاربة من استعمال مصابيح تحتوي على مادة ''الزئبق'' تسبب السرطان برلمان.كوم",
+    "published": "2022-02-23T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "حماة المستهلك يحذرون المغاربة من استعمال مصابيح تحتوي على مادة الزئبق تسبب السرطان",
+    "collected_at": "2026-11-30T20:26:39.448756+00:00",
+    "mentions": 1
+  },
+  {
     "title": "الجرائم المعلقة … مليارديـر احتفـظ بسـر وفاتـه - Assabah",
     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9WR0VDVXVTemY5TDNMc0dJV3B0Smt6ZU5FZTZoaHpsZ1JPTWhuM2RuU3JrYktXcENTRlhJZmExRGJXdXZv?oc=5",
     "description": "الجرائم المعلقة … مليارديـر احتفـظ بسـر وفاتـه Assabah",
@@ -179147,6 +181334,24 @@
     "mentions": 1
   },
   {
+    "title": "الأمن يوقف خمسة أشخاص لارتباطهم بشبكة إجرامية للاستيلاء على عقارات الغير - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcEdqeFlnS0NQWFBOU1RNN2htZFItZmcyR183VXBYVkZtaFVwaHdUa2lxeTBjMUdCQlhKcXBUTVVDMjFsYUNIR3A0QjRFc0Nrb1JHcVYwS0pXMTZRbWNuQ0FTcFZxOWJ4U005Vm5ET0gyQ19jc2lzVVFRZjF0RjJzRmhmRmkzLTcxT3VkTTAtY0YwZ09TVXl2b3BVYm5hU05wVDNpQ0sxY1RCWm5uTnFmMmlDekdzY3VFRGozd0VuX2pSbXd2c3oxZ1IwdThOR1lCb2hIcXVTdmxtelhSVkxKNHBvbWNCOUc4QWk1TVNQODA4YkVhdVhCcXNJQUpWRTlSNG41N29wR1hweEZzQzJCZk1EZFpVWjFwUlRzUDBQNUx0Tmt1ekFFbmFBTHgzM05XeGtTMXg4dVh3RjVHQVpydDZB?oc=5",
+    "description": "الأمن يوقف خمسة أشخاص لارتباطهم بشبكة إجرامية للاستيلاء على عقارات الغير برلمان.كوم",
+    "published": "2021-12-29T08:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "الأمن يوقف خمسة أشخاص لارتباطهم بشبكة إجرامية للاستيلاء على عقارات الغير",
+    "collected_at": "2026-11-30T20:26:39.445099+00:00",
+    "mentions": 1
+  },
+  {
     "title": "طنجـة… عـودة الـروح - Assabah",
     "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9SQ245dlYxRDVleUo1S2k2Zlo5a3c4ZmdKT3lJNzhNYklZMkdHNGxWRDBfbkUxMklHdnlRZ3lpeDJycnNZ?oc=5",
     "description": "طنجـة… عـودة الـروح Assabah",
@@ -179505,6 +181710,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "تخصيص 530 ألف هكتار لزراعة الحبوب بجهة الرباط سلا القنيطرة",
     "collected_at": "2026-10-03T12:40:06.651542+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "أول مؤسسة بنكية مغربية.. \"الشعبي\" ينضم لمنصة المدفوعات العربية عبر الحدود - هبة بريس",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QdzhzX0VUcFdBSDZqUnVSNzNaRjhGUzJKaU1veTNjVXl3LXEtTGdlYU0zb1NFdXhqNHVLTm1Kc1QwajdXMWlObnh5SnlzdUJPamhVbjNmbw?oc=5",
+    "description": "أول مؤسسة بنكية مغربية.. \"الشعبي\" ينضم لمنصة المدفوعات العربية عبر الحدود هبة بريس",
+    "published": "2021-11-04T07:00:00+00:00",
+    "media": "هبة بريس",
+    "media_domain": "ar.hibapress.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "PropTech & innovation"
+    ],
+    "primary_theme": "PropTech & innovation",
+    "dedup_key": "أول مؤسسة بنكية مغربية الشعبي ينضم لمنصة المدفوعات العربية عبر الحدود",
+    "collected_at": "2026-11-30T20:26:38.445243+00:00",
     "mentions": 1
   },
   {
@@ -186303,6 +188526,24 @@
     "mentions": 1
   },
   {
+    "title": "حكومة المنصوري ترى النور غدا.. سباق للحاق نيل ثقة البرلمان وعقد المجلس الوزاري - تيل كيل عربي",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSzZFQllzdzFqelR6RGFxZEhmRFNnVURsMmZHbHpXcF9OYm5kZ21sSnRCc1kzUWVqSW4xOW1uckxHalJDX1VHUTlCSHZWRFk0THZJd3Q0Z3RHRm1aZ1NCUEdkVGdna2U1S2M5NTBxeURGN3JJLTdkRUxLaS03cGRvXzE4WEQ1aUVIMlB1TlIteWw0b2hUN1NRM0lSekY3YXBhQzlmUlFZWnlfa1pJbnNWZjJrSUUxMXQzWWdwX1l3SEQxVXE3cFAtcHpJajJkc2s2SFBfbkJKZjBvZVRjRFBMTXhQd1FxaUZ1eHlfTzJFX2RleEkydW9xMXYzMzZkVGVMd1hUbDhZRnJHejF1c29OT3pjVjBXb2pWSVYzUHZGUG5DVVRWY2FTZ3FmTDhzYlAyVjRVQjNvY3Npck11S1ZGRTNqVQ?oc=5",
+    "description": "حكومة المنصوري ترى النور غدا.. سباق للحاق نيل ثقة البرلمان وعقد المجلس الوزاري تيل كيل عربي",
+    "published": "2018-04-04T07:00:00+00:00",
+    "media": "تيل كيل عربي",
+    "media_domain": "ar.telquel.ma",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "حكومة المنصوري ترى النور غدا سباق للحاق نيل ثقة البرلمان وعقد المجلس الوزاري",
+    "collected_at": "2026-11-30T20:26:32.848597+00:00",
+    "mentions": 1
+  },
+  {
     "title": "عمدة طنجة يطرح أملاك الجماعة للبيع في المزاد العلني - هبة بريس",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUam14UUtZU0dlZjdsSTA3WHp4TXdDcmpCZTltWnVRUGZHb1FhTXZoQTdQVHA1a1B3WWJCMDVvcjl0NVZUald5X3M2bHRUbUxlRU5KNEt3?oc=5",
     "description": "عمدة طنجة يطرح أملاك الجماعة للبيع في المزاد العلني هبة بريس",
@@ -187798,6 +190039,24 @@
     "mentions": 1
   },
   {
+    "title": "اتصالات المغرب طموح لا محدود نحو العالمية في مجال الاتصالات والبداية من أفريقيا - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNTFpnYTZrRmxJbnZBWU40YkFjc2F3VDlZQ3IzR0NhclUzNnNxZFY0MDVZZmFvUG1KOE92RGttb3R0RWZieHg4c0V2cExlU3U3M2o1c3RjRUhJelB1SUUxVWl5X01UN214WEUtLWJFWmFibjloMGdoUE9DTnhFbDlBZHB3RFJvUENUMGhsejdPQ1JOVXFLNG5SWmllTmlTbUJyd1lGOURnVlBkNHpOZWpielJlRHEyaHhZcUJXelo4U1JqR1h2R3ZqTE80YVowOHBSUFJJZk5aLTlTQ25JSTN2eURQZW1UMFhNRERKQzhjVWpfd0txSFdvOFJuc0djYzJDRFJQakhiUE1lYlBJUGQ5Yk5kdXoyVHZwOEY4YWpQRmpPWWpEU05ydnFtMzBpcmtLcGhWZkFNcklER3BQMjlOazZ4Zw?oc=5",
+    "description": "اتصالات المغرب طموح لا محدود نحو العالمية في مجال الاتصالات والبداية من أفريقيا برلمان.كوم",
+    "published": "2017-06-08T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "اتصالات المغرب طموح لا محدود نحو العالمية في مجال الاتصالات والبداية من أفريقيا",
+    "collected_at": "2026-11-30T20:26:39.448844+00:00",
+    "mentions": 1
+  },
+  {
     "title": "باحث مغربي يبتكر دواء معززا للمضادات الحيوية ضد الجراثيم - برلمان.كوم",
     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQMk1qVFBTYUxpd20yUGtzYVpYSmFiVGM5ZGlaWEpjWlYybHlTczRNdjhMV2RaUzY4TXFMNlNJaEM2RzlRWHIwWUJPSWlOa0FIbnBybXdzdE1vTHBfT3NoN1UyeW1YTXItenVuTFctTVBuUERWdndzLTZqRTdtVUFJMTV4UXl0cGozdHJwLXVrRVhlRU5oYWtUNHZqNzQwTG4tenpPMzV1YzR4QXdxckNQOHAwTlFDX3lBWHotS2RXeHVBNzBfVVlvdDdLcUpSZVY5cDFXR2ZBQUwzYmVTR1MteHFWQW90c3J1cXRFVFFwMzVCSnpEaUxvbTNHLTZlSFJVSlU4clNZWEZLUU9pcFlkMUJ6X29lZE1YblpKNFZROHdtRTI5VGtJSWh3dmxsamhzZEVrYjhBRnp3aFZPcWR1a3ZEWQ?oc=5",
     "description": "باحث مغربي يبتكر دواء معززا للمضادات الحيوية ضد الجراثيم برلمان.كوم",
@@ -188102,6 +190361,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "انفراد الفرقة الوطنية تدخل على خط قضية الملياردير بن الشرقي كتحقق واش بصاح ولا اللا تشد فكوميسارية 4 سوايع وخرج واخا مبحوث عليه",
     "collected_at": "2026-09-27T13:12:08.929511+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "لماذا تحمل جوازات السفر حول العالم 4 ألوان فقط؟ - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNTGZEMFdtTWhqQXprZS1Qa2lTV20xX1B3aUZFb3JUMHM1ckpVSHgzZC13VDh5VGplNk4tSkpsNl9UVVhXUU44YjNWZWxrOW92djh2ZEt4S3U5LXN5VTNxbktmZHJoMTNGa3p0VTRhYXk3ZFhqYlBqZTdCcHdrSGJ1bmY4ODFrcmJrRGh3ZW1vemZObkVaa1FsSjRNLXA5ekJoX2FYMGp3UTRhUGN3TS1WREVWQi04MjZhN255a3k5N2E0Y3pzcG0tZkMweC1SWm0wMTlsc1VsQWtsdlBCOFltdFpJQ2hLdHJacFVvTXBGTlZ6T2ZoSjc2LWZxLTZIVTFER3RJUE8tek5hU05aaHhHOE5QV1BpZkl1bnlXZXExREFsekVTaDhoaHVvbklNc3AyWGd4dmhUc3QtMGp0MWc?oc=5",
+    "description": "لماذا تحمل جوازات السفر حول العالم 4 ألوان فقط؟ برلمان.كوم",
+    "published": "2017-03-22T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "لماذا تحمل جوازات السفر حول العالم 4 ألوان فقط",
+    "collected_at": "2026-11-30T20:26:39.448469+00:00",
     "mentions": 1
   },
   {
@@ -190173,6 +192450,24 @@
     "primary_theme": "Non classé",
     "dedup_key": "خاص لقينا اللي خرج على اذاعة محمد السادس والسادسة وجرا على المشاهدين والمستمعين ووزارة التوفيق كتفرج",
     "collected_at": "2026-11-25T18:05:39.408619+00:00",
+    "mentions": 1
+  },
+  {
+    "title": "حامي الدين… طموح للاستوزار رغم “طوق” الفضائح - برلمان.كوم",
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNZ09CWTNxNFFuTGdweFM4U3dqWkdEWDE1Y1hiWkctY19UeUNqeW1vblR4RXEycTZCajRtb1BiYkt0cENiOFRYZnpadGE5Q0s3ekdWSGtMMTRJdlR0ZkdGN1FpZHNJNFgweGREdXg2RjBwSFVzSVFQT25FT1FMWnNpcUZ6OUV1NVlUdnI0YXVXYWVIcVhPUk41NU9JeEM5U0hIeG01eF9PTjhtQmpzd0NEQXZPRHhNdHJuUVRyWmhkdWFJQjBKUmxfTTd6NkZkWTk4REY2dW5oNlZMTF92enJfYjJ3VlhHSkt0WmtTblpxaEU4NEYzVEQ4NzNpcnBPekhYZ05GOXRpTkZzVG5ITDk4cElMZi03NUthUjdvWWg3akI0UkxHX0pfMy1YRmJnQURHMERjR3Z4c0lGS0U?oc=5",
+    "description": "حامي الدين… طموح للاستوزار رغم “طوق” الفضائح برلمان.كوم",
+    "published": "2015-05-13T07:00:00+00:00",
+    "media": "برلمان.كوم",
+    "media_domain": "barlamane.com",
+    "country": "Maroc",
+    "language": "ar",
+    "language_label": "Arabe",
+    "themes": [
+      "Non classé"
+    ],
+    "primary_theme": "Non classé",
+    "dedup_key": "حامي الدين طموح للاستوزار رغم طوق الفضائح",
+    "collected_at": "2026-11-30T20:26:39.449146+00:00",
     "mentions": 1
   },
   {
