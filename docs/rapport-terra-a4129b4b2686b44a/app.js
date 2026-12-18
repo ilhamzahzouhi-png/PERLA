@@ -775,7 +775,7 @@ function renderCrcStop() {
     ['Prise en charge des leads', 'CRC + commercial direct', '100 % commercial direct'],
     ['Délai médian visite → vente', `${fmtNum(medCRC, 0)} j (leads CRC) · ${fmtNum(medCampDir, 0)} j (direct)`, `${fmtNum(medDirect, 0)} j`],
     ['Relances moyennes / lead', `${fmtNum(relCRC, 1)} (CRC) · ${fmtNum(relDir, 1)} (direct)`, 'suivi allégé (prospects déjà chauds)'],
-    ['Ventes d\'origine digitale', 'oui (historique : 21 ventes)', '0 à ce jour (cycle en cours)'],
+    ['Ventes d\'origine digitale', 'oui (historique : 18 ventes)', '0 à ce jour (cycle en cours)'],
     ['Coût du dispositif', '≈ 10 kDH / mois', '0 (internalisé)'],
   ];
   $('#crcstopCompare').innerHTML = `<table class="cmp-table">
