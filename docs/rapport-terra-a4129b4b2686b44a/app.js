@@ -836,88 +836,93 @@ function renderTypologie() {
   if (!T || !$('#view-typologie')) return;
   const grpDH = v => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
   const fMDh = v => fmtNum(v / 1e6, 2) + ' MDh';
+  const fMM  = v => fmtNum(v / 1e6, 1).replace(',0', '') + ' M';
 
-  // Enrichit chaque type
-  const types = T.types.map(t => {
-    const total = t.venduBrut + t.dispoBrut;
-    const venduNet = t.venduBrut - t.annulees;
-    const dispoNet = t.dispoBrut + t.annulees;
-    return { ...t, total, venduNet, dispoNet, tauxBrut: t.venduBrut / total, tauxNet: venduNet / total };
-  });
-  const sum = k => types.reduce((a, t) => a + t[k], 0);
-  const totVenduBrut = sum('venduBrut'), totVenduNet = sum('venduNet'),
-        totDispoNet = sum('dispoNet'), totTotal = sum('total');
-  const prixMoyGlobal = types.reduce((a, t) => a + t.prixMoyen * t.venduBrut, 0) / totVenduBrut;
-  const superfGlobal = types.reduce((a, t) => a + t.superficie * t.venduBrut, 0) / totVenduBrut;
-  const prixM2Global = prixMoyGlobal / superfGlobal;
+  const prog = T.programme;
+  const t1 = T.tranches.find(t => t.nom === 'Tranche 1');
+  const t2 = T.tranches.find(t => t.nom === 'Tranche 2');
+  const sum = (arr, k) => arr.reduce((a, x) => a + (x[k] || 0), 0);
+
+  // ---- Tranche 1 (analyse) ----
+  const T1 = t1.types;
+  const v1 = sum(T1, 'vendu'), d1 = sum(T1, 'dispo'), tot1 = sum(T1, 'total'), val1 = sum(T1, 'valeurDispo');
+  const prixMoy = T1.reduce((a, t) => a + t.prixMoyen * t.vendu, 0) / v1;
+  const superf = T1.reduce((a, t) => a + t.superficie * t.vendu, 0) / v1;
+  const prixM2 = prixMoy / superf;
+  const alaia = T1.find(t => t.nom === 'Alaïa'), linea = T1.find(t => t.nom === 'Linea');
 
   $('#typo-lead').innerHTML =
-    `Le programme Terra Collection compte <b>${totTotal} villas</b> réparties en deux typologies — <b>Alaïa</b> (grandes parcelles) et <b>Linea</b> (villas en bande). ` +
-    `À ce jour, <b>${totVenduBrut}</b> sont vendues en brut (<b>${totVenduNet}</b> nettes après annulations), soit <b>${fmtPct(totVenduNet / totTotal, 0)}</b> du programme écoulé.`;
+    `Le programme Terra Collection compte <b>${prog.unitesTotal} unités</b> réparties en deux tranches. ` +
+    `La <b>Tranche 1</b> (Alaïa + Linea, ${tot1} villas) est commercialisée et porte l'analyse ; la <b>Tranche 2</b> (Jumelée + Isolée, ${sum(t2.types, 'total')} unités) est à venir. ` +
+    `Comptage <b>brut</b> (annulations incluses), aligné sur le tableau de bord commercial.`;
 
-  // --- KPI ---
-  const alaia = types.find(t => t.nom === 'Alaïa');
+  // ---- KPI (Tranche 1) ----
   const kpis = [
-    { val: totTotal, lbl: 'Villas au programme', sub: `${types.map(t => t.total + ' ' + t.nom).join(' · ')}` },
-    { val: `${totVenduBrut} / ${totVenduNet}`, lbl: 'Vendues — brut / net', sub: `${totDispoNet} encore disponibles`, accent: true },
-    { val: fmtPct(totVenduNet / totTotal, 0), lbl: 'Taux d\'écoulement (net)', sub: `${fmtPct(totVenduBrut / totTotal, 0)} en brut` },
-    { val: fMDh(prixMoyGlobal), lbl: 'Prix de vente moyen', sub: `${grpDH(prixM2Global)} DH/m² en moyenne` },
+    { val: tot1, lbl: 'Unités — Tranche 1', sub: `Alaïa ${alaia.total} · Linea ${linea.total}` },
+    { val: v1, lbl: 'Vendues (brut)', sub: `${d1} disponibles · annulations incluses`, accent: true },
+    { val: fmtPct(v1 / tot1, 0), lbl: 'Taux d\'écoulement', sub: 'Tranche 1' },
+    { val: fMDh(prixMoy), lbl: 'Prix de vente moyen', sub: `${grpDH(prixM2)} DH/m²` },
   ];
   $('#typoKpi').innerHTML = kpis.map(k =>
     `<div class="kpi${k.accent ? ' accent' : ''}"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div><div class="sub">${k.sub}</div></div>`
   ).join('');
 
-  // --- Table dispo ---
-  const dispoRow = t => `<tr>
+  // ---- Table disponibilité (Tranche 1) ----
+  const row = t => `<tr>
     <td class="name">${esc(t.nom)}</td>
     <td>${t.total}</td>
-    <td>${t.venduBrut}</td>
-    <td>${t.venduNet}</td>
-    <td>${t.dispoNet}</td>
-    <td><b>${fmtPct(t.tauxNet, 0)}</b></td>
+    <td>${t.vendu}</td>
+    <td>${t.dispo}</td>
+    <td>${fMM(t.valeurDispo)}</td>
+    <td><b>${fmtPct(t.vendu / t.total, 0)}</b></td>
   </tr>`;
-  $('#typoDispoTable tbody').innerHTML = types.map(dispoRow).join('') +
+  $('#typoDispoTable tbody').innerHTML = T1.map(row).join('') +
     `<tr class="row-total">
-      <td class="name"><b>Total</b></td>
-      <td><b>${totTotal}</b></td>
-      <td><b>${totVenduBrut}</b></td>
-      <td><b>${totVenduNet}</b></td>
-      <td><b>${totDispoNet}</b></td>
-      <td><b>${fmtPct(totVenduNet / totTotal, 0)}</b></td>
+      <td class="name"><b>Total T1</b></td>
+      <td><b>${tot1}</b></td><td><b>${v1}</b></td><td><b>${d1}</b></td>
+      <td><b>${fMM(val1)}</b></td><td><b>${fmtPct(v1 / tot1, 0)}</b></td>
     </tr>`;
-  $('#typoDispoNote').innerHTML =
-    `Base <b>brute</b> = toutes les ventes signées ; base <b>nette</b> = hors ${sum('annulees')} annulations (villas remises en stock). ` +
-    `<span class="muted">${esc(T.note)}</span>`;
+  $('#typoDispoNote').innerHTML = esc(T.note);
 
-  barChart('#typoDispoBars', types.map(t => ({ label: t.nom, value: Math.round(t.tauxNet * 100), suffix: ' %' })), 100);
+  barChart('#typoDispoBars', T1.map(t => ({ label: t.nom, value: Math.round(100 * t.vendu / t.total), suffix: ' %' })), 100);
 
-  // --- Table prix ---
-  const prixRow = t => `<tr>
+  // ---- Table prix (Tranche 1) ----
+  const prow = t => `<tr>
     <td class="name">${esc(t.nom)}</td>
-    <td>${t.venduBrut}</td>
+    <td>${t.vendu}</td>
     <td>${grpDH(t.prixMoyen)} DH</td>
     <td>${t.superficie} m²</td>
     <td><b>${grpDH(t.prixM2)} DH</b></td>
   </tr>`;
-  $('#typoPrixTable tbody').innerHTML = types.map(prixRow).join('') +
+  $('#typoPrixTable tbody').innerHTML = T1.map(prow).join('') +
     `<tr class="row-total">
-      <td class="name"><b>Total</b></td>
-      <td><b>${totVenduBrut}</b></td>
-      <td><b>${grpDH(prixMoyGlobal)} DH</b></td>
-      <td><b>${Math.round(superfGlobal)} m²</b></td>
-      <td><b>${grpDH(prixM2Global)} DH</b></td>
+      <td class="name"><b>Total T1</b></td>
+      <td><b>${v1}</b></td><td><b>${grpDH(prixMoy)} DH</b></td>
+      <td><b>${Math.round(superf)} m²</b></td><td><b>${grpDH(prixM2)} DH</b></td>
     </tr>`;
-  barChart('#typoPrixBars', types.map(t => ({ label: t.nom + ' (DH/m²)', value: t.prixM2, disp: grpDH(t.prixM2), suffix: ' DH' })), Math.max(...types.map(t => t.prixM2)));
+  barChart('#typoPrixBars', T1.map(t => ({ label: t.nom + ' (DH/m²)', value: t.prixM2, disp: grpDH(t.prixM2), suffix: ' DH' })), Math.max(...T1.map(t => t.prixM2)));
   $('#typoPrixNote').innerHTML =
-    `La <b>Linea</b> se vend <b>plus cher au m²</b> (${grpDH(types.find(t => t.nom === 'Linea').prixM2)} DH contre ${grpDH(alaia.prixM2)} DH pour l'Alaïa), ` +
-    `alors que son prix total est plus bas : des parcelles plus compactes mais mieux valorisées au mètre carré.`;
+    `La <b>Linea</b> se vend <b>plus cher au m²</b> (${grpDH(linea.prixM2)} DH contre ${grpDH(alaia.prixM2)} DH pour l'Alaïa), alors que son prix total est plus bas : des parcelles plus compactes, mieux valorisées au mètre carré.`;
 
-  // --- Takeaway ---
+  // ---- Tranche 2 (réservoir) ----
+  if ($('#typoT2Table')) {
+    const T2 = t2.types;
+    const v2 = sum(T2, 'vendu'), d2 = sum(T2, 'dispo'), tot2 = sum(T2, 'total'), val2 = sum(T2, 'valeurDispo');
+    const r2 = t => `<tr>
+      <td class="name">${esc(t.nom)}</td><td>${t.total}</td><td>${t.vendu}</td><td>${t.dispo}</td><td>${fMM(t.valeurDispo)}</td>
+    </tr>`;
+    $('#typoT2Table tbody').innerHTML = T2.map(r2).join('') +
+      `<tr class="row-total"><td class="name"><b>Total T2</b></td><td><b>${tot2}</b></td><td><b>${v2}</b></td><td><b>${d2}</b></td><td><b>${fMM(val2)}</b></td></tr>`;
+    $('#typoT2Note').innerHTML =
+      `La Tranche 2 est <b>quasi intacte</b> (${v2} vente sur ${tot2} unités) et représente <b>${fMM(val2)}</b> de valeur de stock disponible — soit <b>${fmtPct(val2 / prog.valeurDispo, 0)}</b> du potentiel total du programme (${fMM(prog.valeurDispo)}). C'est le principal réservoir de croissance à venir.`;
+  }
+
+  // ---- Takeaway ----
   $('#typoTakeaway').innerHTML = [
-    `<b>L'Alaïa est quasi épuisée.</b> ${alaia.venduNet}/${alaia.total} villas écoulées (${fmtPct(alaia.tauxNet, 0)}), il n'en reste que <b>${alaia.dispoNet}</b> — la typologie grande parcelle est le moteur du programme.`,
-    `<b>La Linea garde du potentiel.</b> ${types.find(t => t.nom === 'Linea').dispoNet} villas encore disponibles (écoulement ${fmtPct(types.find(t => t.nom === 'Linea').tauxNet, 0)}) : c'est là que se concentre le stock à commercialiser.`,
-    `<b>Valeur au m² : avantage Linea.</b> ${grpDH(types.find(t => t.nom === 'Linea').prixM2)} DH/m² contre ${grpDH(alaia.prixM2)} DH/m² — la compacité se paie mieux au mètre carré.`,
-    `<b>Programme écoulé à ${fmtPct(totVenduNet / totTotal, 0)}.</b> ${totVenduNet} ventes nettes sur ${totTotal} villas ; le stock résiduel (${totDispoNet} villas) est surtout de la Linea.`,
+    `<b>L'Alaïa est épuisée.</b> ${alaia.vendu}/${alaia.total} villas vendues (${fmtPct(alaia.vendu / alaia.total, 0)}), il n'en reste que <b>${alaia.dispo}</b> — la grande parcelle est le moteur de la Tranche 1.`,
+    `<b>La Linea garde du stock.</b> ${linea.dispo} villas disponibles (écoulement ${fmtPct(linea.vendu / linea.total, 0)}) : c'est le stock à commercialiser sur la Tranche 1.`,
+    `<b>Valeur au m² : avantage Linea.</b> ${grpDH(linea.prixM2)} DH/m² contre ${grpDH(alaia.prixM2)} DH/m² — la compacité se paie mieux au mètre carré.`,
+    `<b>Le gros du potentiel est en Tranche 2.</b> Jumelée et Isolée totalisent <b>${fMM(sum(t2.types, 'valeurDispo'))}</b> de stock disponible (sur ${fMM(prog.valeurDispo)}), à peine entamées — l'enjeu commercial de demain.`,
   ].map(t => `<li>${t}</li>`).join('');
 }
 
