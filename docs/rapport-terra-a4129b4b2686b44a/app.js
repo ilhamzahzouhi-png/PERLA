@@ -127,7 +127,7 @@ function barChart(sel, items, max) {
     const w = Math.max((i.value / m) * 100, 2);
     return `<div class="bar-row"><div class="bl" title="${esc(i.label)}">${esc(i.label)}</div>
       <div class="bar-track"><div class="bar-fill ${i.cls || ''}" style="width:${w}%"></div></div>
-      <div class="bar-val">${i.value}${i.suffix || ''}</div></div>`;
+      <div class="bar-val">${i.disp != null ? i.disp : i.value}${i.suffix || ''}</div></div>`;
   }).join('');
 }
 
@@ -829,6 +829,99 @@ function renderCrcStop() {
 }
 
 /* ==========================================================================
+   4c. ANALYSE PAR TYPOLOGIE (Alaïa / Linea)
+   ========================================================================== */
+function renderTypologie() {
+  const T = TERRA_DATA.typologie;
+  if (!T || !$('#view-typologie')) return;
+  const grpDH = v => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  const fMDh = v => fmtNum(v / 1e6, 2) + ' MDh';
+
+  // Enrichit chaque type
+  const types = T.types.map(t => {
+    const total = t.venduBrut + t.dispoBrut;
+    const venduNet = t.venduBrut - t.annulees;
+    const dispoNet = t.dispoBrut + t.annulees;
+    return { ...t, total, venduNet, dispoNet, tauxBrut: t.venduBrut / total, tauxNet: venduNet / total };
+  });
+  const sum = k => types.reduce((a, t) => a + t[k], 0);
+  const totVenduBrut = sum('venduBrut'), totVenduNet = sum('venduNet'),
+        totDispoNet = sum('dispoNet'), totTotal = sum('total');
+  const prixMoyGlobal = types.reduce((a, t) => a + t.prixMoyen * t.venduBrut, 0) / totVenduBrut;
+  const superfGlobal = types.reduce((a, t) => a + t.superficie * t.venduBrut, 0) / totVenduBrut;
+  const prixM2Global = prixMoyGlobal / superfGlobal;
+
+  $('#typo-lead').innerHTML =
+    `Le programme Terra Collection compte <b>${totTotal} villas</b> réparties en deux typologies — <b>Alaïa</b> (grandes parcelles) et <b>Linea</b> (villas en bande). ` +
+    `À ce jour, <b>${totVenduBrut}</b> sont vendues en brut (<b>${totVenduNet}</b> nettes après annulations), soit <b>${fmtPct(totVenduNet / totTotal, 0)}</b> du programme écoulé.`;
+
+  // --- KPI ---
+  const alaia = types.find(t => t.nom === 'Alaïa');
+  const kpis = [
+    { val: totTotal, lbl: 'Villas au programme', sub: `${types.map(t => t.total + ' ' + t.nom).join(' · ')}` },
+    { val: `${totVenduBrut} / ${totVenduNet}`, lbl: 'Vendues — brut / net', sub: `${totDispoNet} encore disponibles`, accent: true },
+    { val: fmtPct(totVenduNet / totTotal, 0), lbl: 'Taux d\'écoulement (net)', sub: `${fmtPct(totVenduBrut / totTotal, 0)} en brut` },
+    { val: fMDh(prixMoyGlobal), lbl: 'Prix de vente moyen', sub: `${grpDH(prixM2Global)} DH/m² en moyenne` },
+  ];
+  $('#typoKpi').innerHTML = kpis.map(k =>
+    `<div class="kpi${k.accent ? ' accent' : ''}"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div><div class="sub">${k.sub}</div></div>`
+  ).join('');
+
+  // --- Table dispo ---
+  const dispoRow = t => `<tr>
+    <td class="name">${esc(t.nom)}</td>
+    <td>${t.total}</td>
+    <td>${t.venduBrut}</td>
+    <td>${t.venduNet}</td>
+    <td>${t.dispoNet}</td>
+    <td><b>${fmtPct(t.tauxNet, 0)}</b></td>
+  </tr>`;
+  $('#typoDispoTable tbody').innerHTML = types.map(dispoRow).join('') +
+    `<tr class="row-total">
+      <td class="name"><b>Total</b></td>
+      <td><b>${totTotal}</b></td>
+      <td><b>${totVenduBrut}</b></td>
+      <td><b>${totVenduNet}</b></td>
+      <td><b>${totDispoNet}</b></td>
+      <td><b>${fmtPct(totVenduNet / totTotal, 0)}</b></td>
+    </tr>`;
+  $('#typoDispoNote').innerHTML =
+    `Base <b>brute</b> = toutes les ventes signées ; base <b>nette</b> = hors ${sum('annulees')} annulations (villas remises en stock). ` +
+    `<span class="muted">${esc(T.note)}</span>`;
+
+  barChart('#typoDispoBars', types.map(t => ({ label: t.nom, value: Math.round(t.tauxNet * 100), suffix: ' %' })), 100);
+
+  // --- Table prix ---
+  const prixRow = t => `<tr>
+    <td class="name">${esc(t.nom)}</td>
+    <td>${t.venduBrut}</td>
+    <td>${grpDH(t.prixMoyen)} DH</td>
+    <td>${t.superficie} m²</td>
+    <td><b>${grpDH(t.prixM2)} DH</b></td>
+  </tr>`;
+  $('#typoPrixTable tbody').innerHTML = types.map(prixRow).join('') +
+    `<tr class="row-total">
+      <td class="name"><b>Total</b></td>
+      <td><b>${totVenduBrut}</b></td>
+      <td><b>${grpDH(prixMoyGlobal)} DH</b></td>
+      <td><b>${Math.round(superfGlobal)} m²</b></td>
+      <td><b>${grpDH(prixM2Global)} DH</b></td>
+    </tr>`;
+  barChart('#typoPrixBars', types.map(t => ({ label: t.nom + ' (DH/m²)', value: t.prixM2, disp: grpDH(t.prixM2), suffix: ' DH' })), Math.max(...types.map(t => t.prixM2)));
+  $('#typoPrixNote').innerHTML =
+    `La <b>Linea</b> se vend <b>plus cher au m²</b> (${grpDH(types.find(t => t.nom === 'Linea').prixM2)} DH contre ${grpDH(alaia.prixM2)} DH pour l'Alaïa), ` +
+    `alors que son prix total est plus bas : des parcelles plus compactes mais mieux valorisées au mètre carré.`;
+
+  // --- Takeaway ---
+  $('#typoTakeaway').innerHTML = [
+    `<b>L'Alaïa est quasi épuisée.</b> ${alaia.venduNet}/${alaia.total} villas écoulées (${fmtPct(alaia.tauxNet, 0)}), il n'en reste que <b>${alaia.dispoNet}</b> — la typologie grande parcelle est le moteur du programme.`,
+    `<b>La Linea garde du potentiel.</b> ${types.find(t => t.nom === 'Linea').dispoNet} villas encore disponibles (écoulement ${fmtPct(types.find(t => t.nom === 'Linea').tauxNet, 0)}) : c'est là que se concentre le stock à commercialiser.`,
+    `<b>Valeur au m² : avantage Linea.</b> ${grpDH(types.find(t => t.nom === 'Linea').prixM2)} DH/m² contre ${grpDH(alaia.prixM2)} DH/m² — la compacité se paie mieux au mètre carré.`,
+    `<b>Programme écoulé à ${fmtPct(totVenduNet / totTotal, 0)}.</b> ${totVenduNet} ventes nettes sur ${totTotal} villas ; le stock résiduel (${totDispoNet} villas) est surtout de la Linea.`,
+  ].map(t => `<li>${t}</li>`).join('');
+}
+
+/* ==========================================================================
    5. ALL SALES TABLE
    ========================================================================== */
 let allSort = { key: 'date_vente', dir: -1 };
@@ -887,5 +980,6 @@ renderFocus();
 renderGlobal();
 renderCompare();
 renderCrcStop();
+renderTypologie();
 initAllTable();
 renderAllTable();

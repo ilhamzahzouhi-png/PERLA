@@ -3350,5 +3350,12 @@ const TERRA_DATA = {
    "total": 68, "nov": 40, "dec": 28, "digital": 12, "envoiCRC": 0,
    "leadDigitalDemo": { "nom": "STAILI Fatimazahra", "source": "META", "canal": "Téléphone + WhatsApp", "date": "17/12/2026", "note": "Toutes les infos données par téléphone, documentation envoyée sur WhatsApp — sans passage par le CRC." }
   }
+ },
+ "typologie": {
+  "note": "Répartition des 5 annulées par typologie déduite de la superficie (Linea ≤ 662 m², Alaïa ≥ 831 m²) : 3 Alaïa + 2 Linea.",
+  "types": [
+   { "nom": "Alaïa", "venduBrut": 36, "dispoBrut": 1, "annulees": 3, "prixMoyen": 7516667, "superficie": 857, "prixM2": 8775 },
+   { "nom": "Linea", "venduBrut": 30, "dispoBrut": 9, "annulees": 2, "prixMoyen": 6416667, "superficie": 632, "prixM2": 10146 }
+  ]
  }
 };

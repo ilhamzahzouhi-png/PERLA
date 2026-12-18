@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261218a">
+<link rel="stylesheet" href="styles.css?v=20261218b">
 </head>
 <body>
 
@@ -86,6 +86,7 @@
   <button class="tab" data-tab="global">Parcours global</button>
   <button class="tab" data-tab="compare">CRC vs Direct</button>
   <button class="tab" data-tab="crcstop">Depuis l'arrêt du CRC</button>
+  <button class="tab" data-tab="typologie">Par typologie</button>
   <button class="tab" data-tab="all">Toutes les ventes</button>
 </nav>
 
@@ -337,6 +338,64 @@
     </div>
   </section>
 
+  <!-- ===== PAR TYPOLOGIE ===== -->
+  <section class="view" id="view-typologie">
+    <div class="section-head">
+      <h1>Analyse par typologie — Alaïa &amp; Linea</h1>
+      <p class="lead" id="typo-lead"></p>
+    </div>
+
+    <div class="kpi-grid" id="typoKpi"></div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h2>Disponibilité &amp; écoulement</h2>
+        <div class="table-wrap">
+          <table id="typoDispoTable" class="data-table">
+            <thead><tr>
+              <th>Typologie</th>
+              <th>Total unités</th>
+              <th>Vendues (brut)</th>
+              <th>Vendues (net)</th>
+              <th>Disponibles</th>
+              <th>Écoulement net</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="micro" id="typoDispoNote"></p>
+      </div>
+      <div class="card">
+        <h2>Taux d'écoulement par typologie</h2>
+        <div id="typoDispoBars" class="barchart"></div>
+        <p class="micro">Part des unités écoulées (ventes nettes) sur le stock total de chaque typologie.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Prix de vente par typologie</h2>
+      <div class="table-wrap">
+        <table id="typoPrixTable" class="data-table">
+          <thead><tr>
+            <th>Typologie</th>
+            <th>Unités vendues</th>
+            <th>Prix de vente moyen</th>
+            <th>Superficie moyenne</th>
+            <th>Prix moyen / m²</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div id="typoPrixBars" class="barchart" style="margin-top:14px"></div>
+      <p class="micro" id="typoPrixNote"></p>
+    </div>
+
+    <div class="card note">
+      <strong>À retenir.</strong>
+      <ul id="typoTakeaway" class="takeaway"></ul>
+    </div>
+  </section>
+
   <!-- ===== ALL SALES ===== -->
   <section class="view" id="view-all">
     <div class="section-head">
@@ -375,7 +434,7 @@
   <span>Source : export CRM Terra Collection · Journal d'activité horodaté du 14/09/2026</span>
 </footer>
 
-<script src="data.js?v=20261218a"></script>
-<script src="app.js?v=20261218a"></script>
+<script src="data.js?v=20261218b"></script>
+<script src="app.js?v=20261218b"></script>
 </body>
 </html>

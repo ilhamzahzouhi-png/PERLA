@@ -304,3 +304,7 @@ tr.row-annulee td.name{color:var(--alert)}
   body{background:#fff;font-size:11px}
   main{max-width:100%}
 }
+
+/* Ligne de total dans les tableaux par typologie */
+tr.row-total td{border-top:2px solid var(--perla);background:var(--blue-gray-4,#F1F4F7)}
+.data-table td.muted,.micro .muted{color:var(--blue-gray-2);font-weight:400}
