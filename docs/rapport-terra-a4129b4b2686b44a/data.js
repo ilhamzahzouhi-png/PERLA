@@ -3334,5 +3334,21 @@ const TERRA_DATA = {
   { "contact": "CONT005231", "source": "META",    "appel": "25/12/2025", "visite": null,         "delai": null, "type": "Passé au showroom" },
   { "contact": "CONT005148", "source": "META",    "appel": "12/11/2025", "visite": null,         "delai": null, "type": "Passé au showroom" },
   { "contact": "CONT005119", "source": "SITE TC", "appel": "05/09/2025", "visite": null,         "delai": null, "type": "Passé au showroom" }
- ]
+ ],
+ "crcStop": {
+  "periodeLabel": "1ᵉʳ novembre → 17 décembre 2026",
+  "arretCRC": "Fin octobre 2026",
+  "ventes": [
+   { "client": "EL AZHARI Ismail",      "prenom": "", "origine": "PASSAGE",       "digitale": "Non", "bien": "Villa 65",           "date_visite": "23/11/2026", "date_vente": "25/11/2026", "delai": 2,   "montant": 8.6,  "statut": "net",      "agent": "Sofia HITMI",       "nbBdc": 1, "bdc": "V04681" },
+   { "client": "ESSADKI / SRERHO",       "prenom": "Majda/Hicham", "origine": "PASSAGE", "digitale": "Non", "bien": "Villa 36",     "date_visite": "14/09/2025", "date_vente": "27/11/2026", "delai": 439, "montant": 7.7,  "statut": "annulee",  "agent": "Boutaina SIFEDDINE", "nbBdc": 1, "bdc": "V04684" },
+   { "client": "DIOURI / KAGHAT",        "prenom": "Faycal/Hajar", "origine": "FAMILLE - AMIS", "digitale": "Non", "bien": "Villa 27", "date_visite": "17/11/2026", "date_vente": "01/12/2026", "delai": 14,  "montant": 6.5,  "statut": "net",      "agent": "Sofia HITMI",       "nbBdc": 1, "bdc": "V04688" },
+   { "client": "BENCHAIB Ibrahim Khalil","prenom": "", "origine": "FAMILLE - AMIS", "digitale": "Non", "bien": "Villa 59",          "date_visite": "30/06/2026", "date_vente": "03/12/2026", "delai": 156, "montant": 6.7,  "statut": "net",      "agent": "Boutaina SIFEDDINE", "nbBdc": 1, "bdc": "V04689" },
+   { "client": "ABADI Najia",            "prenom": "", "origine": "FAMILLE - AMIS", "digitale": "Non", "bien": "Villas 36 · 44 · 49 (3 villas)", "date_visite": "07/12/2026", "date_vente": "11/12/2026", "delai": 4, "montant": 22.9, "statut": "net", "agent": "Sofia HITMI", "nbBdc": 3, "bdc": "V04695/96/97" },
+   { "client": "GALZIM / ABLAD",         "prenom": "Othmane/Imane", "origine": "FAMILLE - AMIS", "digitale": "Non", "bien": "Villa 58", "date_visite": "04/12/2026", "date_vente": "17/12/2026", "delai": 13, "montant": 6.7, "statut": "net", "agent": "Boutaina SIFEDDINE", "nbBdc": 1, "bdc": "V04698" }
+  ],
+  "prospects": {
+   "total": 68, "nov": 40, "dec": 28, "digital": 12, "envoiCRC": 0,
+   "leadDigitalDemo": { "nom": "STAILI Fatimazahra", "source": "META", "canal": "Téléphone + WhatsApp", "date": "17/12/2026", "note": "Toutes les infos données par téléphone, documentation envoyée sur WhatsApp — sans passage par le CRC." }
+  }
+ }
 };

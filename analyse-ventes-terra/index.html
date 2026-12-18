@@ -48,6 +48,7 @@
   <button class="tab" data-tab="journeys">Parcours clients</button>
   <button class="tab" data-tab="global">Parcours global</button>
   <button class="tab" data-tab="compare">CRC vs Direct</button>
+  <button class="tab" data-tab="crcstop">Depuis l'arrêt du CRC</button>
   <button class="tab" data-tab="all">Toutes les ventes</button>
 </nav>
 
@@ -244,6 +245,58 @@
     </div>
     <div class="card note warn">
       <strong>Lecture à faire avec prudence.</strong> Échantillon réduit (13 dossiers CRC contre 9 en contact direct). Ces écarts sont un point de départ, pas une conclusion : le volume est faible et d'autres facteurs (profil du prospect, maturité au moment du contact) peuvent les expliquer. À confronter aux parcours individuels avant toute décision sur le rôle du CRC.
+    </div>
+  </section>
+
+  <!-- ===== DEPUIS L'ARRÊT DU CRC ===== -->
+  <section class="view" id="view-crcstop">
+    <div class="section-head">
+      <h1>Depuis l'arrêt du CRC — premier retour</h1>
+      <p class="lead" id="crcstop-lead"></p>
+    </div>
+
+    <div class="kpi-grid" id="crcstopKpi"></div>
+
+    <div class="card">
+      <h2>Avant / après l'arrêt du CRC</h2>
+      <div id="crcstopCompare"></div>
+      <p class="micro" id="crcstopCompareNote"></p>
+    </div>
+
+    <div class="card">
+      <h2>Les ventes de la période (prise en charge 100 % directe)</h2>
+      <p class="micro">Délai = jours entre la 1ʳᵉ visite et la signature. Aucune de ces ventes n'est passée par le CRC.</p>
+      <div class="table-wrap">
+        <table id="crcstopTable" class="data-table">
+          <thead><tr>
+            <th>Client</th>
+            <th>Origine</th>
+            <th>Bien</th>
+            <th>Visite</th>
+            <th>Vente</th>
+            <th>Délai (j)</th>
+            <th>Agent</th>
+            <th>BDC</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="micro" id="crcstopTableNote"></p>
+    </div>
+
+    <div class="card">
+      <h2>Le tunnel de prospection, désormais sans CRC</h2>
+      <div class="kpi-grid" id="crcstopProspectKpi"></div>
+      <p class="micro" id="crcstopProspectNote"></p>
+    </div>
+
+    <div class="card note">
+      <strong>Lecture.</strong>
+      <ul id="crcstopTakeaway" class="takeaway"></ul>
+    </div>
+
+    <div class="card note warn">
+      <strong>À lire avec prudence.</strong> Échantillon court — <b>7 ventes nettes</b> sur ~6 semaines, décembre non clôturé — et <b>aucune vente d'origine digitale</b> n'est encore apparue sur la période : le cycle digital est plus long (&gt; 50 j) et les leads digitaux sont encore dans le tunnel. Ce premier retour confirme la <b>réactivité du parcours direct</b>, mais il est <b>trop tôt</b> pour conclure sur la conversion digitale post-CRC. Un recul d'un à deux mois supplémentaires sera nécessaire.
     </div>
   </section>
 

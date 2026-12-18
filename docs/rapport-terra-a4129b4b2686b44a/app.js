@@ -729,6 +729,106 @@ function renderCompare() {
 }
 
 /* ==========================================================================
+   4b. DEPUIS L'ARRÊT DU CRC (avant / après)
+   ========================================================================== */
+function renderCrcStop() {
+  const D = TERRA_DATA.crcStop;
+  if (!D || !$('#view-crcstop')) return;
+
+  const ventes = D.ventes;
+  const nets = ventes.filter(v => v.statut === 'net');
+  const annulees = ventes.filter(v => v.statut === 'annulee');
+  const bdcTotal = ventes.reduce((a, v) => a + (v.nbBdc || 1), 0);        // 8 BDC
+  const bdcNet = nets.reduce((a, v) => a + (v.nbBdc || 1), 0);            // 7 ventes nettes
+  const bdcAnnul = bdcTotal - bdcNet;                                     // 1 annulé
+  const netDelais = nets.map(v => v.delai).filter(v => typeof v === 'number');
+  const medDirect = median(netDelais);                                   // 13 j
+  const medDirectCourt = median(netDelais.filter(d => d < 60));          // 8,5 j hors cas long
+  const caNet = nets.reduce((a, v) => a + (v.montant || 0), 0);          // MDh
+
+  // --- Référence « avec CRC » calculée depuis le jeu principal ---
+  const NET = JOURNEYS.filter(r => statutLabel(r.statut) !== 'Annulée');
+  const campCRC = NET.filter(r => CAMPAGNE_SOURCES.includes(r.source) && isCRC(r));
+  const campDir = NET.filter(r => CAMPAGNE_SOURCES.includes(r.source) && !isCRC(r));
+  const medCRC = median(campCRC.map(r => r.delai_visite_vente).filter(v => typeof v === 'number'));   // 56 j
+  const medCampDir = median(campDir.map(r => r.delai_visite_vente).filter(v => typeof v === 'number')); // 12 j
+  const relCRC = mean(campCRC.map(r => r.nb_relances || 0));
+  const relDir = mean(campDir.map(r => r.nb_relances || 0));
+
+  $('#crcstop-lead').innerHTML =
+    `Le CRC a été arrêté <b>${esc(D.arretCRC.toLowerCase())}</b> : toutes les campagnes sont désormais redirigées vers le <b>téléphone et WhatsApp</b>, dans une logique de prise en charge directe. ` +
+    `Sur la période <b>${esc(D.periodeLabel)}</b>, <b>${bdcNet} ventes nettes</b> ont été signées (sur ${bdcTotal} BDC, dont ${bdcAnnul} annulé), <b>sans aucun passage par le CRC</b>.`;
+
+  // --- KPI ---
+  const kpis = [
+    { val: bdcNet, lbl: 'Ventes nettes signées', sub: `${bdcTotal} BDC − ${bdcAnnul} annulé · ${esc(D.periodeLabel)}` },
+    { val: '0', lbl: 'Dossier passé par le CRC', sub: '100 % prise en charge directe', accent: true },
+    { val: fmtNum(medDirect, 0) + ' j', lbl: 'Délai médian visite → vente', sub: `contre ${fmtNum(medCRC, 0)} j via le CRC auparavant` },
+    { val: fmtNum(caNet, 1).replace(',0', '') + ' MDh', lbl: 'Chiffre d\'affaires net signé', sub: 'dont Najia Abadi — 3 villas' },
+  ];
+  $('#crcstopKpi').innerHTML = kpis.map(k =>
+    `<div class="kpi${k.accent ? ' accent' : ''}"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div><div class="sub">${k.sub}</div></div>`
+  ).join('');
+
+  // --- Tableau avant / après ---
+  const cmp = [
+    ['Prise en charge des leads', 'CRC + commercial direct', '100 % commercial direct'],
+    ['Délai médian visite → vente', `${fmtNum(medCRC, 0)} j (leads CRC) · ${fmtNum(medCampDir, 0)} j (direct)`, `${fmtNum(medDirect, 0)} j`],
+    ['Relances moyennes / lead', `${fmtNum(relCRC, 1)} (CRC) · ${fmtNum(relDir, 1)} (direct)`, 'suivi allégé (prospects déjà chauds)'],
+    ['Ventes d\'origine digitale', 'oui (historique : 21 ventes)', '0 à ce jour (cycle en cours)'],
+    ['Coût du dispositif', '≈ 10 kDH / mois', '0 (internalisé)'],
+  ];
+  $('#crcstopCompare').innerHTML = `<table class="cmp-table">
+    <thead><tr><th>Indicateur</th><th>Avant — avec CRC</th><th>Après — sans CRC</th></tr></thead>
+    <tbody>${cmp.map(r => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join('')}</tbody>
+  </table>`;
+  $('#crcstopCompareNote').innerHTML =
+    `Sans CRC, les ventes se concluent en <b>${fmtNum(medDirect, 0)} j</b> médian après la visite (<b>${fmtNum(medDirectCourt, 0)} j</b> en écartant un cas de réflexion longue), ` +
+    `contre <b>${fmtNum(medCRC, 0)} j</b> pour un lead passé par le CRC. La prise en charge directe est nettement plus rapide — et sans le coût mensuel du CRC.`;
+
+  // --- Tableau des ventes ---
+  const ord = ventes.slice().sort((a, b) => (parseDate(a.date_vente) || 0) - (parseDate(b.date_vente) || 0));
+  $('#crcstopTable tbody').innerHTML = ord.map(v => {
+    const ann = v.statut === 'annulee';
+    return `<tr${ann ? ' class="row-annulee"' : ''}>
+      <td class="name">${esc(v.client)}${v.prenom ? ` <span style="font-weight:400;color:var(--blue-gray-2)">${esc(v.prenom)}</span>` : ''}${ann ? ' <span class="badge st-annulee">Annulée</span>' : ''}</td>
+      <td>${esc(v.origine)}</td>
+      <td class="villa-cell" title="${esc(v.bien)}">${esc(v.bien)}</td>
+      <td>${esc(v.date_visite)}</td>
+      <td>${esc(v.date_vente)}</td>
+      <td><b>${v.delai}</b></td>
+      <td>${esc(v.agent)}</td>
+      <td>${esc(v.bdc)}</td>
+    </tr>`;
+  }).join('');
+  $('#crcstopTableNote').innerHTML =
+    `Toutes d'origine <b>relationnelle (famille / amis)</b> ou <b>passage</b> — <b>aucune vente digitale</b> sur la période. ` +
+    `Hors le cas Benchaib (visite en juin, réflexion longue côté client), les délais vont de <b>2 à 14 jours</b>.`;
+
+  // --- Prospects ---
+  const p = D.prospects;
+  const pk = [
+    { val: p.total, lbl: 'Prospects suivis', sub: `${p.nov} en nov. · ${p.dec} en déc.` },
+    { val: p.envoiCRC, lbl: 'Envoyés au CRC', sub: 'case « envoi CRC » vide sur 100 % des fiches', accent: true },
+    { val: p.digital, lbl: 'Leads d\'origine digitale', sub: 'META / site — encore dans le tunnel' },
+  ];
+  $('#crcstopProspectKpi').innerHTML = pk.map(k =>
+    `<div class="kpi${k.accent ? ' accent' : ''}"><div class="val">${k.val}</div><div class="lbl">${k.lbl}</div><div class="sub">${k.sub}</div></div>`
+  ).join('');
+  $('#crcstopProspectNote').innerHTML =
+    `Les <b>${p.total} prospects</b> de la période sont pris en charge en direct (visite showroom, WhatsApp, appel). ` +
+    `Exemple de lead digital traité sans CRC : <b>${esc(p.leadDigitalDemo.nom)}</b> (${esc(p.leadDigitalDemo.source)}, ${esc(p.leadDigitalDemo.date)}) — ${esc(p.leadDigitalDemo.note)}`;
+
+  // --- Takeaway ---
+  $('#crcstopTakeaway').innerHTML = [
+    `<b>Le direct convertit vite.</b> ${fmtNum(medDirect, 0)} j médian visite → vente (${fmtNum(medDirectCourt, 0)} j hors cas long) contre ${fmtNum(medCRC, 0)} j via le CRC : la prise en charge directe raccourcit nettement le cycle.`,
+    `<b>Le volume tient.</b> ${bdcNet} ventes nettes et ${fmtNum(caNet, 1).replace(',0', '')} MDh signés en ~6 semaines, sans le coût du CRC.`,
+    `<b>Le digital est en attente.</b> 0 vente digitale pour l'instant, mais ${p.digital} leads digitaux encore dans le tunnel — le cycle digital est plus long, il faut laisser mûrir.`,
+    `<b>Prochain jalon.</b> Mesurer, à fin janvier / février, la conversion des leads digitaux pris en charge en direct, pour confirmer le modèle sur l'ensemble du parcours.`,
+  ].map(t => `<li>${t}</li>`).join('');
+}
+
+/* ==========================================================================
    5. ALL SALES TABLE
    ========================================================================== */
 let allSort = { key: 'date_vente', dir: -1 };
@@ -786,5 +886,6 @@ renderJourneys();
 renderFocus();
 renderGlobal();
 renderCompare();
+renderCrcStop();
 initAllTable();
 renderAllTable();
