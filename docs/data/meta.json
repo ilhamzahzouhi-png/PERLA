@@ -1,11 +1,6 @@
 {
-  "last_updated": "2026-12-20T13:38:18.867157+00:00",
-  "total": 13126,
-  "added": 58,
-  "errors": [
-    {
-      "source": "Maroc / Arabe",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "last_updated": "2026-12-21T17:02:35.636758+00:00",
+  "total": 13231,
+  "added": 105,
+  "errors": []
 }
