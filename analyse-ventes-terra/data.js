@@ -3549,14 +3549,14 @@ const TERRA_DATA = {
   }
  },
  "typologie": {
-  "programme": { "unitesTotal": 128, "vendues": 67, "disponibles": 61, "valeurDispo": 555000000 },
+  "programme": { "unitesTotal": 128, "vendues": 68, "disponibles": 60, "valeurDispo": 548100000 },
   "note": "Comptage brut (annulations incluses), aligné sur le tableau de bord commercial. Tranche 1 (Alaïa + Linea) = stock commercialisé et objet de l'analyse ; Tranche 2 (Jumelée + Isolée) = future, quasi intacte.",
   "tranches": [
    {
     "nom": "Tranche 1", "statut": "Commercialisée",
     "types": [
      { "nom": "Alaïa", "total": 37, "vendu": 36, "dispo": 1, "prixMoyen": 7516667, "superficie": 857, "prixM2": 8775, "valeurDispo": 7900000 },
-     { "nom": "Linea", "total": 39, "vendu": 30, "dispo": 9, "prixMoyen": 6416667, "superficie": 632, "prixM2": 10146, "valeurDispo": 62100000 }
+     { "nom": "Linea", "total": 39, "vendu": 31, "dispo": 8, "prixMoyen": 6416667, "superficie": 632, "prixM2": 10146, "valeurDispo": 55200000 }
     ]
    },
    {
